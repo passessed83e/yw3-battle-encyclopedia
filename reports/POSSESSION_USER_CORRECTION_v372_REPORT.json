@@ -1,0 +1,12 @@
+{
+ "version": "v372",
+ "base": "v371",
+ "title": "フユニャン曹操のとりつき効果をちからアップに訂正",
+ "changed": [
+  {"no": 622, "name": "フユニャン曹操", "possession": "曹操の知略", "field": "effect / effectStat", "before": "ようりょくがアップする。／ようりょく", "after": "ちからがアップする。／ちから"},
+  {"file": "description_master.js", "key": "possession|曹操の知略", "before": "ようりょくがアップする。", "after": "ちからがアップする。（previousEffectに旧値を保存）"}
+ ],
+ "notes": ["とりつきの技名『曹操の知略』と効果の程度（アップ）は変更なし", "変更前の効果・出典記録は descriptionAudit.previous に保存", "description_master.js の該当項目はこの妖怪のみが使用（occurrences 1）"],
+ "unchanged": ["他の妖怪のデータ", "index.html", "画像", "計算ロジック"],
+ "validation": "Chromium（オフライン）で、カード表示『曹操の知略【ちからアップ】ちからがアップする。』、絞り込み『とりつき：対象能力』でちから91→92件・ようりょく39→38件、ダメージ計算の一致、コンソールエラー0件を確認。"
+}

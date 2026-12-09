@@ -1,0 +1,233 @@
+{
+  "version": "v374",
+  "date": "2026-11-12",
+  "task": "とりつき再調査にGamepedia（攻略大百科）を追加",
+  "source": "https://youkai.gamepedia.jp/yw3/possesions（とりつき587件の個別ページ。各ページの「おぼえる妖怪」から妖怪名で照合）",
+  "coverage": {
+    "matched": 694,
+    "notListed": [
+      621,
+      642,
+      673,
+      677
+    ]
+  },
+  "summary": {
+    "gamepediaAgreesWithCurrent": 688,
+    "updated": 6
+  },
+  "updates": [
+    {
+      "n": 135,
+      "yokai": "鬼ガマ",
+      "before": {
+        "name": "鬼の呪い",
+        "effect": "HPが少しずつ減る（効果分類のみ確認。説明文は出典になし）",
+        "stat": "HP",
+        "degree": "減少"
+      },
+      "after": {
+        "name": "鬼の呪い",
+        "effect": "とりつかれた妖怪は強力な鬼の呪いでHPが少しずつ減ってしまう。",
+        "stat": "HP",
+        "degree": "減少"
+      },
+      "reason": "v373で効果分類のみ登録（説明文なし）。Gamepediaの説明文を追加。効果分類は変更なし"
+    },
+    {
+      "n": 211,
+      "yokai": "ほっとけーキ",
+      "before": {
+        "name": "ホットケーキにする",
+        "effect": "HPが少しずつ回復する（効果分類のみ確認。説明文は出典になし）",
+        "stat": "HP",
+        "degree": "回復"
+      },
+      "after": {
+        "name": "ほっとさせる",
+        "effect": "とりつかれた妖怪はほっと一息ついてHPが少しずつ回復する。",
+        "stat": "HP",
+        "degree": "回復"
+      },
+      "reason": "技名がGame-eとGamepediaで一致（ほっとさせる）。Gamepediaの説明文を追加。効果分類は変更なし"
+    },
+    {
+      "n": 246,
+      "yokai": "ジバニャン劉備",
+      "before": {
+        "name": "しびれるお札",
+        "effect": "とりつかれた妖怪はしびれるお札で しばらく行動できなくなる。",
+        "stat": "行動妨害",
+        "degree": "行動妨害"
+      },
+      "after": {
+        "name": "しびれるお札",
+        "effect": "とりつかれた妖怪は足がしびれるお札をはられ移動が出来なくなる。",
+        "stat": "移動妨害",
+        "degree": "移動妨害"
+      },
+      "reason": "Hrs-Game・Game-e・Gamepediaが移動不能で一致（攻略魂のみすばやさダウン）"
+    },
+    {
+      "n": 280,
+      "yokai": "キウイニャン",
+      "before": {
+        "name": "キウイのうぶ毛",
+        "effect": "とりつかれた妖怪は、キウイのうぶ毛が生えて、まもりが大アップする。",
+        "stat": "まもり",
+        "degree": "アップ"
+      },
+      "after": {
+        "name": "キウイのうぶ毛",
+        "effect": "とりつかれた妖怪はキウイのうぶ毛が生えて まもりがアップする。",
+        "stat": "まもり",
+        "degree": "アップ"
+      },
+      "reason": "強さはHrs-GameとGamepediaが「アップ」で一致（攻略魂のみ大アップ）。説明文をGamepediaのものに変更"
+    },
+    {
+      "n": 622,
+      "yokai": "フユニャン曹操",
+      "before": {
+        "name": "曹操の知略",
+        "effect": "ちからがアップする。",
+        "stat": "ちから",
+        "degree": "アップ"
+      },
+      "after": {
+        "name": "覇道の力",
+        "effect": "ちからがアップする。",
+        "stat": "ちから",
+        "degree": "アップ"
+      },
+      "reason": "技名が攻略魂とGamepediaで一致（覇道の力）。Game-eは友情パワーS。効果はv372のユーザー訂正（ちからアップ）のまま"
+    },
+    {
+      "n": 681,
+      "yokai": "牛頭",
+      "before": {
+        "name": "獄卒の威圧感",
+        "effect": "とりつかれた妖怪は威圧され、行動しにくくなる。",
+        "stat": "その他",
+        "degree": "効果あり"
+      },
+      "after": {
+        "name": "獄卒の威圧感",
+        "effect": "とりつかれた妖怪は獄卒の威圧感に気圧され ようりょくがダウンする。",
+        "stat": "ようりょく",
+        "degree": "ダウン"
+      },
+      "reason": "攻略魂とGamepediaがようりょくダウンで一致（Game-eは行動不能だが、技名をNo.682と同じ「獄卒の圧迫感」と記載）"
+    }
+  ],
+  "confirmedUnchanged": [
+    {
+      "n": 5,
+      "note": "Gamepediaもすばやさアップ（4出典中3）"
+    },
+    {
+      "n": 76,
+      "note": "Gamepediaも全ステータスダウン（4中3）"
+    },
+    {
+      "n": 181,
+      "note": "Gamepediaもまもりダウン（4中3）"
+    },
+    {
+      "n": 458,
+      "note": "Gamepediaも移動不能（4中3）"
+    },
+    {
+      "n": 527,
+      "note": "Gamepediaもすばやさアップ（4中3）"
+    },
+    {
+      "n": 628,
+      "note": "Gamepediaもちからアップ（攻略魂と一致、Game-eのみまもりアップ）"
+    },
+    {
+      "n": 651,
+      "note": "Gamepediaも移動不能（攻略魂と一致、Game-eのみ行動不能）"
+    },
+    {
+      "n": 692,
+      "note": "Gamepediaに記載あり。たまに行動しなくなる（既存と一致）"
+    },
+    {
+      "n": 213,
+      "note": "技名はGamepediaもファッション命にする（既存と一致）"
+    }
+  ],
+  "gamepediaDifferencesNotAdopted": [
+    {
+      "n": [
+        55,
+        191,
+        542
+      ],
+      "name": "神の力",
+      "note": "Gamepediaは同名とりつきを1ページで扱うため、3体ともまもりアップ表記。55と542は他の3出典が一致しているため変更なし"
+    },
+    {
+      "n": [
+        277,
+        501
+      ],
+      "name": "闇の呪い",
+      "note": "同上。501は他の3出典が全ステータスダウンで一致"
+    },
+    {
+      "n": [
+        79,
+        525
+      ],
+      "name": "楽しくさせる",
+      "note": "同上。525は他の3出典がちからアップで一致"
+    },
+    {
+      "n": [
+        155,
+        249
+      ],
+      "name": "グレさせる",
+      "note": "同上。249は他の3出典が混乱で一致"
+    },
+    {
+      "n": [
+        417,
+        454
+      ],
+      "note": "Gamepediaは強さ表記なし。Hrs-Gameと攻略魂が大ダウンで一致"
+    },
+    {
+      "n": 471,
+      "note": "Gamepediaは大ダウン。Hrs-Gameと攻略魂が超ダウンで一致"
+    }
+  ],
+  "nameTies": [
+    {
+      "n": 422,
+      "current": "だるくさせる（攻略魂も同じ）",
+      "other": "だるくする（Game-e・Gamepedia）"
+    },
+    {
+      "n": 530,
+      "current": "きらいにさせる（攻略魂も同じ）",
+      "other": "キライにさせる（Game-e・Gamepedia）"
+    },
+    {
+      "n": 594,
+      "current": "エースの貫禄（攻略魂も同じ）",
+      "other": "エースの貫録（Game-e・Gamepedia）"
+    }
+  ],
+  "notChanged": [
+    "index.html",
+    "description_master.js",
+    "skill_master.js",
+    "tech_master.js",
+    "images/",
+    "tools/",
+    "とりつき以外のデータ"
+  ]
+}

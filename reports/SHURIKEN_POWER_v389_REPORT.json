@@ -1,0 +1,1 @@
+{"version":"v389","date":"2026-11-12","task":"しゅりけん（攻撃）のLv.10威力を48に変更（ユーザー指示）","changes":["tech_master.js ATK-051 しゅりけん：42→48（旧値は previousPowerBeforeUserCorrection2 に保存）","data.js No.393 カゲロー・No.394 カイムの攻撃威力：42→48"],"note":"Hrs-Game・Game-eのLv.10値48と一致","notChanged":["index.html","他の技・妖怪","画像"]}

@@ -1,0 +1,16 @@
+{
+ "version": "v451",
+ "title": "共有のCloudflare WorkerのURLを設定",
+ "changed": [
+  "data/share_config.js の workerUrl に https://yw3-share.passessed83e.workers.dev を設定。GitHub Pagesで開いた大辞典の「共有URLを作ってコピー」が画像つきの短いURL（/s/ID）になる"
+ ],
+ "notChanged": "index.html を含むほかのファイル、機能、データ、計算、ZIPの作り方",
+ "checked": [
+  "Workerのトップ（/）が大辞典へ302で移動することを確認（worker.jsが動いている）"
+ ],
+ "unverified": [
+  "KV（SHARES）のつなぎ込み",
+  "GitHub Pagesからの実際の共有URL作成",
+  "Xでの画像カード表示"
+ ]
+}

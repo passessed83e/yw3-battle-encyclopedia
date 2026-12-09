@@ -1,0 +1,4958 @@
+{
+ "tool": "yw3-ultimate-range-tool",
+ "format": 1,
+ "exportedAt": "2026-11-10T01:57:27.750Z",
+ "total": 698,
+ "done": 698,
+ "position": {
+  "index": 697,
+  "officialNo": 698
+ },
+ "patterns": [
+  {
+   "id": 1,
+   "cells": "000000000"
+  },
+  {
+   "id": 2,
+   "cells": "000111111"
+  },
+  {
+   "id": 3,
+   "cells": "111111000"
+  },
+  {
+   "id": 4,
+   "cells": "010010010"
+  },
+  {
+   "id": 5,
+   "cells": "000000111"
+  },
+  {
+   "id": 6,
+   "cells": "111000000"
+  },
+  {
+   "id": 7,
+   "cells": "101010101"
+  },
+  {
+   "id": 8,
+   "cells": "010111010"
+  },
+  {
+   "id": 9,
+   "cells": "010101010"
+  },
+  {
+   "id": 10,
+   "cells": "101101101"
+  },
+  {
+   "id": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "id": 12,
+   "cells": "111010010"
+  },
+  {
+   "id": 13,
+   "cells": "100110011"
+  },
+  {
+   "id": 14,
+   "cells": "100010001"
+  }
+ ],
+ "cellsOrder": "上段左→上段右→中段→下段（図の見た目どおり）。?は不明マス",
+ "ranges": [
+  {
+   "officialNo": 1,
+   "name": "アチャー",
+   "ultimate": "イチかバチかショット",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 2,
+   "name": "枕返し",
+   "ultimate": "エクストリーム枕投げ",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 3,
+   "name": "ぶようじん坊",
+   "ultimate": "ツンツンようじ",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 4,
+   "name": "がらあきん坊",
+   "ultimate": "さみだれようじ",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 5,
+   "name": "さきがけの助",
+   "ultimate": "きりこみ一番",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 6,
+   "name": "ダラケ刀",
+   "ultimate": "だらけチョップ",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 7,
+   "name": "ザンバラ刀",
+   "ultimate": "ザンバラッシュ",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 8,
+   "name": "ダララだんびら",
+   "ultimate": "怪刀だんびら",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 9,
+   "name": "かたづ家来",
+   "ultimate": "おかたづけの陣",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 10,
+   "name": "アライ魔将",
+   "ultimate": "ピカピカ除菌の術",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 11,
+   "name": "獅子まる",
+   "ultimate": "刀はまだ早い拳！",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 12,
+   "name": "万尾獅子",
+   "ultimate": "開眼・獅子抜刀",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 13,
+   "name": "おこ武者",
+   "ultimate": "激おこプンプン斬り",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 14,
+   "name": "くしゃ武者",
+   "ultimate": "むしゃくしゃアタック",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 15,
+   "name": "なまはげ",
+   "ultimate": "悪い子イネガー",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 16,
+   "name": "なまなまはげ",
+   "ultimate": "恐怖のなまなま祭り",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 17,
+   "name": "ちからモチ",
+   "ultimate": "モチモチ拳",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 18,
+   "name": "やきモチ",
+   "ultimate": "やきモチ拳",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 19,
+   "name": "一瞬ボーイ",
+   "ultimate": "瞬間エモーションラン",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 20,
+   "name": "寝ブタ",
+   "ultimate": "ブーブーグゥ",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 21,
+   "name": "ねぶた",
+   "ultimate": "ねぶたでらっせ～ら～",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 22,
+   "name": "ひつま武士",
+   "ultimate": "みなぎるウナギール",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 23,
+   "name": "ひまつ武士",
+   "ultimate": "ひまつぶし斬り",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 24,
+   "name": "ダメジャー",
+   "ultimate": "やけくそフルスイング",
+   "pattern": 5,
+   "cells": "000000111"
+  },
+  {
+   "officialNo": 25,
+   "name": "ダメジャナイン",
+   "ultimate": "豪快ジャストミート",
+   "pattern": 5,
+   "cells": "000000111"
+  },
+  {
+   "officialNo": 26,
+   "name": "カブトさん",
+   "ultimate": "かぶってカブト",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 27,
+   "name": "ゲンマ将軍",
+   "ultimate": "ゲンマ斬",
+   "pattern": 5,
+   "cells": "000000111"
+  },
+  {
+   "officialNo": 28,
+   "name": "黄泉ゲンスイ",
+   "ultimate": "黄泉送り",
+   "pattern": 5,
+   "cells": "000000111"
+  },
+  {
+   "officialNo": 29,
+   "name": "おにぎり侍",
+   "ultimate": "鬼斬り一閃",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 30,
+   "name": "焼きおに斬り",
+   "ultimate": "焼き鬼斬り",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 31,
+   "name": "あかなめ",
+   "ultimate": "べろりんぺろんちょ",
+   "pattern": 5,
+   "cells": "000000111"
+  },
+  {
+   "officialNo": 32,
+   "name": "総ナメ",
+   "ultimate": "総舌レッドカーペット",
+   "pattern": 5,
+   "cells": "000000111"
+  },
+  {
+   "officialNo": 33,
+   "name": "ガチン小僧",
+   "ultimate": "マジガチキーーック！",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 34,
+   "name": "天下無僧",
+   "ultimate": "天下無双のワンパン",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 35,
+   "name": "泥田坊",
+   "ultimate": "田を返せ～田を返せ～",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 36,
+   "name": "ニクヤ鬼",
+   "ultimate": "プリーズプリーズ肉！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 37,
+   "name": "シラ切りスズメ",
+   "ultimate": "知らぬ存ぜぬ斬",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 38,
+   "name": "ベンケイ",
+   "ultimate": "九九九刀",
+   "pattern": 12,
+   "cells": "111010010"
+  },
+  {
+   "officialNo": 39,
+   "name": "からくりベンケイ",
+   "ultimate": "からくりマシンガン",
+   "pattern": 12,
+   "cells": "111010010"
+  },
+  {
+   "officialNo": 40,
+   "name": "メラメライオン",
+   "ultimate": "正拳バーニング",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 41,
+   "name": "グラグライオン",
+   "ultimate": "大地わり",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 42,
+   "name": "とどろき獅子",
+   "ultimate": "轟のかまえ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 43,
+   "name": "しょうブシ",
+   "ultimate": "真剣大バクチ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 44,
+   "name": "まさむね",
+   "ultimate": "名刀マサムネ",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 45,
+   "name": "むらまさ",
+   "ultimate": "妖刀ムラマサ",
+   "pattern": 5,
+   "cells": "000000111"
+  },
+  {
+   "officialNo": 46,
+   "name": "くさなぎ",
+   "ultimate": "神剣クサナギ",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 47,
+   "name": "フユニャン",
+   "ultimate": "ど根性ストレート肉球",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 48,
+   "name": "妖怪ガッツK",
+   "ultimate": "ファイナルガッツ！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 49,
+   "name": "妖怪ガッツF",
+   "ultimate": "青春ガッツ！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 50,
+   "name": "いばる～ん",
+   "ultimate": "いばりんボカ～ン！",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 51,
+   "name": "やまと",
+   "ultimate": "やまとクラッシュ",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 52,
+   "name": "カブキ猿",
+   "ultimate": "大見得ボンバー",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 53,
+   "name": "クワノ武士",
+   "ultimate": "おおバサミ",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 54,
+   "name": "クワガ大将",
+   "ultimate": "地獄バサミ",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 55,
+   "name": "オオクワノ神",
+   "ultimate": "大切断",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 56,
+   "name": "マスクドニャーン",
+   "ultimate": "タイガークロスニャン",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 57,
+   "name": "モモタロニャン",
+   "ultimate": "きびだんご斬り",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 58,
+   "name": "ニャン騎士",
+   "ultimate": "ニャクスキャリバー",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 59,
+   "name": "ブリー隊長",
+   "ultimate": "ビクトリアーーーン！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 60,
+   "name": "ブリー元帥",
+   "ultimate": "最高機密指令である！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 61,
+   "name": "鬼食い",
+   "ultimate": "まるのみ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 62,
+   "name": "いのちとり",
+   "ultimate": "お命いただきます",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 63,
+   "name": "ヒカリオロチ",
+   "ultimate": "閃光ドラゴンラッシュ",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 64,
+   "name": "鬼蜘蛛",
+   "ultimate": "真空鬼神拳",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 65,
+   "name": "ハンゾウ",
+   "ultimate": "忍法スズメバチの術",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 66,
+   "name": "コタロウ",
+   "ultimate": "風魔流五月雨殺法",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 67,
+   "name": "椿姫",
+   "ultimate": "つやめき椿シャイン",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 68,
+   "name": "さかさっ傘",
+   "ultimate": "ブワっと北風",
+   "pattern": 9,
+   "cells": "010101010"
+  },
+  {
+   "officialNo": 69,
+   "name": "化け草履",
+   "ultimate": "アイム ゾーリー",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 70,
+   "name": "パッカー",
+   "ultimate": "晴れ晴れパッカーン",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 71,
+   "name": "口すべらし",
+   "ultimate": "おすべりアイスリンク",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 72,
+   "name": "ズルズルづる",
+   "ultimate": "びろ～んビンタ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 73,
+   "name": "かぜカモ",
+   "ultimate": "はくしょんスパイク",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 74,
+   "name": "つづかな僧",
+   "ultimate": "ポクチン念仏",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 75,
+   "name": "やめたい師",
+   "ultimate": "やめはめ波",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 76,
+   "name": "もうせん和尚",
+   "ultimate": "スーパーやめはめ波",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 77,
+   "name": "わすれん帽",
+   "ultimate": "スグワスレ～ル",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 78,
+   "name": "メゾン・ドワスレ",
+   "ultimate": "記憶にございません！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 79,
+   "name": "ばか頭巾",
+   "ultimate": "おバカワールド",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 80,
+   "name": "そらミミズク",
+   "ultimate": "空耳つむじ風アワー",
+   "pattern": 9,
+   "cells": "010101010"
+  },
+  {
+   "officialNo": 81,
+   "name": "じごくミミズク",
+   "ultimate": "地獄耳ロックフェス",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 82,
+   "name": "ナンデナン",
+   "ultimate": "ナンでバトってるん？",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 83,
+   "name": "そーナンだー",
+   "ultimate": "へー回復ナンだー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 84,
+   "name": "のっぺら坊",
+   "ultimate": "ザ・無表情",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 85,
+   "name": "ハナホ人",
+   "ultimate": "ほじほじほ～じほじ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 86,
+   "name": "ひじょうぐち",
+   "ultimate": "脱出ダッシュでGO！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 87,
+   "name": "まるナゲット",
+   "ultimate": "まるなげキラーパス",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 88,
+   "name": "ピントコーン",
+   "ultimate": "なんかピンとこない話",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 89,
+   "name": "カラヤブリ",
+   "ultimate": "むき卵つるりん波！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 90,
+   "name": "わらえ姉",
+   "ultimate": "ちゅ～ちゅ～ドレイン",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 91,
+   "name": "青くちびる",
+   "ultimate": "魂すぃ～キッスブルー",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 92,
+   "name": "バクロ婆",
+   "ultimate": "愛のビンタ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 93,
+   "name": "ババァーン",
+   "ultimate": "大音量ババァーン！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 94,
+   "name": "ドクロ婆",
+   "ultimate": "ホネホネチョップ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 95,
+   "name": "モテモ天",
+   "ultimate": "いやしのなげキッス",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 96,
+   "name": "モテマクール",
+   "ultimate": "ボクのハート天国",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 97,
+   "name": "モテヌス",
+   "ultimate": "恋こがれファイヤー",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 98,
+   "name": "一旦ゴメン",
+   "ultimate": "その場しのぎの術",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 99,
+   "name": "あやまり倒し",
+   "ultimate": "土下座deドミノ",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 100,
+   "name": "こえんら",
+   "ultimate": "つむじ風ひゅるるん",
+   "pattern": 9,
+   "cells": "010101010"
+  },
+  {
+   "officialNo": 101,
+   "name": "えんらえんら",
+   "ultimate": "めくれるトルネード",
+   "pattern": 9,
+   "cells": "010101010"
+  },
+  {
+   "officialNo": 102,
+   "name": "でんぱく小僧",
+   "ultimate": "デンデンショック",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 103,
+   "name": "でんじん",
+   "ultimate": "でんじんサンダー",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 104,
+   "name": "おでんじん",
+   "ultimate": "命のアツアツおでん",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 105,
+   "name": "はつでんしん",
+   "ultimate": "メガギガチャージ",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 106,
+   "name": "Ｕ.Ｓ.Ｏ.",
+   "ultimate": "宇宙最強ビーム（嘘）",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 107,
+   "name": "アペリカン",
+   "ultimate": "アペーリキャーン！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 108,
+   "name": "フウ２",
+   "ultimate": "しょぼぼん普通オーラ",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 109,
+   "name": "スットン卿",
+   "ultimate": "すっとこ素っ頓狂",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 110,
+   "name": "家ーイ",
+   "ultimate": "パーティーズ・ハイ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 111,
+   "name": "レインボーン",
+   "ultimate": "虹色のキャンディポップ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 112,
+   "name": "ペラペライオン",
+   "ultimate": "ペラペラメラメーラ",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 113,
+   "name": "まぼ老師",
+   "ultimate": "ひとだま祭り・幻",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 114,
+   "name": "かげ老師",
+   "ultimate": "ひとだま祭り・影",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 115,
+   "name": "ほう老師",
+   "ultimate": "ほうろう世界",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 116,
+   "name": "さとりちゃん",
+   "ultimate": "三つ目読心術",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 117,
+   "name": "よつめ",
+   "ultimate": "四つ目読心術",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 118,
+   "name": "うんがい鏡",
+   "ultimate": "かがみよかがみ",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 119,
+   "name": "うんがい三面鏡",
+   "ultimate": "あわせ鏡のむこうがわ",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 120,
+   "name": "ヤミ鏡",
+   "ultimate": "まっくらワールド",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 121,
+   "name": "セバスチャン",
+   "ultimate": "完璧なおもてなし",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 122,
+   "name": "せいでん鬼",
+   "ultimate": "静電気スパーキング",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 123,
+   "name": "なぞトキ",
+   "ultimate": "ナゾの席替えタイム",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 124,
+   "name": "紙かくし",
+   "ultimate": "ちゃんと拭きたまえ～",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 125,
+   "name": "ヒマ神",
+   "ultimate": "こんなにもヒマな世界",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 126,
+   "name": "ミス・テリー",
+   "ultimate": "ナゾナゾなゾーン",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 127,
+   "name": "ニャン魔女",
+   "ultimate": "マジ猫ファイニャー",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 128,
+   "name": "オトナカイ",
+   "ultimate": "大人買いのおすそわけ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 129,
+   "name": "天狗",
+   "ultimate": "うちわ大旋風",
+   "pattern": 9,
+   "cells": "010101010"
+  },
+  {
+   "officialNo": 130,
+   "name": "ほむら天狗",
+   "ultimate": "ほむらタイフーン",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 131,
+   "name": "キュウビ",
+   "ultimate": "紅蓮地獄",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 132,
+   "name": "犬神",
+   "ultimate": "氷結地獄",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 133,
+   "name": "ぬえ",
+   "ultimate": "雷電落とし",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 134,
+   "name": "風魔猿",
+   "ultimate": "風魔ライデン",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 135,
+   "name": "鬼ガマ",
+   "ultimate": "鬼術ガマ瀑布",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 136,
+   "name": "酒呑童子",
+   "ultimate": "炎刃・鬼ごろし",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 137,
+   "name": "バニー・ミント",
+   "ultimate": "切り札はハートのA",
+   "pattern": 10,
+   "cells": "101101101"
+  },
+  {
+   "officialNo": 138,
+   "name": "スノーラビィ",
+   "ultimate": "白の恋物語",
+   "pattern": 10,
+   "cells": "101101101"
+  },
+  {
+   "officialNo": 139,
+   "name": "マイッカー",
+   "ultimate": "危険！まあいいか運転",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 140,
+   "name": "だるだるま",
+   "ultimate": "ぶっとび頭突き",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 141,
+   "name": "だるまっちょ",
+   "ultimate": "かっとびバスター",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 142,
+   "name": "ゴリだるま",
+   "ultimate": "ゴリおしストレート",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 143,
+   "name": "うらや飯",
+   "ultimate": "突撃となりのうらや飯",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 144,
+   "name": "プライ丼",
+   "ultimate": "極太海老天落とし",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 145,
+   "name": "迷い車",
+   "ultimate": "あっちこっち珍道中",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 146,
+   "name": "だっせんしゃ",
+   "ultimate": "あっちむいて砲",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 147,
+   "name": "ドキ土器",
+   "ultimate": "縄文ハートブレイク",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 148,
+   "name": "怒気ドキ土器",
+   "ultimate": "ドキドキ土器ブレイク",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 149,
+   "name": "ムリカベ",
+   "ultimate": "がっちりガード",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 150,
+   "name": "むりだ城",
+   "ultimate": "不落のむりだ城",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 151,
+   "name": "シロカベ",
+   "ultimate": "石垣おとし",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 152,
+   "name": "グレるりん",
+   "ultimate": "つっぱりメンチ",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 153,
+   "name": "ゴクドー",
+   "ultimate": "極道にらみ",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 154,
+   "name": "アニ鬼",
+   "ultimate": "地獄のケツバット",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 155,
+   "name": "ブルックりん",
+   "ultimate": "詳細なし",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 156,
+   "name": "あまん汁",
+   "ultimate": "人気スイーツあまん汁",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 157,
+   "name": "ギュウ汁",
+   "ultimate": "ギュウ汁マゼバーン",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 158,
+   "name": "ポン骨",
+   "ultimate": "ポンコツ・オーバー！",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 159,
+   "name": "リボーン",
+   "ultimate": "リボボボーン！",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 160,
+   "name": "ヨロイさん",
+   "ultimate": "鋼鉄ヨロイがため",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 161,
+   "name": "モノマネキン",
+   "ultimate": "守護神のマネ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 162,
+   "name": "オーバーガー",
+   "ultimate": "オーマイミートがっ！",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 163,
+   "name": "魔ウンテン",
+   "ultimate": "どけどけそこどけ～！",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 164,
+   "name": "トオセンボン",
+   "ultimate": "とおせんブロック",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 165,
+   "name": "くろがねセンボン",
+   "ultimate": "くろがねビンタ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 166,
+   "name": "すもうどん",
+   "ultimate": "ごっつぁんで素うどん",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 167,
+   "name": "横綱うどん",
+   "ultimate": "千秋楽うどん拳",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 168,
+   "name": "あっそう山",
+   "ultimate": "あっそ！",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 169,
+   "name": "あそっ火山",
+   "ultimate": "あっそうだ！",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 170,
+   "name": "モレゾウ",
+   "ultimate": "もじもじビンタ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 171,
+   "name": "プルファント",
+   "ultimate": "ぷるぷるビンタ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 172,
+   "name": "ガマンモス",
+   "ultimate": "忍耐バカの壁",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 173,
+   "name": "雷蔵",
+   "ultimate": "天罰の一突き",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 174,
+   "name": "ヒライ神",
+   "ultimate": "どんがらがっしゃん！",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 175,
+   "name": "あっけら艦",
+   "ultimate": "あっけらかんのポ～イ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 176,
+   "name": "シレイ艦",
+   "ultimate": "全力進撃ヨーソロー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 177,
+   "name": "あせっか鬼",
+   "ultimate": "ギトギトウォール",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 178,
+   "name": "シングコング",
+   "ultimate": "魂のウーハーボイス",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 179,
+   "name": "カメッパ",
+   "ultimate": "カメッパでスパコ～ン",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 180,
+   "name": "おくらいり",
+   "ultimate": "お蔵入り案件ガード",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 181,
+   "name": "カクさん",
+   "ultimate": "迷惑拡散テェヘンダー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 182,
+   "name": "ふじのやま",
+   "ultimate": "ウルトラしこふみ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 183,
+   "name": "さくらのじま",
+   "ultimate": "夜桜しこふみ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 184,
+   "name": "ドウカク",
+   "ultimate": "突撃こっぱみじん",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 185,
+   "name": "ギンカク",
+   "ultimate": "いぶし銀ガード",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 186,
+   "name": "キンカク",
+   "ultimate": "さよなら大金星",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 187,
+   "name": "プラチナカク",
+   "ultimate": "高級プラチナガード",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 188,
+   "name": "イヌニャン",
+   "ultimate": "犬猫ワンニャン肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 189,
+   "name": "武者かぶと",
+   "ultimate": "超力ツノクラッシュ",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 190,
+   "name": "かぶと無双",
+   "ultimate": "暴走ツノブレイク",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 191,
+   "name": "オオツノノ神",
+   "ultimate": "爆裂ツノファイナル",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 192,
+   "name": "キンタロニャン",
+   "ultimate": "斬撃のまさかり",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 193,
+   "name": "ステーキング",
+   "ultimate": "極厚ウェルダーン！",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 194,
+   "name": "ロボニャン",
+   "ultimate": "ボウギョモードニャン",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 195,
+   "name": "ロボニャンF型",
+   "ultimate": "アイルビー自バーック",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 196,
+   "name": "ロボニャンＵＳＡ",
+   "ultimate": "エンタメ爆発ショー",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 197,
+   "name": "ゴルニャン",
+   "ultimate": "ゴールデンニャンダー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 198,
+   "name": "だいだらぼっち",
+   "ultimate": "天地崩壊",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 199,
+   "name": "うみぼうず",
+   "ultimate": "黒潮ガード",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 200,
+   "name": "大ガマ",
+   "ultimate": "大ガマ変化の術",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 201,
+   "name": "大やもり",
+   "ultimate": "秘術・化けやもり",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 202,
+   "name": "赤鬼",
+   "ultimate": "怒りの金棒",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 203,
+   "name": "青鬼",
+   "ultimate": "冷徹の金棒",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 204,
+   "name": "黒鬼",
+   "ultimate": "悪夢の金棒",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 205,
+   "name": "カブキロイド",
+   "ultimate": "百花繚乱雨あられ",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 206,
+   "name": "ザ・シャーク",
+   "ultimate": "ザ・シャーキンプレス",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 207,
+   "name": "エル・シャクレロ",
+   "ultimate": "シャクレロの雄叫び",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 208,
+   "name": "スカイシャリマン",
+   "ultimate": "シャリＢＡＮＮＮ！",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 209,
+   "name": "びきゃく",
+   "ultimate": "美脚でうっぷん",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 210,
+   "name": "ピヨピヨコ",
+   "ultimate": "ぴよぴよノックアウト",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 211,
+   "name": "ほっとけーキ",
+   "ultimate": "ほっとけないでショー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 212,
+   "name": "いきあたりバッタ",
+   "ultimate": "いきあたりばったり斬り",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 213,
+   "name": "しゃれこ婦人",
+   "ultimate": "シャレオツ☆傘刺し",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 214,
+   "name": "カラカラさん",
+   "ultimate": "ハイカラ☆パラソル",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 215,
+   "name": "ほね美人",
+   "ultimate": "おしゃんちっく☆雨",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 216,
+   "name": "セミまる",
+   "ultimate": "みんみん斬り",
+   "pattern": 5,
+   "cells": "000000111"
+  },
+  {
+   "officialNo": 217,
+   "name": "カゲまる",
+   "ultimate": "忍法・影走り",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 218,
+   "name": "ヒグラシまる",
+   "ultimate": "忍法・神風おこし",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 219,
+   "name": "こてんパン",
+   "ultimate": "今日もコテンパン祭り",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 220,
+   "name": "大化ケット",
+   "ultimate": "デンプシーロールパン",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 221,
+   "name": "さむガリ",
+   "ultimate": "ガリガリつらら",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 222,
+   "name": "ガリ王子",
+   "ultimate": "ガリガリ大寒波",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 223,
+   "name": "あつガルル",
+   "ultimate": "熱気ムンムン波",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 224,
+   "name": "アンビリバ坊",
+   "ultimate": "びっくるくるパンチ",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 225,
+   "name": "バッド坊や",
+   "ultimate": "バッド☆炎怒",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 226,
+   "name": "激辛ボーイ",
+   "ultimate": "激辛ヒーヒー拳",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 227,
+   "name": "つらがわり",
+   "ultimate": "顔面お色直し",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 228,
+   "name": "一つ目小僧",
+   "ultimate": "まやかしの瞳",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 229,
+   "name": "コンたん",
+   "ultimate": "魂胆みえみえヒール",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 230,
+   "name": "わかランナー",
+   "ultimate": "止まり方わからん走",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 231,
+   "name": "寝コロンブス",
+   "ultimate": "ゴーゴー！新大陸",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 232,
+   "name": "デモネード",
+   "ultimate": "でもでもスカッシュ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 233,
+   "name": "バク",
+   "ultimate": "ネムケムリ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 234,
+   "name": "ハク",
+   "ultimate": "白昼夢",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 235,
+   "name": "おバク様",
+   "ultimate": "ねんねんコロリガス",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 236,
+   "name": "江戸っ子パンダ",
+   "ultimate": "こちとらパンダでぃ！",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 237,
+   "name": "大江戸忍者パンダ",
+   "ultimate": "白黒つけるぜぃ！",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 238,
+   "name": "カンペちゃん",
+   "ultimate": "お手柔らかに！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 239,
+   "name": "無茶ぶりっ子",
+   "ultimate": "バラまいちゃってよ！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 240,
+   "name": "ノガッパ",
+   "ultimate": "メガ滝おとし",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 241,
+   "name": "たびガッパ",
+   "ultimate": "げきりゅう一閃",
+   "pattern": 5,
+   "cells": "000000111"
+  },
+  {
+   "officialNo": 242,
+   "name": "なみガッパ",
+   "ultimate": "なみのり一閃",
+   "pattern": 5,
+   "cells": "000000111"
+  },
+  {
+   "officialNo": 243,
+   "name": "ジバニャン",
+   "ultimate": "ひゃくれつ肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 244,
+   "name": "B-ジバニャン",
+   "ultimate": "アカネコBランチャー",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 245,
+   "name": "ジバニャンＳ",
+   "ultimate": "ひゃくれつ肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 246,
+   "name": "ジバニャン劉備",
+   "ultimate": "ひゃくれつ肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 247,
+   "name": "アカマル",
+   "ultimate": "元祖アカマル肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 248,
+   "name": "トゲニャン",
+   "ultimate": "チクチク肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 249,
+   "name": "ワルニャン",
+   "ultimate": "ツッパリ夜露死苦！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 250,
+   "name": "ブチニャン",
+   "ultimate": "百万倍返し肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 251,
+   "name": "コマさん",
+   "ultimate": "ひとだま乱舞",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 252,
+   "name": "ししコマ",
+   "ultimate": "ひとだまバースト",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 253,
+   "name": "B-コマさん",
+   "ultimate": "シロイヌＢランチャー",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 254,
+   "name": "コマさんＳ",
+   "ultimate": "ひとだま乱舞",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 255,
+   "name": "コマさん孫策",
+   "ultimate": "ひとだま乱舞",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 256,
+   "name": "ジバコマ",
+   "ultimate": "ニャンげーひとだま",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 257,
+   "name": "コマじろう",
+   "ultimate": "風来サンダー",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 258,
+   "name": "とらじろう",
+   "ultimate": "稲妻クレイジー",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 259,
+   "name": "コマじろうＳ",
+   "ultimate": "風来サンダー",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 260,
+   "name": "雨女",
+   "ultimate": "私の恋は雨模様",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 261,
+   "name": "ばくそく",
+   "ultimate": "爆裂スタートダッシュ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 262,
+   "name": "ナンスカンク",
+   "ultimate": "スカしてイイすか？",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 263,
+   "name": "おきラクーン",
+   "ultimate": "お気楽スプラッシュ",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 264,
+   "name": "おとなブル",
+   "ultimate": "苦すぎた大人の味",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 265,
+   "name": "たまのこし",
+   "ultimate": "のれるモンナラー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 266,
+   "name": "キュン太郎",
+   "ultimate": "ハートにキュン！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 267,
+   "name": "ズキュキュン太",
+   "ultimate": "ズキュキュン・ラブ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 268,
+   "name": "裏キュン太",
+   "ultimate": "裏キュン・ラブ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 269,
+   "name": "ケマモン",
+   "ultimate": "ケマモト特産パンチ",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 270,
+   "name": "ワンダーニャン",
+   "ultimate": "ニャッサーソード",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 271,
+   "name": "ジェットニャン",
+   "ultimate": "大空ジェット肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 272,
+   "name": "サルニャン",
+   "ultimate": "モンキー炸裂パンチ",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 273,
+   "name": "トムニャン",
+   "ultimate": "ワンハンドレッド肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 274,
+   "name": "ＫＫブラザーズ",
+   "ultimate": "Ｋ＆Ｋ兄弟愛ビーム",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 275,
+   "name": "ゆきおんな",
+   "ultimate": "ゆきんこシャーベット",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 276,
+   "name": "ふぶき姫",
+   "ultimate": "キラキラ雪化粧",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 277,
+   "name": "百鬼姫",
+   "ultimate": "ときめき☆百鬼夜行",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 278,
+   "name": "メロンニャン",
+   "ultimate": "メロメロ肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 279,
+   "name": "ミカンニャン",
+   "ultimate": "もぎたてビタニャンＣ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 280,
+   "name": "キウイニャン",
+   "ultimate": "うぶ毛バリヤー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 281,
+   "name": "ブドウニャン",
+   "ultimate": "つぶぞろいバディ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 282,
+   "name": "イチゴニャン",
+   "ultimate": "ベリーファイニャー",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 283,
+   "name": "スイカニャン",
+   "ultimate": "ププププ種鉄砲",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 284,
+   "name": "サファイニャン",
+   "ultimate": "ひんやりブルー肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 285,
+   "name": "エメラルニャン",
+   "ultimate": "さわやかグリーン肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 286,
+   "name": "ルビーニャン",
+   "ultimate": "じょうねつレッド肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 287,
+   "name": "トパニャン",
+   "ultimate": "つぶつぶオレンジ肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 288,
+   "name": "ダイヤニャン",
+   "ultimate": "１００カラット肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 289,
+   "name": "ロボガッパ",
+   "ultimate": "ガッパーブレード",
+   "pattern": 14,
+   "cells": "100010001"
+  },
+  {
+   "officialNo": 290,
+   "name": "ロボコマ",
+   "ultimate": "モンゲービームズラ",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 291,
+   "name": "セーラーニャン",
+   "ultimate": "ゴーゴー☆ラブニャン",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 292,
+   "name": "レッドＪ",
+   "ultimate": "地獄の怨念玉",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 293,
+   "name": "マイティードッグ",
+   "ultimate": "爆裂悶景ストライク",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 294,
+   "name": "かまいたち",
+   "ultimate": "辻風スパットキル",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 295,
+   "name": "チョコボニャン",
+   "ultimate": "チョコ肉ラッシュ",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 296,
+   "name": "モーグリニャン",
+   "ultimate": "究極魔法アルテニャ",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 297,
+   "name": "ぷにニャン",
+   "ultimate": "ぷにぷにコンボニャン",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 298,
+   "name": "ぷにコマ",
+   "ultimate": "ぷにぷにコンボズラ",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 299,
+   "name": "スシジバ",
+   "ultimate": "マグロづくし肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 300,
+   "name": "天コマ",
+   "ultimate": "アゲ天乱舞",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 301,
+   "name": "河童",
+   "ultimate": "カッパッ波ー！",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 302,
+   "name": "水虎",
+   "ultimate": "大河の暴れ水",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 303,
+   "name": "マスターニャーダ",
+   "ultimate": "無限のホースパワー",
+   "pattern": 12,
+   "cells": "111010010"
+  },
+  {
+   "officialNo": 304,
+   "name": "烏天狗",
+   "ultimate": "烏羽の突風",
+   "pattern": 9,
+   "cells": "010101010"
+  },
+  {
+   "officialNo": 305,
+   "name": "カルラ",
+   "ultimate": "迦楼羅焔",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 306,
+   "name": "から傘お化け",
+   "ultimate": "カラカラからっ風",
+   "pattern": 9,
+   "cells": "010101010"
+  },
+  {
+   "officialNo": 307,
+   "name": "モ作",
+   "ultimate": "さぐりさぐりの治療",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 308,
+   "name": "ハーモリー",
+   "ultimate": "♪癒しのハーモニー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 309,
+   "name": "うらやましろう",
+   "ultimate": "うらめしハンド",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 310,
+   "name": "つまみぐいのすけ",
+   "ultimate": "奥義・つまみ神拳",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 311,
+   "name": "ワカメくん",
+   "ultimate": "名物ワカメ音頭",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 312,
+   "name": "ワカメ☆スター",
+   "ultimate": "魅惑の海藻カーニバル",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 313,
+   "name": "コンブさん",
+   "ultimate": "コンブ・デ・マンボ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 314,
+   "name": "メカブちゃん",
+   "ultimate": "情熱メカブサンバ！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 315,
+   "name": "モズク先生",
+   "ultimate": "ヌメヌメ吸うだら節",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 316,
+   "name": "ひも爺",
+   "ultimate": "ひもじインパクト",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 317,
+   "name": "くいい爺",
+   "ultimate": "食い意地クレイジー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 318,
+   "name": "こめ爺",
+   "ultimate": "炊き立てインパクト",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 319,
+   "name": "ハングリーＧ",
+   "ultimate": "hungry-G？",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 320,
+   "name": "キズナメコ",
+   "ultimate": "なめときゃ治りんこ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 321,
+   "name": "キズナース",
+   "ultimate": "ナメナメ集中治療",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 322,
+   "name": "砂夫",
+   "ultimate": "砂夫の素直な砂",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 323,
+   "name": "大山砂夫",
+   "ultimate": "大山砂夫と申します。",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 324,
+   "name": "風呂ずきん",
+   "ultimate": "至福のバスタイム",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 325,
+   "name": "ふろーラル",
+   "ultimate": "フローラル泡ウェーブ",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 326,
+   "name": "アフロ１３",
+   "ultimate": "無重力アフロパワー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 327,
+   "name": "テンテコ米",
+   "ultimate": "てんてこ舞の舞の舞",
+   "pattern": 12,
+   "cells": "111010010"
+  },
+  {
+   "officialNo": 328,
+   "name": "あしたガール",
+   "ultimate": "がんばれトゥモロー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 329,
+   "name": "どっちつかず",
+   "ultimate": "どっちらけビーム",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 330,
+   "name": "ポチッ",
+   "ultimate": "ワンクリック自爆",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 331,
+   "name": "ウキウキビ",
+   "ultimate": "いやしウキウキ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 332,
+   "name": "トキメキビ",
+   "ultimate": "ほっこりトキメキ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 333,
+   "name": "びんボーイ",
+   "ultimate": "アレコレちょーだいん！",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 334,
+   "name": "お金ナイダー",
+   "ultimate": "なけなしのコバンダー",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 335,
+   "name": "らくてん童",
+   "ultimate": "おきらくヒーロー参上",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 336,
+   "name": "ざしきわらし",
+   "ultimate": "無邪気ワールド",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 337,
+   "name": "ざしきわら神",
+   "ultimate": "五殻豊穣の舞",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 338,
+   "name": "ぜっこう蝶",
+   "ultimate": "絶好調ヘブン",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 339,
+   "name": "ゼッコウ蝶",
+   "ultimate": "絶交オーラ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 340,
+   "name": "サイコウ蝶",
+   "ultimate": "サイコ～フィーバー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 341,
+   "name": "アゲアゲハ",
+   "ultimate": "アゲアゲミラクル",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 342,
+   "name": "くだん",
+   "ultimate": "いやしの吉兆",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 343,
+   "name": "大くだん",
+   "ultimate": "猪突モー進撃！",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 344,
+   "name": "どんちゃん",
+   "ultimate": "どんちゃんさわぎ！",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 345,
+   "name": "晴れ男",
+   "ultimate": "晴れ晴れファイヤー",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 346,
+   "name": "サンタク老師",
+   "ultimate": "三択プレゼント",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 347,
+   "name": "ふくろじじい",
+   "ultimate": "一択プレゼント",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 348,
+   "name": "カンガエルー",
+   "ultimate": "よく考えられた蹴り",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 349,
+   "name": "はなしカミ",
+   "ultimate": "癒しのカミカミ説法",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 350,
+   "name": "サンデーパパ",
+   "ultimate": "サンデ揉んでサンデー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 351,
+   "name": "ガッテンマイヤー",
+   "ultimate": "いやしてガッテン！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 352,
+   "name": "エコロ爺",
+   "ultimate": "リサイクルHP",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 353,
+   "name": "イーセンイッテル",
+   "ultimate": "シンクロナーイス！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 354,
+   "name": "カントリーバァバ",
+   "ultimate": "バァバの焼きたてパン",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 355,
+   "name": "ホノボーノ",
+   "ultimate": "ほのぼのフィールド",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 356,
+   "name": "ヒョウヘンヌ",
+   "ultimate": "うはうはフィールド",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 357,
+   "name": "ヒョウヘンナ",
+   "ultimate": "うひゃひゃゾーン",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 358,
+   "name": "キジニャン",
+   "ultimate": "鳴かズバ撃タレ舞",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 359,
+   "name": "ハッピィさん",
+   "ultimate": "元気がヨーデル体操",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 360,
+   "name": "歯磨貴婦人",
+   "ultimate": "麗しホワイトニング",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 361,
+   "name": "ロボG",
+   "ultimate": "メシハマダカノン砲",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 362,
+   "name": "さいの目入道",
+   "ultimate": "運命すごろく",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 363,
+   "name": "ゾロ目大明神",
+   "ultimate": "必中大当たり！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 364,
+   "name": "から傘魔人",
+   "ultimate": "から傘バリケード",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 365,
+   "name": "ウラシマニャン",
+   "ultimate": "オープン・ザ・救急箱",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 366,
+   "name": "いたれりつくせり",
+   "ultimate": "心づくしのおもてなし",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 367,
+   "name": "雷オトン",
+   "ultimate": "おやじの雷ロック",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 368,
+   "name": "絶オジイ",
+   "ultimate": "超絶ちゃぶ台返し",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 369,
+   "name": "聖オカン",
+   "ultimate": "おふくろさんの愛",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 370,
+   "name": "心オバア",
+   "ultimate": "ポカポカばーちゃん",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 371,
+   "name": "麒麟",
+   "ultimate": "天下泰平の響き",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 372,
+   "name": "イッカク",
+   "ultimate": "一本イットク？",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 373,
+   "name": "スピーディーW",
+   "ultimate": "速すぎワラッターW",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 374,
+   "name": "カンフーマッハ",
+   "ultimate": "マッハ飛龍脚",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 375,
+   "name": "やるせナス",
+   "ultimate": "※麦茶でやんす。",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 376,
+   "name": "チクリ魔",
+   "ultimate": "チクッテヤンカラナー",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 377,
+   "name": "ちらかし家来",
+   "ultimate": "兵どもがゴミの跡",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 378,
+   "name": "みちび鬼",
+   "ultimate": "鬼さんこちら",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 379,
+   "name": "えこひい鬼",
+   "ultimate": "特別ごひいきハンド",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 380,
+   "name": "かたのり小僧",
+   "ultimate": "肩たたき拳",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 381,
+   "name": "かたのり親方",
+   "ultimate": "四十肩がため",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 382,
+   "name": "ぎっくり男",
+   "ultimate": "腰痛バスター",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 383,
+   "name": "草くいおとこ",
+   "ultimate": "妖怪失格",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 384,
+   "name": "肉くいおとこ",
+   "ultimate": "今夜もお肉パーリー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 385,
+   "name": "ＴＥＴＳＵＹＡ",
+   "ultimate": "オールナイトゲーム",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 386,
+   "name": "ＫＡＮＴＥＴＳＵ",
+   "ultimate": "終わらない15の夜",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 387,
+   "name": "つぶや木",
+   "ultimate": "ひっさつわざなう",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 388,
+   "name": "ツリート",
+   "ultimate": "世界平和のつぶやき",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 389,
+   "name": "ネガティブーン",
+   "ultimate": "ネガティブ菌",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 390,
+   "name": "ジャネガブーン",
+   "ultimate": "ジャネガウェーブ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 391,
+   "name": "かゆかゆ",
+   "ultimate": "かゆかゆ地獄",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 392,
+   "name": "ジミー",
+   "ultimate": "ジミーな一発",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 393,
+   "name": "カゲロー",
+   "ultimate": "カゲローの舞",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 394,
+   "name": "カイム",
+   "ultimate": "こっそり一撃の舞",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 395,
+   "name": "カリカリベーコン",
+   "ultimate": "カリカリモーニング！",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 396,
+   "name": "ぎしんあん鬼",
+   "ultimate": "うたがいアイズ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 397,
+   "name": "ガ鬼",
+   "ultimate": "ガキンチョの乱",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 398,
+   "name": "あまのじゃく",
+   "ultimate": "ひねくれガス",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 399,
+   "name": "ジンギスギスカン",
+   "ultimate": "ギスギス好かーん！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 400,
+   "name": "チンギスギスハン",
+   "ultimate": "ギスギスハハハーン！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 401,
+   "name": "ヒキコウモリ",
+   "ultimate": "ヒキこもり歌",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 402,
+   "name": "トジコウモリ",
+   "ultimate": "トジこもりバラード",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 403,
+   "name": "ヤドコウモリ",
+   "ultimate": "ヤドこもりブルース",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 404,
+   "name": "かりパックン",
+   "ultimate": "元気かりパックン",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 405,
+   "name": "泥ボックン",
+   "ultimate": "元気ドロボー",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 406,
+   "name": "ギーくん",
+   "ultimate": "無線混ＬＡＮ環境構築",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 407,
+   "name": "ハッキング",
+   "ultimate": "脳内不正アクセス",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 408,
+   "name": "ひとまか仙人",
+   "ultimate": "らくらく長寿の術",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 409,
+   "name": "りもこんかくし",
+   "ultimate": "勝手に変えチャンネル",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 410,
+   "name": "ジコチュウ",
+   "ultimate": "自己中ウザイでチュー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 411,
+   "name": "じこけん王",
+   "ultimate": "自己嫌キングダム",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 412,
+   "name": "インチキン",
+   "ultimate": "イカサマシャッフル",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 413,
+   "name": "あんのジョー",
+   "ultimate": "やっぱり案の定な展開",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 414,
+   "name": "アイタタタイムズ",
+   "ultimate": "ねつぞうニュース速報",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 415,
+   "name": "ゴジダツ爺",
+   "ultimate": "津江多々き攻劇",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 416,
+   "name": "ネクラマテング",
+   "ultimate": "ネクラ木枯らし",
+   "pattern": 9,
+   "cells": "010101010"
+  },
+  {
+   "officialNo": 417,
+   "name": "ヨミテング",
+   "ultimate": "黄泉嵐",
+   "pattern": 9,
+   "cells": "010101010"
+  },
+  {
+   "officialNo": 418,
+   "name": "まてんし",
+   "ultimate": "せっかちパンチ",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 419,
+   "name": "リー夫人",
+   "ultimate": "理不尽すぎるビンタ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 420,
+   "name": "ガブニャン",
+   "ultimate": "とことん吸血",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 421,
+   "name": "カッパー",
+   "ultimate": "ディスりマクり絶口調",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 422,
+   "name": "ダリス",
+   "ultimate": "だり～っす",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 423,
+   "name": "ＵＳＡピョン",
+   "ultimate": "極太USAビーム",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 424,
+   "name": "USAピョン(アメフト)",
+   "ultimate": "メリケンタックルＵ",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 425,
+   "name": "USAピョン(マリン)",
+   "ultimate": "オーシャンダイバーＵ",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 426,
+   "name": "USAピョン(ミリタリー)",
+   "ultimate": "絶対防衛ラインＵ",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 427,
+   "name": "USAピョン(ドライビング)",
+   "ultimate": "Ｕ－１グランプリ",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 428,
+   "name": "B-USAピョン",
+   "ultimate": "ゲットBランチャー",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 429,
+   "name": "USAピョン仲達",
+   "ultimate": "極太ＵＳＡビーム",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 430,
+   "name": "ミツマタノヅチ",
+   "ultimate": "モーレツ三叉撃",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 431,
+   "name": "魔ガサス",
+   "ultimate": "魔ガサスショック",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 432,
+   "name": "ウ魔",
+   "ultimate": "ダークホース",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 433,
+   "name": "ガシャどくろ",
+   "ultimate": "レア玉キタキタの舞",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 434,
+   "name": "デビビル",
+   "ultimate": "ビビリバビデブー",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 435,
+   "name": "デビビラン",
+   "ultimate": "デビラカダブラ",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 436,
+   "name": "虫歯伯爵",
+   "ultimate": "漆黒ミュータンス",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 437,
+   "name": "百々目鬼",
+   "ultimate": "トドメの百光線",
+   "pattern": 12,
+   "cells": "111010010"
+  },
+  {
+   "officialNo": 438,
+   "name": "きらめ鬼",
+   "ultimate": "胸きゅん★キラー光線",
+   "pattern": 12,
+   "cells": "111010010"
+  },
+  {
+   "officialNo": 439,
+   "name": "ドケチング",
+   "ultimate": "ドケチの呪い",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 440,
+   "name": "ヤミまろ",
+   "ultimate": "常闇の呪い",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 441,
+   "name": "どんどろ",
+   "ultimate": "まっくろどんどん",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 442,
+   "name": "ヤミキュウビ",
+   "ultimate": "オワリノハジマリ",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 443,
+   "name": "ゼロ博士",
+   "ultimate": "カミハエールZERO",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 444,
+   "name": "Dr.カゲムラ",
+   "ultimate": "劇毒ヤブレカブレ",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 445,
+   "name": "魔天王",
+   "ultimate": "まっさきフライング王",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 446,
+   "name": "かえりタイ",
+   "ultimate": "帰りタイ帰れナイト",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 447,
+   "name": "やぶレター",
+   "ultimate": "ヨマレズの怨念",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 448,
+   "name": "てのひらがえし",
+   "ultimate": "うらぎりビビンター",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 449,
+   "name": "あしでまとい",
+   "ultimate": "粘着ヒッパレード",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 450,
+   "name": "イガイガグリ",
+   "ultimate": "イガイガおとし",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 451,
+   "name": "チクチクウニ",
+   "ultimate": "チクチクボム",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 452,
+   "name": "じめりんぼう",
+   "ultimate": "じめりんシャワー",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 453,
+   "name": "雨ふらし",
+   "ultimate": "雨雨スコール",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 454,
+   "name": "こおりんぼう",
+   "ultimate": "つめたい吐息",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 455,
+   "name": "化けあられ",
+   "ultimate": "あられ流星弾",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 456,
+   "name": "たらりん",
+   "ultimate": "鼻血ボンバー",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 457,
+   "name": "ヨコドリ",
+   "ultimate": "命よこど～り",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 458,
+   "name": "ぶんぶん鳥",
+   "ultimate": "ぶんぶんカウボーイ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 459,
+   "name": "はらおドリ",
+   "ultimate": "へんな顔プレス",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 460,
+   "name": "おともらし",
+   "ultimate": "音漏れロックフェス",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 461,
+   "name": "爆音ならし",
+   "ultimate": "パラリラ大爆走",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 462,
+   "name": "トホホギス",
+   "ultimate": "トホホの砲",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 463,
+   "name": "ブカッコウ",
+   "ultimate": "ださださスタイル",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 464,
+   "name": "死神鳥",
+   "ultimate": "奈落へGO！",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 465,
+   "name": "じんめん犬",
+   "ultimate": "おっさんかみマックス",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 466,
+   "name": "かおベロス",
+   "ultimate": "かみマックス・ツイン",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 467,
+   "name": "三途の犬",
+   "ultimate": "三途の石つぶて",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 468,
+   "name": "けうけげん",
+   "ultimate": "ファサファサ厄払い",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 469,
+   "name": "ふさふさん",
+   "ultimate": "ふさふさの世界へ・・・",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 470,
+   "name": "たいこモチ",
+   "ultimate": "さすがデス！（爆）",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 471,
+   "name": "ごまスリー",
+   "ultimate": "ごますりオベッカー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 472,
+   "name": "認MEN",
+   "ultimate": "鼻毛でてナーイヨー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 473,
+   "name": "黄ばんドール",
+   "ultimate": "黄ばミスト",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 474,
+   "name": "ふあんかん",
+   "ultimate": "念のため乱れ撃ち",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 475,
+   "name": "たらいまわし",
+   "ultimate": "ローリングたらい地獄",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 476,
+   "name": "口だけおんな",
+   "ultimate": "ぺちゃくちゃマウス",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 477,
+   "name": "おつぼね様",
+   "ultimate": "がみがみマウス",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 478,
+   "name": "ドンヨリーヌ",
+   "ultimate": "ドンヨリ砲",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 479,
+   "name": "シメッポイーナ",
+   "ultimate": "かなり湿っぽい話",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 480,
+   "name": "砂ン丘入道",
+   "ultimate": "砂サンキュー",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 481,
+   "name": "ノー砂ン丘入道",
+   "ultimate": "もう砂ノーサンキュー",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 482,
+   "name": "じがじぃさん",
+   "ultimate": "アッパレ自画自賛の舞",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 483,
+   "name": "のらりくらり",
+   "ultimate": "くねくね踊り",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 484,
+   "name": "おすべり様",
+   "ultimate": "恐怖のすべり芸",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 485,
+   "name": "おしっしょう",
+   "ultimate": "わらえま千年",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 486,
+   "name": "おひとり様",
+   "ultimate": "おひとり天国",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 487,
+   "name": "テンパるンバ",
+   "ultimate": "テンパルンバサンバ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 488,
+   "name": "こしパンダ",
+   "ultimate": "ずんだれ放浪記",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 489,
+   "name": "おならず者",
+   "ultimate": "ぷーすかスモッグ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 490,
+   "name": "へこ鬼神",
+   "ultimate": "おならハザード",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 491,
+   "name": "花子さん",
+   "ultimate": "もう呪っちゃう！",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 492,
+   "name": "呪野花子",
+   "ultimate": "呪いのラブレター",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 493,
+   "name": "ロボメン犬",
+   "ultimate": "自爆でスイマ千円",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 494,
+   "name": "けちらし",
+   "ultimate": "オケケのケッケ",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 495,
+   "name": "アンラッキィさん",
+   "ultimate": "アンラッキー体操第四",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 496,
+   "name": "ヨッチャ～",
+   "ultimate": "うっぷっぷ酔いの宵",
+   "pattern": 12,
+   "cells": "111010010"
+  },
+  {
+   "officialNo": 497,
+   "name": "しわくちゃん",
+   "ultimate": "おそろシワシワ",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 498,
+   "name": "老いらん",
+   "ultimate": "美美美ビーム",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 499,
+   "name": "ふじみ御前",
+   "ultimate": "不死不死ドレイン",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 500,
+   "name": "のぼせトンマン",
+   "ultimate": "ビバ！ゆであがり",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 501,
+   "name": "ダークニャン",
+   "ultimate": "ダークニャイトクロー",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 502,
+   "name": "決めて魔王",
+   "ultimate": "魔王のキメキメ号令",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 503,
+   "name": "おとろし",
+   "ultimate": "おとろし奇岩",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 504,
+   "name": "フゥミン",
+   "ultimate": "今夜もねむれナイト",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 505,
+   "name": "おねむの精",
+   "ultimate": "ねむねむドリーム",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 506,
+   "name": "土蜘蛛",
+   "ultimate": "土蜘蛛・土遁の術",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 507,
+   "name": "女郎蜘蛛",
+   "ultimate": "桃色ドトンドトーン",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 508,
+   "name": "オリジン",
+   "ultimate": "アトミックスター",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 509,
+   "name": "ファントム",
+   "ultimate": "幻影座流星群",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 510,
+   "name": "サキちゃん",
+   "ultimate": "アゲ揚げファイアー",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 511,
+   "name": "ねちがえる",
+   "ultimate": "ねちがえ朝シャワー",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 512,
+   "name": "バンジーきゅうす",
+   "ultimate": "吹っ切れずバンジー",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 513,
+   "name": "マイマイペース",
+   "ultimate": "のろいのマイペース",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 514,
+   "name": "ダソックス",
+   "ultimate": "本来は不要な一撃",
+   "pattern": 5,
+   "cells": "000000111"
+  },
+  {
+   "officialNo": 515,
+   "name": "アーダコンダ",
+   "ultimate": "アーじゃなくてコー！",
+   "pattern": 5,
+   "cells": "000000111"
+  },
+  {
+   "officialNo": 516,
+   "name": "ツチノコ",
+   "ultimate": "ツチノコスマイル",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 517,
+   "name": "フクリュウ",
+   "ultimate": "福福スマイル",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 518,
+   "name": "ツチノコパンダ",
+   "ultimate": "にっこりパンダ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 519,
+   "name": "ツチノコ星人",
+   "ultimate": "未知との遭遇パワー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 520,
+   "name": "からみぞん",
+   "ultimate": "からまれゾーン",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 521,
+   "name": "こんがらギャル",
+   "ultimate": "チョベリバスター",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 522,
+   "name": "オッタマゲーター",
+   "ultimate": "びっくり驚愕のアゴ力",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 523,
+   "name": "ナンモナイト",
+   "ultimate": "ナンデモナイヨ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 524,
+   "name": "カイーギョ",
+   "ultimate": "ゴイスー５本立てＳＰ",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 525,
+   "name": "笑ウツボ",
+   "ultimate": "大笑いのツボ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 526,
+   "name": "歌ウナギ",
+   "ultimate": "人生うなぎ節",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 527,
+   "name": "大蛇のツボ",
+   "ultimate": "大蛇の毒霧",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 528,
+   "name": "たこやっ鬼",
+   "ultimate": "くいだおれ突き",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 529,
+   "name": "たこや鬼神",
+   "ultimate": "やっぱ突っきゃねん",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 530,
+   "name": "キライギョ",
+   "ultimate": "いやいやチャージ",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 531,
+   "name": "ゾウオ",
+   "ultimate": "うらみアタック",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 532,
+   "name": "ギャクジョウオ",
+   "ultimate": "逆上地獄",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 533,
+   "name": "おもいだスッポン",
+   "ultimate": "悪霊スッポンぽん！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 534,
+   "name": "おもいだ神",
+   "ultimate": "トラウマバキューマー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 535,
+   "name": "ムカムカデ",
+   "ultimate": "ムカムカ尻尾ッポ！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 536,
+   "name": "激ドラゴン",
+   "ultimate": "ドラゴン激一発！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 537,
+   "name": "りゅーくん",
+   "ultimate": "りゅーくんストーン",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 538,
+   "name": "龍神",
+   "ultimate": "竜神ロック",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 539,
+   "name": "青龍",
+   "ultimate": "水神の大滝",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 540,
+   "name": "にんぎょ",
+   "ultimate": "渚のハイカラウェーブ",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 541,
+   "name": "八百比丘尼",
+   "ultimate": "海神の大波",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 542,
+   "name": "イザナミ",
+   "ultimate": "誕生ビッグウェーブ",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 543,
+   "name": "ダイナシー",
+   "ultimate": "きかんぼジタンダー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 544,
+   "name": "D-レックス",
+   "ultimate": "地団駄デストロイヤー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 545,
+   "name": "ドジラ",
+   "ultimate": "ドジふんじゃった♪",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 546,
+   "name": "ろくろ首",
+   "ultimate": "のびのびごっつんこ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 547,
+   "name": "ウィスパー",
+   "ultimate": "口からでまかせブレス",
+   "pattern": 12,
+   "cells": "111010010"
+  },
+  {
+   "officialNo": 548,
+   "name": "ウィスベェ",
+   "ultimate": "シッタカブリ吐息",
+   "pattern": 12,
+   "cells": "111010010"
+  },
+  {
+   "officialNo": 549,
+   "name": "キリスギリス",
+   "ultimate": "きりすぎチョッキーナ",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 550,
+   "name": "ひっぱりダコ",
+   "ultimate": "オクト神拳",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 551,
+   "name": "たこうらみ",
+   "ultimate": "鉄板アツアツ地獄",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 552,
+   "name": "ボー坊",
+   "ultimate": "ボーっとしてました。",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 553,
+   "name": "しどろもどろ",
+   "ultimate": "あのえっとちょっと",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 554,
+   "name": "ミチクサメ",
+   "ultimate": "さめはだガード",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 555,
+   "name": "トーシロザメ",
+   "ultimate": "むさぼりシャーク",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 556,
+   "name": "ムダヅカイ",
+   "ultimate": "がまぐちブレイカー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 557,
+   "name": "はらわシェル",
+   "ultimate": "借金地獄絵図",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 558,
+   "name": "ナガバナ",
+   "ultimate": "ナガバナショック",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 559,
+   "name": "ナガバナナ",
+   "ultimate": "たたき売りパンチ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 560,
+   "name": "チョコバナーナ",
+   "ultimate": "チョコバナビターン！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 561,
+   "name": "ホリュウ",
+   "ultimate": "とりあえずブレス",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 562,
+   "name": "ロボノコ",
+   "ultimate": "ギギギスマイル",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 563,
+   "name": "ロボりゅーくん",
+   "ultimate": "ドラゴニックバーン",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 564,
+   "name": "油すまし",
+   "ultimate": "イマモオルゾーン",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 565,
+   "name": "しきるん蛇",
+   "ultimate": "しきるんじゃ！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 566,
+   "name": "すねスネーク",
+   "ultimate": "すねすねソウル",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 567,
+   "name": "まむし行司",
+   "ultimate": "うっちゃり毒牙",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 568,
+   "name": "つられたろう丸",
+   "ultimate": "どっこい大漁節",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 569,
+   "name": "おれリュウ",
+   "ultimate": "これがオレ流の水竜",
+   "pattern": 13,
+   "cells": "100110011"
+  },
+  {
+   "officialNo": 570,
+   "name": "オロチ",
+   "ultimate": "やまたのおろち",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 571,
+   "name": "影オロチ",
+   "ultimate": "影流やまたのおろり",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 572,
+   "name": "センポクカンポク",
+   "ultimate": "そろそろ起きなはれや",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 573,
+   "name": "マッサラニャン",
+   "ultimate": "やわらか肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 574,
+   "name": "アンドロイド山田",
+   "ultimate": "へそビーム",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 575,
+   "name": "厄怪",
+   "ultimate": "厄介な呪い",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 576,
+   "name": "不怪",
+   "ultimate": "不快なキッス",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 577,
+   "name": "豪怪",
+   "ultimate": "豪快な守り",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 578,
+   "name": "難怪",
+   "ultimate": "難解な呪文",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 579,
+   "name": "破怪",
+   "ultimate": "破壊の一撃",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 580,
+   "name": "あかなめ・怪",
+   "ultimate": "べろりんぺろんちょ",
+   "pattern": 5,
+   "cells": "000000111"
+  },
+  {
+   "officialNo": 581,
+   "name": "泥田坊・怪",
+   "ultimate": "田を返せ～田を返せ～",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 582,
+   "name": "えんらえんら・怪",
+   "ultimate": "めくれるトルネード",
+   "pattern": 9,
+   "cells": "010101010"
+  },
+  {
+   "officialNo": 583,
+   "name": "河童・怪",
+   "ultimate": "カッパッ波ー！",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 584,
+   "name": "から傘お化け・怪",
+   "ultimate": "カラカラからっ風",
+   "pattern": 9,
+   "cells": "010101010"
+  },
+  {
+   "officialNo": 585,
+   "name": "ざしきわらし・怪",
+   "ultimate": "無邪気ワールド",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 586,
+   "name": "くだん・怪",
+   "ultimate": "いやしの吉兆",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 587,
+   "name": "けうけげん・怪",
+   "ultimate": "ファサファサ厄払い",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 588,
+   "name": "にんぎょ・怪",
+   "ultimate": "渚のハイカラウェーブ",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 589,
+   "name": "ろくろ首・怪",
+   "ultimate": "のびのびごっつんこ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 590,
+   "name": "ジバニャンK",
+   "ultimate": "Kソードスラッシュ",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 591,
+   "name": "USAピョンQ",
+   "ultimate": "ピョンQ無限の愛",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 592,
+   "name": "コマさんJ",
+   "ultimate": "七世代目Jソウル乱舞",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 593,
+   "name": "コマじゅうろう",
+   "ultimate": "十郎のツンツンテン",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 594,
+   "name": "フユニャンエース",
+   "ultimate": "ロイヤルAラッシュ",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 595,
+   "name": "ウィスババ",
+   "ultimate": "不幸を招くJの大鎌",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 596,
+   "name": "弁財天",
+   "ultimate": "弁天サンダービート",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 597,
+   "name": "布袋尊",
+   "ultimate": "グッド風フィーリング",
+   "pattern": 9,
+   "cells": "010101010"
+  },
+  {
+   "officialNo": 598,
+   "name": "大黒天",
+   "ultimate": "開運ぶっといハンマー",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 599,
+   "name": "恵比寿",
+   "ultimate": "ちょっと贅沢なヒール",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 600,
+   "name": "毘沙門天",
+   "ultimate": "邪封百槍撃",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 601,
+   "name": "コロンブス",
+   "ultimate": "コロブハズのタマゴ",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 602,
+   "name": "エジソン",
+   "ultimate": "１％のヒラメキ閃光",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 603,
+   "name": "ダーウィン",
+   "ultimate": "ガラパゴス回復術",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 604,
+   "name": "ラストブシニャン",
+   "ultimate": "ハラキリソード",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 605,
+   "name": "キラコマ",
+   "ultimate": "KIRA☆KIRA星",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 606,
+   "name": "プラチナ鬼",
+   "ultimate": "鬼にプラチナアーマー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 607,
+   "name": "ブルジョワG",
+   "ultimate": "マメーの神ふぶき",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 608,
+   "name": "ブシニャン",
+   "ultimate": "かつおブシ斬り",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 609,
+   "name": "しゅらコマ",
+   "ultimate": "しゅらシュシュシュ",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 610,
+   "name": "山吹鬼",
+   "ultimate": "伝説の金棒",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 611,
+   "name": "ネタバレリーナ",
+   "ultimate": "ネタバレフィナーレ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 612,
+   "name": "花さか爺",
+   "ultimate": "満開サクラサク",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 613,
+   "name": "うんちく魔",
+   "ultimate": "うんざりうんちく地獄",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 614,
+   "name": "イケメン犬",
+   "ultimate": "イケメン様のほほえみ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 615,
+   "name": "やまタン",
+   "ultimate": "やまタン8枚タン！",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 616,
+   "name": "ばたんQ",
+   "ultimate": "三途の川まで逝ってQ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 617,
+   "name": "乙姫",
+   "ultimate": "竜宮城のおもてなし",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 618,
+   "name": "あしゅら",
+   "ultimate": "修羅場ラ乱舞",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 619,
+   "name": "ニャーミネーター",
+   "ultimate": "ニャンル・ビー・バック",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 620,
+   "name": "ヒーローニャン",
+   "ultimate": "ジャスティス肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 621,
+   "name": "フユニャンS",
+   "ultimate": "ど根性ストレート肉球",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 622,
+   "name": "フユニャン曹操",
+   "ultimate": "ど根性ストレート肉球",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 623,
+   "name": "ひとりよがり",
+   "ultimate": "山土のポーズ",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 624,
+   "name": "ウォール・ガイ",
+   "ultimate": "ガッチリ金融バリア",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 625,
+   "name": "ガランドゥ",
+   "ultimate": "ようこそ虚空へ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 626,
+   "name": "バケルトン",
+   "ultimate": "バケトルデーン！",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 627,
+   "name": "メカオロチ",
+   "ultimate": "ツインドラグキャノン",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 628,
+   "name": "黒鬼呂布",
+   "ultimate": "悪夢の金棒",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 629,
+   "name": "メカキュウビ",
+   "ultimate": "九尾式レーザー刃",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 630,
+   "name": "Uロボニャン",
+   "ultimate": "Uミサイルシステム",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 631,
+   "name": "デバミ",
+   "ultimate": "ハダカデバヒール",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 632,
+   "name": "しらんプリン",
+   "ultimate": "恋のカラメルかしらん",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 633,
+   "name": "ミーフー",
+   "ultimate": "ミーフー乙女ハート",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 634,
+   "name": "コアラニャン",
+   "ultimate": "ダブル世界ビーム",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 635,
+   "name": "Tジバニャン",
+   "ultimate": "百烈トレニャー肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 636,
+   "name": "Tコマさん",
+   "ultimate": "ひとだまトレたズラ～",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 637,
+   "name": "卵の君",
+   "ultimate": "エッグい卵舞ぞよ",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 638,
+   "name": "ワルノリン",
+   "ultimate": "ワルノリおふざ剣",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 639,
+   "name": "サニーレタスさん",
+   "ultimate": "シャキっとサラダ体操",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 640,
+   "name": "テレテル坊主",
+   "ultimate": "いい転機にな～れ！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 641,
+   "name": "モルラ",
+   "ultimate": "モルモル大盛況",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 642,
+   "name": "ミカエリ",
+   "ultimate": "見返りカムバック",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 643,
+   "name": "一旦ソーリー",
+   "ultimate": "あやまってスンダー",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 644,
+   "name": "ヨドム",
+   "ultimate": "ものみなよどみて",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 645,
+   "name": "まんまミーラ",
+   "ultimate": "苦寝苦寝オドリ～",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 646,
+   "name": "ダークコマー",
+   "ultimate": "ダークファントム乱舞",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 647,
+   "name": "USA豆腐",
+   "ultimate": "豆乳USAビーム",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 648,
+   "name": "夜行",
+   "ultimate": "邪眼ノ魔名刺死",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 649,
+   "name": "ゴージャス大使",
+   "ultimate": "ゴージャスゾーン",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 650,
+   "name": "日ノ神",
+   "ultimate": "メガヒット連発ビーム",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 651,
+   "name": "ぬらりひょん",
+   "ultimate": "裁きの超波動",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 652,
+   "name": "さきのばし",
+   "ultimate": "さきのびポイゾーン",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 653,
+   "name": "オタカラもどき",
+   "ultimate": "がっかりビックリ箱",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 654,
+   "name": "ジャンクコシノ",
+   "ultimate": "お奇抜コレクション",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 655,
+   "name": "ウィスパー孔明",
+   "ultimate": "口からでまかせブレス",
+   "pattern": 12,
+   "cells": "111010010"
+  },
+  {
+   "officialNo": 656,
+   "name": "寿老人",
+   "ultimate": "寿命ダウンロード",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 657,
+   "name": "福禄寿",
+   "ultimate": "福寿の陽光",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 658,
+   "name": "マジンカーメン",
+   "ultimate": "ファラ男の呪い",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 659,
+   "name": "ゴーキングデッド",
+   "ultimate": "不死王の豪剣",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 660,
+   "name": "パンドラ",
+   "ultimate": "開けてお死舞い☆",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 661,
+   "name": "リアクション大王",
+   "ultimate": "ひっぱり名人芸",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 662,
+   "name": "ニャステト",
+   "ultimate": "ニャステト肉球",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 663,
+   "name": "ズラビス",
+   "ultimate": "魂の儀式ズラ",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 664,
+   "name": "スピーチ姫",
+   "ultimate": "大喝采スピーチ天国",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 665,
+   "name": "トリベア",
+   "ultimate": "素晴らしきクマ知識",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 666,
+   "name": "ジェントル面犬",
+   "ultimate": "私の犬顔おじさん",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 667,
+   "name": "自慢ハッタン",
+   "ultimate": "カムチカラ自慢",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 668,
+   "name": "難陀竜王",
+   "ultimate": "難陀水凍拳",
+   "pattern": 6,
+   "cells": "111000000"
+  },
+  {
+   "officialNo": 669,
+   "name": "エンマ大王",
+   "ultimate": "覇王閻魔玉",
+   "pattern": 12,
+   "cells": "111010010"
+  },
+  {
+   "officialNo": 670,
+   "name": "ぬらり神",
+   "ultimate": "神剣ヌラノツルギ",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 671,
+   "name": "覚醒日ノ神",
+   "ultimate": "メガヒット御礼ビーム",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 672,
+   "name": "先代閻魔大王",
+   "ultimate": "地獄行きの審判",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 673,
+   "name": "覚醒エンマ",
+   "ultimate": "魔眼獄滅波",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 674,
+   "name": "ノストラダマス",
+   "ultimate": "あの日予言した流星",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 675,
+   "name": "シヴァラク",
+   "ultimate": "シヴァいたろか！",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 676,
+   "name": "銅拍子",
+   "ultimate": "百鬼夜行のマーチ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 677,
+   "name": "吽形",
+   "ultimate": "仁王立ちファイナル",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 678,
+   "name": "阿形",
+   "ultimate": "はじまりの仁王拳",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 679,
+   "name": "おんもらき",
+   "ultimate": "おんもらキィィー！！",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 680,
+   "name": "ちょうちんお化け",
+   "ultimate": "炎の花ちょうちん",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 681,
+   "name": "牛頭",
+   "ultimate": "モォ～レツ突き突き♡",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 682,
+   "name": "馬頭",
+   "ultimate": "怒涛のお説教タイム",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 683,
+   "name": "イソノナミ",
+   "ultimate": "荒波千秋楽",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 684,
+   "name": "ヤマオカミ",
+   "ultimate": "咲くやこの生命",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 685,
+   "name": "ツキノヤミ",
+   "ultimate": "夜半の月音し",
+   "pattern": 11,
+   "cells": "0000?0000"
+  },
+  {
+   "officialNo": 686,
+   "name": "ふぶきちゃん",
+   "ultimate": "姫のおしおきビンタ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 687,
+   "name": "KJ",
+   "ultimate": "MONGEスクラッチ",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 688,
+   "name": "太陽神エンマ",
+   "ultimate": "日輪破魔炎舞",
+   "pattern": 8,
+   "cells": "010111010"
+  },
+  {
+   "officialNo": 689,
+   "name": "時空神エンマ",
+   "ultimate": "超天夢幻輪廻",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 690,
+   "name": "暗黒神エンマ",
+   "ultimate": "絶望滅亡暗黒砲",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 691,
+   "name": "インディ・J",
+   "ultimate": "ジョーズな狙い撃ち",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 692,
+   "name": "Mr.スコップ",
+   "ultimate": "埋めちゃいますね！",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 693,
+   "name": "ゾン・ビー・C",
+   "ultimate": "キレキレチョッパ斬り",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 694,
+   "name": "ネコ2世",
+   "ultimate": "おしゃぶり卒業宣言",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 695,
+   "name": "クレクレパトラ",
+   "ultimate": "クレクレ欲しがり熱線",
+   "pattern": 3,
+   "cells": "111111000"
+  },
+  {
+   "officialNo": 696,
+   "name": "ヤマトボケル",
+   "ultimate": "神剣ボケノムラクモ",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 697,
+   "name": "エルドラゴーン",
+   "ultimate": "黄金の吐息",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 698,
+   "name": "日ノ鳥",
+   "ultimate": "不死鳥の豪火な遊び",
+   "pattern": 3,
+   "cells": "111111000"
+  }
+ ]
+}

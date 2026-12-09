@@ -1,0 +1,31 @@
+{
+  "version": "v396",
+  "date": "2026-11-13",
+  "title": "マイニャン（特別枠）追加とニャン輩特訓によるステータス計算",
+  "userRequest": "マイニャンのアゲランクの代わりにニャン輩の特訓を組み込む。まずはセーラーニャンのみ、後で種類を増やす。セーラーニャン2回＋ニャン魔女1回のような組み合わせにも対応",
+  "userDecisions": ["一覧カードにも追加（特別枠）", "特訓は全部で合計5回まで", "HPは特訓・スポーツクラブで変わらない", "初期ステータスは4つとも同じ値", "HPはBランク時点で270", "実測値はBランク時点"],
+  "spec": {
+    "base": {"hp": 270, "strength": 97, "spirit": 97, "defense": 97, "speed": 97, "conditions": "Lv.60・Bランク時点の特訓前"},
+    "formula": "ステータス = 97 + Σ(特訓したニャン輩のポイント) × 5（HPは270固定）",
+    "pointValue": "ゲーム内表示1ポイント＝ステータス5（レベルによらない固定値として扱う）",
+    "maxTrainings": 5,
+    "orderIndependent": true,
+    "derivation": "ユーザー実機（Lv.60・Bランク、セーラーニャン3回、スポーツクラブ ようりょく3回・すばやさ2回）52/157/93/116 から、スポーツクラブ（+5/-2）を戻し、セーラーニャン3回分（-9/+9/0/+3ポイント）を戻すと4ステータスとも97で一致"
+  },
+  "trainers": [{"name": "セーラーニャン", "points": {"strength": -3, "spirit": 3, "defense": 0, "speed": 1}, "teaches": ["ムーンパワー", "極楽の術", "ゴーゴー☆ラブニャン"], "sources": ["ユーザー確認", "https://mtwildwood.net/ja/yw3/my-nyan", "https://www.g-takumi.com/youkai3/nyanpai.php", "https://enjoi.sakura.ne.jp/youkai-watch3/youkai_nyan2.html"]}],
+  "howToAddTrainer": "mynyan.js の MASTER.trainers に {id, name, officialNo, points:{strength,spirit,defense,speed}, teaches:{skills,magic,ultimate}} を追加すると、全スロットの選択肢と計算に反映される。覚える技・スキルは officialNo の妖怪データから同名のものを複製する",
+  "implementation": {
+    "newFiles": ["mynyan.js", "images/yokai/mynyan_placeholder.svg（画像なしの代替表示）", "reports/MYNYAN_TRAINING_v396_REPORT.json"],
+    "indexHtmlEdits": [
+      "mynyan.js 読み込み（data.jsの直後）",
+      "maxAgerank / statsFor / agerankSelect / 計算機の combatStatAtAgerank にマイニャン分岐を追加",
+      "アゲランク説明文をマイニャンでは非表示",
+      "番号表示（カード2か所・詳細・スキル一覧・計算機ラベル2か所）：番号なしの場合に『特別枠』を表示",
+      "計算機の妖怪リスト並び：番号なしを末尾に（従来は先頭になり初期選択が変わるため）",
+      "style#mynyan-v396 を追加"
+    ],
+    "storage": "localStorage 'yw3-mynyan-training-v1'（5枠の特訓内容）"
+  },
+  "unknown": ["マイニャンの通常攻撃・とりつき", "移動待機", "得意・苦手属性（覚える妖術で変わる可能性）", "ランクと特訓回数の関係", "Lv.60以外の値"],
+  "unchanged": ["data.js（698体）", "各マスター", "既存698体のカード表示（全件テキスト比較で差分0）", "ダメージ計算結果（回帰テスト一致）"]
+}

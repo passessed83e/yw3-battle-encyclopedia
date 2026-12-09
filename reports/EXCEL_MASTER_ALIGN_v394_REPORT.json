@@ -1,0 +1,361 @@
+{
+  "version": "v394",
+  "date": "2026-11-12",
+  "title": "攻撃技の説明文をユーザー編集済み共通マスター（Excel）に統一",
+  "userRequest": "私がExelで変更したマスターに合わせて",
+  "masterSource": "yw3_attack_description_edit_sheet_v238 (1).xlsx（status=user-edited-2026-10-23、39技）",
+  "masterChanged": false,
+  "summary": {
+    "targetKeys": 39,
+    "dataMovesChanged": 42,
+    "visibleDisplayChanges": 20,
+    "noteNonVisible": "残りはdata側が詳細なし/未設定でマスター値が表示上すでに補完されていたもの（表示は同じ、データに明記）"
+  },
+  "changes": [
+    {
+      "no": 465,
+      "name": "じんめん犬",
+      "move": "くらいつく",
+      "before": "敵を1マスふっとばす",
+      "after": "詳細なし",
+      "displayBefore": "敵を1マスふっとばす"
+    },
+    {
+      "no": 466,
+      "name": "かおベロス",
+      "move": "くらいつく",
+      "before": "敵を1マス吹っ飛ばす。",
+      "after": "詳細なし",
+      "displayBefore": "敵を1マス吹っ飛ばす。"
+    },
+    {
+      "no": 467,
+      "name": "三途の犬",
+      "move": "くらいつく",
+      "before": "敵のガードの効果を下げる",
+      "after": "詳細なし",
+      "displayBefore": "敵のガードの効果を下げる"
+    },
+    {
+      "no": 469,
+      "name": "ふさふさん",
+      "move": "タックル",
+      "before": "詳細なし",
+      "after": "敵を1マスふっとばす",
+      "displayBefore": "敵を1マスふっとばす"
+    },
+    {
+      "no": 470,
+      "name": "たいこモチ",
+      "move": "あてみ",
+      "before": "詳細なし",
+      "after": "敵を1マス吹っ飛ばす。",
+      "displayBefore": "敵を1マス吹っ飛ばす。"
+    },
+    {
+      "no": 471,
+      "name": "ごまスリー",
+      "move": "ぶったたく",
+      "before": "敵を1マス吹っ飛ばす。",
+      "after": "敵のガードの効果を下げる",
+      "displayBefore": "敵を1マス吹っ飛ばす。"
+    },
+    {
+      "no": 474,
+      "name": "ふあんかん",
+      "move": "ずつき",
+      "before": "ミスにならない",
+      "after": "詳細なし",
+      "displayBefore": "ミスにならない"
+    },
+    {
+      "no": 475,
+      "name": "たらいまわし",
+      "move": "あてみ",
+      "before": null,
+      "after": "敵を1マス吹っ飛ばす。",
+      "displayBefore": "敵を1マス吹っ飛ばす。"
+    },
+    {
+      "no": 478,
+      "name": "ドンヨリーヌ",
+      "move": "のしかかる",
+      "before": "詳細なし",
+      "after": "ミスにならない",
+      "displayBefore": "ミスにならない"
+    },
+    {
+      "no": 480,
+      "name": "砂ン丘入道",
+      "move": "ぶんなぐる",
+      "before": "敵のガードの効果を下げる",
+      "after": "詳細なし",
+      "displayBefore": "敵のガードの効果を下げる"
+    },
+    {
+      "no": 481,
+      "name": "ノー砂ン丘入道",
+      "move": "正拳突き",
+      "before": "敵のガードの効果を下げる",
+      "after": "詳細なし",
+      "displayBefore": "敵のガードの効果を下げる"
+    },
+    {
+      "no": 482,
+      "name": "じがじぃさん",
+      "move": "あびせげり",
+      "before": "敵を1マス吹っ飛ばす。",
+      "after": "詳細なし",
+      "displayBefore": "敵を1マス吹っ飛ばす。"
+    },
+    {
+      "no": 483,
+      "name": "のらりくらり",
+      "move": "あてみ",
+      "before": "敵のガードの効果を下げる",
+      "after": "敵を1マス吹っ飛ばす。",
+      "displayBefore": "敵のガードの効果を下げる"
+    },
+    {
+      "no": 484,
+      "name": "おすべり様",
+      "move": "ぶったたく",
+      "before": "詳細なし",
+      "after": "敵のガードの効果を下げる",
+      "displayBefore": "敵のガードの効果を下げる"
+    },
+    {
+      "no": 485,
+      "name": "おしっしょう",
+      "move": "ぶったたく",
+      "before": "詳細なし",
+      "after": "敵のガードの効果を下げる",
+      "displayBefore": "敵のガードの効果を下げる"
+    },
+    {
+      "no": 486,
+      "name": "おひとり様",
+      "move": "あてみ",
+      "before": "詳細なし",
+      "after": "敵を1マス吹っ飛ばす。",
+      "displayBefore": "敵を1マス吹っ飛ばす。"
+    },
+    {
+      "no": 487,
+      "name": "テンパるンバ",
+      "move": "ぶったたく",
+      "before": "詳細なし",
+      "after": "敵のガードの効果を下げる",
+      "displayBefore": "敵のガードの効果を下げる"
+    },
+    {
+      "no": 493,
+      "name": "ロボメン犬",
+      "move": "くらいつく",
+      "before": "敵のガード効果を下げる",
+      "after": "詳細なし",
+      "displayBefore": "敵のガード効果を下げる"
+    },
+    {
+      "no": 494,
+      "name": "けちらし",
+      "move": "ずつき",
+      "before": "敵のガードの効果を下げる",
+      "after": "詳細なし",
+      "displayBefore": "敵のガードの効果を下げる"
+    },
+    {
+      "no": 495,
+      "name": "アンラッキィさん",
+      "move": "はたく",
+      "before": "敵のガードの効果を下げる",
+      "after": "詳細なし",
+      "displayBefore": "敵のガードの効果を下げる"
+    },
+    {
+      "no": 496,
+      "name": "ヨッチャ～",
+      "move": "くらいつく",
+      "before": null,
+      "after": "詳細なし",
+      "displayBefore": "詳細なし"
+    },
+    {
+      "no": 497,
+      "name": "しわくちゃん",
+      "move": "たたく",
+      "before": "詳細なし",
+      "after": "敵のガード効果を下げる",
+      "displayBefore": "敵のガード効果を下げる"
+    },
+    {
+      "no": 498,
+      "name": "老いらん",
+      "move": "ぶったたく",
+      "before": "詳細なし",
+      "after": "敵のガードの効果を下げる",
+      "displayBefore": "敵のガードの効果を下げる"
+    },
+    {
+      "no": 499,
+      "name": "ふじみ御前",
+      "move": "ぶったたく",
+      "before": "ミスにならない",
+      "after": "敵のガードの効果を下げる",
+      "displayBefore": "ミスにならない"
+    },
+    {
+      "no": 508,
+      "name": "オリジン",
+      "move": "正拳突き",
+      "before": "敵を1マス吹っ飛ばす。",
+      "after": "詳細なし",
+      "displayBefore": "敵を1マス吹っ飛ばす。"
+    },
+    {
+      "no": 510,
+      "name": "サキちゃん",
+      "move": "地獄げり",
+      "before": "敵を1マスふっとばす",
+      "after": "詳細なし",
+      "displayBefore": "敵を1マスふっとばす"
+    },
+    {
+      "no": 512,
+      "name": "バンジーきゅうす",
+      "move": "あてみ",
+      "before": "詳細なし",
+      "after": "敵を1マス吹っ飛ばす。",
+      "displayBefore": "敵を1マス吹っ飛ばす。"
+    },
+    {
+      "no": 514,
+      "name": "ダソックス",
+      "move": "タックル",
+      "before": "詳細なし",
+      "after": "敵を1マスふっとばす",
+      "displayBefore": "敵を1マスふっとばす"
+    },
+    {
+      "no": 516,
+      "name": "ツチノコ",
+      "move": "かみつく",
+      "before": "敵のガード効果を下げる",
+      "after": "詳細なし",
+      "displayBefore": "敵のガード効果を下げる"
+    },
+    {
+      "no": 517,
+      "name": "フクリュウ",
+      "move": "かみちぎる",
+      "before": "敵を1マスふっとばす",
+      "after": "詳細なし",
+      "displayBefore": "敵を1マスふっとばす"
+    },
+    {
+      "no": 519,
+      "name": "ツチノコ星人",
+      "move": "かみちぎる",
+      "before": "敵を1マス吹っ飛ばす。",
+      "after": "詳細なし",
+      "displayBefore": "敵を1マス吹っ飛ばす。"
+    },
+    {
+      "no": 520,
+      "name": "からみぞん",
+      "move": "たたく",
+      "before": "詳細なし",
+      "after": "敵のガード効果を下げる",
+      "displayBefore": "敵のガード効果を下げる"
+    },
+    {
+      "no": 521,
+      "name": "こんがらギャル",
+      "move": "タックル",
+      "before": "詳細なし",
+      "after": "敵を1マスふっとばす",
+      "displayBefore": "敵を1マスふっとばす"
+    },
+    {
+      "no": 523,
+      "name": "ナンモナイト",
+      "move": "あてみ",
+      "before": "詳細なし",
+      "after": "敵を1マス吹っ飛ばす。",
+      "displayBefore": "敵を1マス吹っ飛ばす。"
+    },
+    {
+      "no": 524,
+      "name": "カイーギョ",
+      "move": "こづく",
+      "before": null,
+      "after": "詳細なし",
+      "displayBefore": "詳細なし"
+    },
+    {
+      "no": 525,
+      "name": "笑ウツボ",
+      "move": "くらいつく",
+      "before": "回復玉・妖気玉が出やすい",
+      "after": "詳細なし",
+      "displayBefore": "回復玉・妖気玉が出やすい"
+    },
+    {
+      "no": 526,
+      "name": "歌ウナギ",
+      "move": "くらいつく",
+      "before": null,
+      "after": "詳細なし",
+      "displayBefore": "詳細なし"
+    },
+    {
+      "no": 529,
+      "name": "たこや鬼神",
+      "move": "疾風づき",
+      "before": "敵を1マス吹っ飛ばす。",
+      "after": "回復玉・妖気玉が出やすい",
+      "displayBefore": "敵を1マス吹っ飛ばす。"
+    },
+    {
+      "no": 533,
+      "name": "おもいだスッポン",
+      "move": "あてみ",
+      "before": "詳細なし",
+      "after": "敵を1マス吹っ飛ばす。",
+      "displayBefore": "敵を1マス吹っ飛ばす。"
+    },
+    {
+      "no": 534,
+      "name": "おもいだ神",
+      "move": "ぶったたく",
+      "before": "詳細なし",
+      "after": "敵のガードの効果を下げる",
+      "displayBefore": "敵のガードの効果を下げる"
+    },
+    {
+      "no": 535,
+      "name": "ムカムカデ",
+      "move": "ぶったたく",
+      "before": "詳細なし",
+      "after": "敵のガードの効果を下げる",
+      "displayBefore": "敵のガードの効果を下げる"
+    },
+    {
+      "no": 536,
+      "name": "激ドラゴン",
+      "move": "ドクロ割り",
+      "before": "詳細なし",
+      "after": "敵のガード効果を下げる",
+      "displayBefore": "敵のガード効果を下げる"
+    }
+  ],
+  "unchanged": [
+    "index.html",
+    "tech_master.js",
+    "skill_master.js",
+    "共通マスターの説明文（effect）",
+    "攻撃技以外の技",
+    "images/",
+    "既存reports/"
+  ]
+}

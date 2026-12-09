@@ -1,0 +1,18 @@
+{
+  "version": "v349",
+  "title": "攻撃側・防御側の詳細設定を独立ウィンドウ化",
+  "changes": [
+    "通常画面では攻撃側・防御側それぞれに詳細設定の入口と現在値の文字サマリーを表示",
+    "クリックすると該当側だけの詳細設定ウィンドウを開く",
+    "攻撃側ウィンドウに技、攻撃位置、クリティカル、ステータス補正、アゲランク、属性あそび、とりつき種類、ガード崩しを集約",
+    "防御側ウィンドウにステータス補正、アゲランク、とりつき種類、弱点・耐性、防御効果、属性軽減魂を集約",
+    "既存の入力要素・ID・計算ロジックを維持し、要素を移動して表示する方式を採用"
+  ],
+  "validation": {
+    "zip_integrity": "pending",
+    "javascript_syntax": "pending",
+    "duplicate_html_ids": "pending",
+    "browser_interaction": "not automated; local browser verification recommended"
+  },
+  "notes": ["ハイセンス個数は攻撃側・防御側共通の場の効果として従来位置に残す"]
+}

@@ -1,0 +1,18 @@
+{
+  "version": "v423",
+  "title": "スマホで一気にスクロールすると再読み込みされる問題の対策（軽量サムネイル）",
+  "cause": "一覧カードの画像が元画像（最大1196px・PNG）のままで、698枚をすべて展開すると画像のメモリ量が約1315MBになる。スマホのブラウザはメモリが足りなくなるとタブを強制的に再読み込みするため、一気にスクロールすると多数の大きな画像が同時に読み込まれて落ちていたと考えられる（実機では未確認、Chromiumのスマホ表示での計測による推定）",
+  "changed": [
+    "images/thumb/ に一覧用サムネイル698枚（WebP・長辺最大400px・計約18MB）を追加。元画像は削除・変更なし",
+    "index.html: 一覧カードとスキル一覧の画像をサムネイルに変更（thumbSrc関数、decoding=async）。サムネイルが読めなければ元画像→代替画像の順に切り替え"
+  ],
+  "notChanged": "ダメージ計算機・比較・パーティ画面の画像、レイアウト、データ、計算式",
+  "measurement": {
+    "full698DecodedMB": {"before": 1315, "after": 356},
+    "iPhone13EmulationFastScrollDecodedMB": {"v422": 611, "v423": 155},
+    "jumpToYokaiCardTop": [0, 0, 0],
+    "fallbackTest": "サムネイル1枚を削除した状態で元画像に切り替わることを確認"
+  },
+  "rejected": "content-visibility:auto も試したが、スキル一覧から図鑑位置へ移動する機能の到達位置がずれたため不採用",
+  "unverified": "実機のスマホ（iPhone/Android）とGitHub Pages上での動作は未確認"
+}

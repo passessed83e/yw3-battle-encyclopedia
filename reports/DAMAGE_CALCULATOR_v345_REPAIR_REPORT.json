@@ -1,0 +1,19 @@
+{
+  "version": "v345",
+  "base": "v343_high_sense_separate_types",
+  "repair_reason": "v344のHTML編集時に防御側パネル開始タグと妖怪選択UIの一部が欠落し、DOM構造が壊れていたため。",
+  "changes": [
+    "v343の正常な計算機HTML構造を復元",
+    "使用する技・攻撃位置・クリティカル回数・超クリティカル個数を横並び",
+    "属性あそびの隣に攻撃側とりつき種類を配置",
+    "防御側アゲランクの直下に防御側とりつき種類を配置",
+    "場の効果枠はハイセンス個数のみ"
+  ],
+  "validation": [
+    "ZIP integrity",
+    "JavaScript syntax",
+    "duplicate HTML IDs",
+    "expected controls present exactly once",
+    "damage panel opening tags restored"
+  ]
+}

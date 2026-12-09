@@ -1,0 +1,708 @@
+{
+ "version": "v424",
+ "title": "imagesフォルダの整理",
+ "before": {
+  "images/yokai/": "589枚（図鑑番号3桁名）",
+  "images/ 直下": "113枚（0002.png など番号が1つずれた名前、yokai-v64-424.png などの旧バージョン名が混在。うち6枚は images/yokai/ と同じ内容の重複コピー）",
+  "images/thumb/": "698枚（元画像の置き場所に合わせた名前）"
+ },
+ "after": {
+  "images/yokai/NNN.png": "698枚（全妖怪、図鑑番号3桁名）",
+  "images/thumb/NNN.webp": "698枚（図鑑番号3桁名）",
+  "images/ 直下": "ファイルなし"
+ },
+ "changed": [
+  "images/ 直下の妖怪画像109枚を images/yokai/図鑑番号.png に移動・改名（data.js の image を更新）",
+  "image と同じ内容だった代替画像（imageFallback）7件をdata.jsから外し、重複ファイル6枚を削除（No.609は本体画像そのものだったので移動のみ）",
+  "サムネイルを図鑑番号名で作り直し、index.html の thumbSrc を images/yokai/NNN.png → images/thumb/NNN.webp の対応に変更",
+  "README.txt のフォルダ構成を更新"
+ ],
+ "notChanged": "画像の中身（全698体でv423と同じ画像を表示することをMD5で確認）、image・imageFallback 以外のデータ、レイアウト、計算式。代替画像に切り替える仕組み自体はコードに残している",
+ "entries": [
+  {
+   "no": 3,
+   "name": "ぶようじん坊",
+   "imageBefore": "images/0002.png",
+   "imageAfter": "images/yokai/003.png"
+  },
+  {
+   "no": 4,
+   "name": "がらあきん坊",
+   "imageBefore": "images/0003.png",
+   "imageAfter": "images/yokai/004.png"
+  },
+  {
+   "no": 5,
+   "name": "さきがけの助",
+   "imageBefore": "images/0004.png",
+   "imageAfter": "images/yokai/005.png"
+  },
+  {
+   "no": 6,
+   "name": "ダラケ刀",
+   "imageBefore": "images/0005.png",
+   "imageAfter": "images/yokai/006.png"
+  },
+  {
+   "no": 7,
+   "name": "ザンバラ刀",
+   "imageBefore": "images/0006.png",
+   "imageAfter": "images/yokai/007.png"
+  },
+  {
+   "no": 8,
+   "name": "ダララだんびら",
+   "imageBefore": "images/0007.png",
+   "imageAfter": "images/yokai/008.png"
+  },
+  {
+   "no": 9,
+   "name": "かたづ家来",
+   "imageBefore": "images/0008.png",
+   "imageAfter": "images/yokai/009.png"
+  },
+  {
+   "no": 10,
+   "name": "アライ魔将",
+   "imageBefore": "images/0009.png",
+   "imageAfter": "images/yokai/010.png"
+  },
+  {
+   "no": 11,
+   "name": "獅子まる",
+   "imageBefore": "images/0010.png",
+   "imageAfter": "images/yokai/011.png"
+  },
+  {
+   "no": 12,
+   "name": "万尾獅子",
+   "imageBefore": "images/0011.png",
+   "imageAfter": "images/yokai/012.png"
+  },
+  {
+   "no": 13,
+   "name": "おこ武者",
+   "imageBefore": "images/0012.png",
+   "imageAfter": "images/yokai/013.png"
+  },
+  {
+   "no": 14,
+   "name": "くしゃ武者",
+   "imageBefore": "images/0013.png",
+   "imageAfter": "images/yokai/014.png"
+  },
+  {
+   "no": 15,
+   "name": "なまはげ",
+   "imageBefore": "images/0014.png",
+   "imageAfter": "images/yokai/015.png"
+  },
+  {
+   "no": 17,
+   "name": "ちからモチ",
+   "imageBefore": "images/0016.png",
+   "imageAfter": "images/yokai/017.png"
+  },
+  {
+   "no": 18,
+   "name": "やきモチ",
+   "imageBefore": "images/0017.png",
+   "imageAfter": "images/yokai/018.png"
+  },
+  {
+   "no": 20,
+   "name": "寝ブタ",
+   "imageBefore": "images/0019.png",
+   "imageAfter": "images/yokai/020.png"
+  },
+  {
+   "no": 21,
+   "name": "ねぶた",
+   "imageBefore": "images/0020.png",
+   "imageAfter": "images/yokai/021.png"
+  },
+  {
+   "no": 22,
+   "name": "ひつま武士",
+   "imageBefore": "images/0021.png",
+   "imageAfter": "images/yokai/022.png"
+  },
+  {
+   "no": 23,
+   "name": "ひまつ武士",
+   "imageBefore": "images/0022.png",
+   "imageAfter": "images/yokai/023.png"
+  },
+  {
+   "no": 26,
+   "name": "カブトさん",
+   "imageBefore": "images/0025.png",
+   "imageAfter": "images/yokai/026.png"
+  },
+  {
+   "no": 27,
+   "name": "ゲンマ将軍",
+   "imageBefore": "images/0026.png",
+   "imageAfter": "images/yokai/027.png"
+  },
+  {
+   "no": 28,
+   "name": "黄泉ゲンスイ",
+   "imageBefore": "images/0027.png",
+   "imageAfter": "images/yokai/028.png"
+  },
+  {
+   "no": 29,
+   "name": "おにぎり侍",
+   "imageBefore": "images/0028.png",
+   "imageAfter": "images/yokai/029.png"
+  },
+  {
+   "no": 30,
+   "name": "焼きおに斬り",
+   "imageBefore": "images/0029.png",
+   "imageAfter": "images/yokai/030.png"
+  },
+  {
+   "no": 31,
+   "name": "あかなめ",
+   "imageBefore": "images/0030.png",
+   "imageAfter": "images/yokai/031.png"
+  },
+  {
+   "no": 35,
+   "name": "泥田坊",
+   "imageBefore": "images/0034.png",
+   "imageAfter": "images/yokai/035.png"
+  },
+  {
+   "no": 38,
+   "name": "ベンケイ",
+   "imageBefore": "images/0037.png",
+   "imageAfter": "images/yokai/038.png"
+  },
+  {
+   "no": 39,
+   "name": "からくりベンケイ",
+   "imageBefore": "images/0038.png",
+   "imageAfter": "images/yokai/039.png"
+  },
+  {
+   "no": 40,
+   "name": "メラメライオン",
+   "imageBefore": "images/0039.png",
+   "imageAfter": "images/yokai/040.png"
+  },
+  {
+   "no": 41,
+   "name": "グラグライオン",
+   "imageBefore": "images/0040.png",
+   "imageAfter": "images/yokai/041.png"
+  },
+  {
+   "no": 42,
+   "name": "とどろき獅子",
+   "imageBefore": "images/0041.png",
+   "imageAfter": "images/yokai/042.png"
+  },
+  {
+   "no": 43,
+   "name": "しょうブシ",
+   "imageBefore": "images/0042.png",
+   "imageAfter": "images/yokai/043.png"
+  },
+  {
+   "no": 44,
+   "name": "まさむね",
+   "imageBefore": "images/0043.png",
+   "imageAfter": "images/yokai/044.png"
+  },
+  {
+   "no": 45,
+   "name": "むらまさ",
+   "imageBefore": "images/0044.png",
+   "imageAfter": "images/yokai/045.png"
+  },
+  {
+   "no": 46,
+   "name": "くさなぎ",
+   "imageBefore": "images/0045.png",
+   "imageAfter": "images/yokai/046.png"
+  },
+  {
+   "no": 47,
+   "name": "フユニャン",
+   "imageBefore": "images/0046.png",
+   "imageAfter": "images/yokai/047.png"
+  },
+  {
+   "no": 48,
+   "name": "妖怪ガッツK",
+   "imageBefore": "images/0047.png",
+   "imageAfter": "images/yokai/048.png"
+  },
+  {
+   "no": 49,
+   "name": "妖怪ガッツF",
+   "imageBefore": "images/0048.png",
+   "imageAfter": "images/yokai/049.png"
+  },
+  {
+   "no": 51,
+   "name": "やまと",
+   "imageBefore": "images/0050.png",
+   "imageAfter": "images/yokai/051.png"
+  },
+  {
+   "no": 52,
+   "name": "カブキ猿",
+   "imageBefore": "images/0051.png",
+   "imageAfter": "images/yokai/052.png"
+  },
+  {
+   "no": 53,
+   "name": "クワノ武士",
+   "imageBefore": "images/0052.png",
+   "imageAfter": "images/yokai/053.png"
+  },
+  {
+   "no": 54,
+   "name": "クワガ大将",
+   "imageBefore": "images/0053.png",
+   "imageAfter": "images/yokai/054.png"
+  },
+  {
+   "no": 55,
+   "name": "オオクワノ神",
+   "imageBefore": "images/0054.png",
+   "imageAfter": "images/yokai/055.png"
+  },
+  {
+   "no": 56,
+   "name": "マスクドニャーン",
+   "imageBefore": "images/0055.png",
+   "imageAfter": "images/yokai/056.png"
+  },
+  {
+   "no": 57,
+   "name": "モモタロニャン",
+   "imageBefore": "images/0056.png",
+   "imageAfter": "images/yokai/057.png"
+  },
+  {
+   "no": 58,
+   "name": "ニャン騎士",
+   "imageBefore": "images/0057.png",
+   "imageAfter": "images/yokai/058.png"
+  },
+  {
+   "no": 59,
+   "name": "ブリー隊長",
+   "imageBefore": "images/0058.png",
+   "imageAfter": "images/yokai/059.png"
+  },
+  {
+   "no": 60,
+   "name": "ブリー元帥",
+   "imageBefore": "images/0059.png",
+   "imageAfter": "images/yokai/060.png"
+  },
+  {
+   "no": 61,
+   "name": "鬼食い",
+   "imageBefore": "images/0060.png",
+   "imageAfter": "images/yokai/061.png"
+  },
+  {
+   "no": 62,
+   "name": "いのちとり",
+   "imageBefore": "images/0061.png",
+   "imageAfter": "images/yokai/062.png"
+  },
+  {
+   "no": 63,
+   "name": "ヒカリオロチ",
+   "imageBefore": "images/0062.png",
+   "imageAfter": "images/yokai/063.png"
+  },
+  {
+   "no": 64,
+   "name": "鬼蜘蛛",
+   "imageBefore": "images/0063.png",
+   "imageAfter": "images/yokai/064.png"
+  },
+  {
+   "no": 68,
+   "name": "さかさっ傘",
+   "imageBefore": "images/0067.png",
+   "imageAfter": "images/yokai/068.png"
+  },
+  {
+   "no": 69,
+   "name": "化け草履",
+   "imageBefore": "images/0068.png",
+   "imageAfter": "images/yokai/069.png"
+  },
+  {
+   "no": 72,
+   "name": "ズルズルづる",
+   "imageBefore": "images/0071.png",
+   "imageAfter": "images/yokai/072.png"
+  },
+  {
+   "no": 73,
+   "name": "かぜカモ",
+   "imageBefore": "images/0072.png",
+   "imageAfter": "images/yokai/073.png"
+  },
+  {
+   "no": 74,
+   "name": "つづかな僧",
+   "imageBefore": "images/0073.png",
+   "imageAfter": "images/yokai/074.png"
+  },
+  {
+   "no": 75,
+   "name": "やめたい師",
+   "imageBefore": "images/0074.png",
+   "imageAfter": "images/yokai/075.png"
+  },
+  {
+   "no": 76,
+   "name": "もうせん和尚",
+   "imageBefore": "images/0075.png",
+   "imageAfter": "images/yokai/076.png"
+  },
+  {
+   "no": 77,
+   "name": "わすれん帽",
+   "imageBefore": "images/0076.png",
+   "imageAfter": "images/yokai/077.png"
+  },
+  {
+   "no": 78,
+   "name": "メゾン・ドワスレ",
+   "imageBefore": "images/0077.png",
+   "imageAfter": "images/yokai/078.png"
+  },
+  {
+   "no": 79,
+   "name": "ばか頭巾",
+   "imageBefore": "images/0078.png",
+   "imageAfter": "images/yokai/079.png"
+  },
+  {
+   "no": 84,
+   "name": "のっぺら坊",
+   "imageBefore": "images/0083.png",
+   "imageAfter": "images/yokai/084.png"
+  },
+  {
+   "no": 85,
+   "name": "ハナホ人",
+   "imageBefore": "images/0084.png",
+   "imageAfter": "images/yokai/085.png"
+  },
+  {
+   "no": 90,
+   "name": "わらえ姉",
+   "imageBefore": "images/0089.png",
+   "imageAfter": "images/yokai/090.png"
+  },
+  {
+   "no": 91,
+   "name": "青くちびる",
+   "imageBefore": "images/0090.png",
+   "imageAfter": "images/yokai/091.png"
+  },
+  {
+   "no": 92,
+   "name": "バクロ婆",
+   "imageBefore": "images/0091.png",
+   "imageAfter": "images/yokai/092.png"
+  },
+  {
+   "no": 93,
+   "name": "ババァーン",
+   "imageBefore": "images/0092.png",
+   "imageAfter": "images/yokai/093.png"
+  },
+  {
+   "no": 94,
+   "name": "ドクロ婆",
+   "imageBefore": "images/0093.png",
+   "imageAfter": "images/yokai/094.png"
+  },
+  {
+   "no": 95,
+   "name": "モテモ天",
+   "imageBefore": "images/0094.png",
+   "imageAfter": "images/yokai/095.png"
+  },
+  {
+   "no": 96,
+   "name": "モテマクール",
+   "imageBefore": "images/0095.png",
+   "imageAfter": "images/yokai/096.png"
+  },
+  {
+   "no": 97,
+   "name": "モテヌス",
+   "imageBefore": "images/0096.png",
+   "imageAfter": "images/yokai/097.png"
+  },
+  {
+   "no": 98,
+   "name": "一旦ゴメン",
+   "imageBefore": "images/0097.png",
+   "imageAfter": "images/yokai/098.png"
+  },
+  {
+   "no": 99,
+   "name": "あやまり倒し",
+   "imageBefore": "images/0098.png",
+   "imageAfter": "images/yokai/099.png"
+  },
+  {
+   "no": 100,
+   "name": "こえんら",
+   "imageBefore": "images/0100.png",
+   "imageAfter": "images/yokai/100.png"
+  },
+  {
+   "no": 101,
+   "name": "えんらえんら",
+   "imageBefore": "images/0101.png",
+   "imageAfter": "images/yokai/101.png"
+  },
+  {
+   "no": 102,
+   "name": "でんぱく小僧",
+   "imageBefore": "images/0102.png",
+   "imageAfter": "images/yokai/102.png"
+  },
+  {
+   "no": 103,
+   "name": "でんじん",
+   "imageBefore": "images/0103.png",
+   "imageAfter": "images/yokai/103.png"
+  },
+  {
+   "no": 104,
+   "name": "おでんじん",
+   "imageBefore": "images/0104.png",
+   "imageAfter": "images/yokai/104.png"
+  },
+  {
+   "no": 105,
+   "name": "はつでんしん",
+   "imageBefore": "images/0105.png",
+   "imageAfter": "images/yokai/105.png"
+  },
+  {
+   "no": 106,
+   "name": "Ｕ.Ｓ.Ｏ.",
+   "imageBefore": "images/0106.png",
+   "imageAfter": "images/yokai/106.png"
+  },
+  {
+   "no": 107,
+   "name": "アペリカン",
+   "imageBefore": "images/0107.png",
+   "imageAfter": "images/yokai/107.png"
+  },
+  {
+   "no": 108,
+   "name": "フウ２",
+   "imageBefore": "images/0108.png",
+   "imageAfter": "images/yokai/108.png"
+  },
+  {
+   "no": 113,
+   "name": "まぼ老師",
+   "imageBefore": "images/0113.png",
+   "imageAfter": "images/yokai/113.png"
+  },
+  {
+   "no": 114,
+   "name": "かげ老師",
+   "imageBefore": "images/0114.png",
+   "imageAfter": "images/yokai/114.png"
+  },
+  {
+   "no": 115,
+   "name": "ほう老師",
+   "imageBefore": "images/0115.png",
+   "imageAfter": "images/yokai/115.png"
+  },
+  {
+   "no": 116,
+   "name": "さとりちゃん",
+   "imageBefore": "images/0116.png",
+   "imageAfter": "images/yokai/116.png"
+  },
+  {
+   "no": 117,
+   "name": "よつめ",
+   "imageBefore": "images/0117.png",
+   "imageAfter": "images/yokai/117.png"
+  },
+  {
+   "no": 118,
+   "name": "うんがい鏡",
+   "imageBefore": "images/0118.png",
+   "imageAfter": "images/yokai/118.png"
+  },
+  {
+   "no": 119,
+   "name": "うんがい三面鏡",
+   "imageBefore": "images/0119.png",
+   "imageAfter": "images/yokai/119.png"
+  },
+  {
+   "no": 120,
+   "name": "ヤミ鏡",
+   "imageBefore": "images/0120.png",
+   "imageAfter": "images/yokai/120.png"
+  },
+  {
+   "no": 121,
+   "name": "セバスチャン",
+   "imageBefore": "images/0121.png",
+   "imageAfter": "images/yokai/121.png"
+  },
+  {
+   "no": 127,
+   "name": "ニャン魔女",
+   "imageBefore": "images/0127.png",
+   "imageAfter": "images/yokai/127.png"
+  },
+  {
+   "no": 129,
+   "name": "天狗",
+   "imageBefore": "images/0130.png",
+   "imageAfter": "images/yokai/129.png"
+  },
+  {
+   "no": 130,
+   "name": "ほむら天狗",
+   "imageBefore": "images/0131.png",
+   "imageAfter": "images/yokai/130.png"
+  },
+  {
+   "no": 131,
+   "name": "キュウビ",
+   "imageBefore": "images/0132.png",
+   "imageAfter": "images/yokai/131.png"
+  },
+  {
+   "no": 132,
+   "name": "犬神",
+   "imageBefore": "images/0133.png",
+   "imageAfter": "images/yokai/132.png"
+  },
+  {
+   "no": 133,
+   "name": "ぬえ",
+   "imageBefore": "images/0134.png",
+   "imageAfter": "images/yokai/133.png"
+  },
+  {
+   "no": 134,
+   "name": "風魔猿",
+   "imageBefore": "images/0135.png",
+   "imageAfter": "images/yokai/134.png"
+  },
+  {
+   "no": 135,
+   "name": "鬼ガマ",
+   "imageBefore": "images/0136.png",
+   "imageAfter": "images/yokai/135.png"
+  },
+  {
+   "no": 275,
+   "name": "ゆきおんな",
+   "imageBefore": "images/yokai-v65-275.png",
+   "imageAfter": "images/yokai/275.png"
+  },
+  {
+   "no": 424,
+   "name": "USAピョン(アメフト)",
+   "imageBefore": "images/yokai-v64-424.png",
+   "imageAfter": "images/yokai/424.png"
+  },
+  {
+   "no": 425,
+   "name": "USAピョン(マリン)",
+   "imageBefore": "images/yokai-v64-425.png",
+   "imageAfter": "images/yokai/425.png"
+  },
+  {
+   "no": 426,
+   "name": "USAピョン(ミリタリー)",
+   "imageBefore": "images/yokai-v64-426.png",
+   "imageAfter": "images/yokai/426.png"
+  },
+  {
+   "no": 427,
+   "name": "USAピョン(ドライビング)",
+   "imageBefore": "images/yokai-v64-427.png",
+   "imageAfter": "images/yokai/427.png"
+  },
+  {
+   "no": 487,
+   "name": "テンパるンバ",
+   "imageBefore": "images/yokai-v65-487.png",
+   "imageAfter": "images/yokai/487.png"
+  },
+  {
+   "no": 597,
+   "name": "布袋尊",
+   "fallbackRemoved": "images/0593.png（imageと同じ内容の重複コピー）"
+  },
+  {
+   "no": 602,
+   "name": "エジソン",
+   "fallbackRemoved": "images/0598.png（imageと同じ内容の重複コピー）"
+  },
+  {
+   "no": 605,
+   "name": "キラコマ",
+   "fallbackRemoved": "images/0601.png（imageと同じ内容の重複コピー）"
+  },
+  {
+   "no": 609,
+   "name": "しゅらコマ",
+   "imageBefore": "images/0605.png",
+   "imageAfter": "images/yokai/609.png",
+   "fallbackRemoved": "images/0605.png（imageと同じ内容の重複コピー）"
+  },
+  {
+   "no": 618,
+   "name": "あしゅら",
+   "imageBefore": "images/yokai-v64-618.png",
+   "imageAfter": "images/yokai/618.png"
+  },
+  {
+   "no": 623,
+   "name": "ひとりよがり",
+   "fallbackRemoved": "images/0619.png（imageと同じ内容の重複コピー）"
+  },
+  {
+   "no": 658,
+   "name": "マジンカーメン",
+   "fallbackRemoved": "images/0654.png（imageと同じ内容の重複コピー）"
+  },
+  {
+   "no": 692,
+   "name": "Mr.スコップ",
+   "fallbackRemoved": "images/0682.png（imageと同じ内容の重複コピー）"
+  },
+  {
+   "no": 696,
+   "name": "ヤマトボケル",
+   "imageBefore": "images/yokai-v64-696.png",
+   "imageAfter": "images/yokai/696.png"
+  }
+ ]
+}

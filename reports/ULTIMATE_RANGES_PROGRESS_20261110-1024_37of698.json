@@ -1,0 +1,319 @@
+{
+ "tool": "yw3-ultimate-range-tool",
+ "format": 1,
+ "exportedAt": "2026-11-10T01:24:19.106Z",
+ "total": 698,
+ "done": 37,
+ "position": {
+  "index": 37,
+  "officialNo": 38
+ },
+ "patterns": [
+  {
+   "id": 1,
+   "cells": "000000000"
+  },
+  {
+   "id": 2,
+   "cells": "000111111"
+  },
+  {
+   "id": 3,
+   "cells": "111111000"
+  },
+  {
+   "id": 4,
+   "cells": "010010010"
+  },
+  {
+   "id": 5,
+   "cells": "000000111"
+  },
+  {
+   "id": 6,
+   "cells": "111000000"
+  },
+  {
+   "id": 7,
+   "cells": "101010101"
+  },
+  {
+   "id": 8,
+   "cells": "010111010"
+  },
+  {
+   "id": 9,
+   "cells": "010101010"
+  },
+  {
+   "id": 10,
+   "cells": "101101101"
+  },
+  {
+   "id": 11,
+   "cells": "0000?0000"
+  }
+ ],
+ "cellsOrder": "上段左→上段右→中段→下段（図の見た目どおり）。?は不明マス",
+ "ranges": [
+  {
+   "officialNo": 1,
+   "name": "アチャー",
+   "ultimate": "イチかバチかショット",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 2,
+   "name": "枕返し",
+   "ultimate": "エクストリーム枕投げ",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 3,
+   "name": "ぶようじん坊",
+   "ultimate": "ツンツンようじ",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 4,
+   "name": "がらあきん坊",
+   "ultimate": "さみだれようじ",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 5,
+   "name": "さきがけの助",
+   "ultimate": "きりこみ一番",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 6,
+   "name": "ダラケ刀",
+   "ultimate": "だらけチョップ",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 7,
+   "name": "ザンバラ刀",
+   "ultimate": "ザンバラッシュ",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 8,
+   "name": "ダララだんびら",
+   "ultimate": "怪刀だんびら",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 9,
+   "name": "かたづ家来",
+   "ultimate": "おかたづけの陣",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 10,
+   "name": "アライ魔将",
+   "ultimate": "ピカピカ除菌の術",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 11,
+   "name": "獅子まる",
+   "ultimate": "刀はまだ早い拳！",
+   "pattern": 2,
+   "cells": "000111111"
+  },
+  {
+   "officialNo": 12,
+   "name": "万尾獅子",
+   "ultimate": "開眼・獅子抜刀",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 13,
+   "name": "おこ武者",
+   "ultimate": "激おこプンプン斬り",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 14,
+   "name": "くしゃ武者",
+   "ultimate": "むしゃくしゃアタック",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 15,
+   "name": "なまはげ",
+   "ultimate": "悪い子イネガー",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 16,
+   "name": "なまなまはげ",
+   "ultimate": "恐怖のなまなま祭り",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 17,
+   "name": "ちからモチ",
+   "ultimate": "モチモチ拳",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 18,
+   "name": "やきモチ",
+   "ultimate": "やきモチ拳",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 19,
+   "name": "一瞬ボーイ",
+   "ultimate": "瞬間エモーションラン",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 20,
+   "name": "寝ブタ",
+   "ultimate": "ブーブーグゥ",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 21,
+   "name": "ねぶた",
+   "ultimate": "ねぶたでらっせ～ら～",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 22,
+   "name": "ひつま武士",
+   "ultimate": "みなぎるウナギール",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 23,
+   "name": "ひまつ武士",
+   "ultimate": "ひまつぶし斬り",
+   "pattern": 7,
+   "cells": "101010101"
+  },
+  {
+   "officialNo": 24,
+   "name": "ダメジャー",
+   "ultimate": "やけくそフルスイング",
+   "pattern": 5,
+   "cells": "000000111"
+  },
+  {
+   "officialNo": 25,
+   "name": "ダメジャナイン",
+   "ultimate": "豪快ジャストミート",
+   "pattern": 5,
+   "cells": "000000111"
+  },
+  {
+   "officialNo": 26,
+   "name": "カブトさん",
+   "ultimate": "かぶってカブト",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 27,
+   "name": "ゲンマ将軍",
+   "ultimate": "ゲンマ斬",
+   "pattern": 5,
+   "cells": "000000111"
+  },
+  {
+   "officialNo": 28,
+   "name": "黄泉ゲンスイ",
+   "ultimate": "黄泉送り",
+   "pattern": 5,
+   "cells": "000000111"
+  },
+  {
+   "officialNo": 29,
+   "name": "おにぎり侍",
+   "ultimate": "鬼斬り一閃",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 30,
+   "name": "焼きおに斬り",
+   "ultimate": "焼き鬼斬り",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 31,
+   "name": "あかなめ",
+   "ultimate": "べろりんぺろんちょ",
+   "pattern": 5,
+   "cells": "000000111"
+  },
+  {
+   "officialNo": 32,
+   "name": "総ナメ",
+   "ultimate": "総舌レッドカーペット",
+   "pattern": 5,
+   "cells": "000000111"
+  },
+  {
+   "officialNo": 33,
+   "name": "ガチン小僧",
+   "ultimate": "マジガチキーーック！",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 34,
+   "name": "天下無僧",
+   "ultimate": "天下無双のワンパン",
+   "pattern": 4,
+   "cells": "010010010"
+  },
+  {
+   "officialNo": 35,
+   "name": "泥田坊",
+   "ultimate": "田を返せ～田を返せ～",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 36,
+   "name": "ニクヤ鬼",
+   "ultimate": "プリーズプリーズ肉！",
+   "pattern": 1,
+   "cells": "000000000"
+  },
+  {
+   "officialNo": 37,
+   "name": "シラ切りスズメ",
+   "ultimate": "知らぬ存ぜぬ斬",
+   "pattern": 7,
+   "cells": "101010101"
+  }
+ ]
+}

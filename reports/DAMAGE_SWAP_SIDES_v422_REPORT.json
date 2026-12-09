@@ -1,0 +1,16 @@
+{
+  "version": "v422",
+  "title": "ダメージ計算機に攻守入れ替えボタンを追加",
+  "changed": [
+    "index.html: ダメージ計算機の見出し右に「⇄ 攻守を入れ替える」ボタン（#dmgSwapSides）を追加",
+    "index.html: script#damage-swap-v422 と style#damage-swap-style-v422 を追加"
+  ],
+  "swapped": ["攻撃側妖怪 ⇄ 防御側妖怪", "アゲランク（dmgAgerank ⇄ dmgDefAgerank）", "とりつき種類（dmgHighSenseAtkType ⇄ dmgHighSenseDefType）", "装備（魂を含む）（dmgEquipItemAtk ⇄ dmgEquipItemDef）", "プリチー陣（dmgTribeSpdAtk ⇄ dmgTribeSpdDef）"],
+  "notSwapped": {
+    "バフ・スポーツクラブ": "攻撃側は攻撃ステータス、防御側はまもりが対象で、入れ替えると意味が変わるため据え置き",
+    "技": "新しい攻撃側妖怪の既定の技に切り替わる（妖怪ごとに技が異なるため）",
+    "攻撃位置・イサマシ/フシギ陣・ゴーケツ陣・ガード・場の効果": "片側専用の設定のため据え置き"
+  },
+  "verification": "検索欄を空にしてから入れ替え。2回押すと元の状態に戻ることをPlaywrightで確認（ダメージ131〜162→95〜117→131〜162）。計算式・データは変更なし",
+  "unchangedData": "data/*.js 変更なし"
+}

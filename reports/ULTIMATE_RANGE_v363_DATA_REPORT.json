@@ -1,0 +1,16 @@
+{
+ "version": "v363",
+ "base": "v362",
+ "title": "必殺技範囲の修正版（範囲15追加後）を data.js に反映",
+ "input": "reports/ULTIMATE_RANGES_FINAL_20261110-1103_698of698_rev2.json",
+ "changed": [
+  {"no": 543, "name": "ダイナシー", "ultimate": "きかんぼジタンダー", "before": 1, "after": 15},
+  {"no": 544, "name": "D-レックス", "ultimate": "地団駄デストロイヤー", "before": 1, "after": 15},
+  {"no": 545, "name": "ドジラ", "ultimate": "ドジふんじゃった♪", "before": 1, "after": 15},
+  {"no": 550, "name": "ひっぱりダコ", "ultimate": "オクト神拳", "before": 1, "after": 15},
+  {"no": 625, "name": "ガランドゥ", "ultimate": "ようこそ虚空へ", "before": 1, "after": 15},
+  {"no": 689, "name": "時空神エンマ", "ultimate": "超天夢幻輪廻", "before": 1, "after": 15}
+ ],
+ "notes": ["変更した6体は range.previous に変更前の範囲を保存", "698件・欠番重複なし・妖怪名と必殺技名は現データと一致を確認", "v361の入力ファイル（1057書き出し）は reports/ に残している"],
+ "unchanged": ["他の692体の範囲", "index.html（範囲はまだ図鑑に表示していない）", "必殺技の名前・威力・効果", "画像", "計算ロジック", "範囲入力ツール"]
+}

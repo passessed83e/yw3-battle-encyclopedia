@@ -1,0 +1,17 @@
+{
+  "version": "v339",
+  "based_on": "v338",
+  "change": "ダメージ結果カードをクリックすると、簡略化したモーダル表示を開く機能を追加",
+  "features": [
+    "ダメージ結果カード全体をクリックまたはEnter/Spaceで開く",
+    "簡易表示に攻撃側・防御側・使用技・最小/平均/最大ダメージ・平均時の残りHP・計算種別を表示",
+    "閉じるボタン、背景クリック、Escapeキーで閉じる",
+    "閉じた後は元のフォーカス位置へ戻る",
+    "元の詳細結果表示と計算ロジックは維持"
+  ],
+  "validation": {
+    "inline_script_node_check": "passed",
+    "duplicate_html_ids": 0,
+    "damage_formula_changed": false
+  }
+}

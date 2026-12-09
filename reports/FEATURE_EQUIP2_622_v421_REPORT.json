@@ -1,0 +1,15 @@
+{
+  "version": "v421",
+  "date": "2026-11-16",
+  "title": "No.622 フユニャン曹操に特徴『装備枠二つ』を追加",
+  "userRequest": "フユニャン曹操に装備枠二つを追加して",
+  "changes": [
+    "data/data.js：No.622 フユニャン曹操に features ['装備枠二つ'] を追加（変更記録 featuresAudit 付き）。装備枠二つの妖怪は27体→28体"
+  ],
+  "source": "ユーザー指示",
+  "unchanged": [
+    "他の妖怪のデータ",
+    "index.html・各マスター",
+    "ダメージ計算"
+  ]
+}

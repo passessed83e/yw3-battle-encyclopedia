@@ -1,0 +1,25 @@
+{
+  "version": "v320",
+  "change": "つばめがえしの説明文を「詳細なし」に統一",
+  "scope": "data.js の該当する全妖怪レコード、および共通技マスター",
+  "matchedOccurrences": 14,
+  "changedOccurrences": 2,
+  "allOccurrencesNowDetailNone": true,
+  "changedRecords": [
+    {
+      "yokaiNo": "yk_roster_531",
+      "yokaiName": "ゾウオ",
+      "previousEffect": "敵のガードの効果を下げる",
+      "newEffect": "詳細なし",
+      "techId": "ATK-015"
+    },
+    {
+      "yokaiNo": "yk_roster_532",
+      "yokaiName": "ギャクジョウオ",
+      "previousEffect": "敵のガード効果を下げる",
+      "newEffect": "詳細なし",
+      "techId": "ATK-015"
+    }
+  ],
+  "note": "威力、techId、その他の技データは変更していません。"
+}

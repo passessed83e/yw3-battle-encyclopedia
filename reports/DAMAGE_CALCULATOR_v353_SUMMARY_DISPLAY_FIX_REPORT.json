@@ -1,0 +1,32 @@
+{
+  "version": "v353",
+  "base": "v352 (yw3_battle_encyclopedia_v352_ultimate_stat_dependency.zip)",
+  "title": "設定概要・簡易表示の表示不具合修正",
+  "changes": [
+    "damage-side-settings-modal-v349: 攻撃する妖怪（dmgAttacker）の変更時にも攻撃側概要を更新するようにした（refreshOn）。計算側のchange処理の後に実行される。",
+    "damage-side-settings-modal-v349: label[for]を持たないチェックボックスは親labelの文字を項目名に使用（括弧内の補足は従来どおり省略）。内部IDは表示しない。",
+    "damage-side-settings-modal-v349: 概要のステータスバフ（攻撃側・防御側）を%付き表記に統一。",
+    "damage-quick-modal-script: 必殺技選択時のみ攻撃側の計算条件に『必殺技の威力』『必殺技の能力依存』を追加。"
+  ],
+  "unchanged": ["計算式（damage-calculator-script）", "HTML要素・ID・CSS", "妖怪データ・各マスター", "画像", "図鑑・検索・絞り込み・比較"],
+  "not_fixed": [
+    "攻撃側ウィンドウ内で必殺技の入力欄が『使用する技』より上に並ぶ順序（レイアウト変更になるため保留）",
+    "ステータスバフ選択肢そのものの表示（0%と10等の混在）",
+    "v352監査で挙げた計算候補（ちから依存必殺技の弱点耐性、属性あそびの適用範囲、攻撃半減・属性軽減魂の適用範囲、連続攻撃のまもり差し引き、超クリティカルの条件）は実機未確認のため未変更"
+  ],
+  "validation": {
+    "zip_integrity": "OK（testzip エラーなし）",
+    "javascript_syntax": "OK（インライン4本・JSファイル4本 node --check）",
+    "html_structure": "OK（未閉鎖・余分な閉じタグなし）",
+    "duplicate_html_ids": 0,
+    "yokai_count": 698,
+    "image_paths_missing": 0,
+    "browser": {
+      "engine": "Chromium (Playwright, offline)",
+      "console_errors": 0,
+      "failed_requests": 0,
+      "calc_regression": "v352とv353で12条件（攻撃位置3×バフ2、クリティカル、超ガード崩し、必殺技ちから/ようりょく、属性あそび、防御側ガード＋バフ）の結果が完全一致",
+      "screenshot_diff": "通常画面・攻撃側/防御側ウィンドウは概要テキスト部分のみ差分、簡易表示は追加2行のみ"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+ "version": "v371",
+ "base": "v370",
+ "title": "ステータスグラフのHPとすばやさの色を入れ替え",
+ "changes": ["index.htmlにstyleブロック（id=statbar-color-swap-v371）を追加。HPのバーを黄（#d4a744→#ffe18b）、すばやさのバーを青緑（#55b9b0→#8ce1d0）に。全画面幅で有効"],
+ "unchanged": ["ちから・ようりょく・まもりの色", "バー以外の表示・配置（カードの高さはPC460px・スマホ1350pxで変更前と同じ）", "HTML構造・JavaScript", "data.js", "画像"],
+ "validation": "Chromium（オフライン）で1920px・390pxの各バーの計算後の色を変更前と比較し、HPとすばやさのみ入れ替わっていることを確認。コンソールエラー0件。"
+}

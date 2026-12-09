@@ -1,0 +1,152 @@
+監査・更新レポートの一覧（v411で作成。古い順）
+
+バージョン	ファイル名	内容
+
+—	ULTIMATE_RANGES_FINAL_20261110-1057_698of698.json	必殺技範囲入力ツールの書き出しデータ（ユーザー入力の記録）
+—	ULTIMATE_RANGES_FINAL_20261110-1103_698of698_rev2.json	必殺技範囲入力ツールの書き出しデータ（ユーザー入力の記録）
+—	ULTIMATE_RANGES_PROGRESS_20261110-1024_37of698.json	必殺技範囲入力ツールの書き出しデータ（ユーザー入力の記録）
+v320	TSUBAMEGAESHI_DESCRIPTION_UPDATE_v320.json	つばめがえしの説明文を「詳細なし」に統一
+v322	IMAGE_REPLACEMENT_v322.json	ユーザー提供画像への差し替え
+v323	DAMAGE_CALCULATOR_v323_REPORT.json	オフライン対応のダメージ計算機を追加
+v324	DAMAGE_CALCULATOR_v324_REPORT.json	攻撃側・防御側の妖怪画像と名前を表示（data.jsのローカル画像パスを使用）ほか
+v325	DAMAGE_CALCULATOR_v325_FIX_REPORT.json	不具合修正：妖怪セレクトボックスが空で選択できない問題
+v326	DAMAGE_CALCULATOR_v326_REPORT.json	防御側の残りHPをゲージ表示。平均ダメージに応じてゲージが減少し、残り30%未満で警告色に切替ほか
+v327	DAMAGE_CALCULATOR_v327_REPORT.json	防御側にガード（被ダメージ×0.5）を追加ほか
+v328	DAMAGE_CALCULATOR_v328_REPORT.json	ガード崩し・超ガード崩しを通常の攻撃技（type=attack）選択時のみ有効化。妖術・必殺技では無効化し、チェック欄も操作不可にするほか
+v329	DAMAGE_CALCULATOR_v329_REPORT.json	妖術候補に死神の術（威力88）を追加ほか
+v331	DAMAGE_CALCULATOR_v331_LAYOUT_REVERT_REPORT.json	v330で追加したコンパクトレイアウトCSSを取り除き、v329のレイアウトに復帰
+v332	DAMAGE_CALCULATOR_v332_DEFENDER_AGERANK_REPORT.json	防御側にアゲランクセレクター（図鑑の現在設定、+1〜+5段階）を追加ほか
+v333	DAMAGE_CALCULATOR_v333_CRITICAL_DEFENSE_TEMPORARY.json	クリティカル防御の独立入力欄を削除ほか
+v334	DAMAGE_CALCULATOR_v334_FORMATION_POSITION_REPORT.json	攻撃位置の選択を追加し、物理攻撃・妖術の基礎ダメージに暫定倍率を適用。
+v335	DAMAGE_CALCULATOR_v335_AGERANK_REPORT.json	アゲランク計算連動
+v336	DAMAGE_CALCULATOR_v336_LAYOUT_REPORT.json	攻撃側パネル内で「使用する技」「攻撃位置（暫定補正）」を「装備等の補正（±）」「アゲランク」の下へ移動。計算ロジック・選択肢・倍率は変更なし。
+v337	DAMAGE_CALCULATOR_v337_MULTIHIT_TOTAL_REPORT.json	連続攻撃のダメージ表示を1ヒットあたりから全ヒット合計へ変更。
+v338	DAMAGE_CALCULATOR_v338_CRITICAL_COUNT_REPORT.json	連続攻撃のクリティカル回数を0～総ヒット数で指定できるよう変更。
+v339	DAMAGE_RESULT_QUICK_MODAL_v339_REPORT.json	ダメージ結果カードをクリックすると、簡略化したモーダル表示を開く機能を追加
+v340	DAMAGE_RESULT_QUICK_MODAL_v340_REPORT.json	簡易ウィンドウ内に攻撃側・防御側の各補正値を小さい文字で表示ほか
+v341	DAMAGE_CALCULATOR_v341_HISENSE_REPORT.json	場の効果「ハイセンス」（とりつき効果の強化）を追加
+v342	DAMAGE_CALCULATOR_v342_FIELD_EFFECTS_REPORT.json	ダメージ結果カード直上に独立した「場の効果」枠を追加ほか
+v343	DAMAGE_CALCULATOR_v343_HISENSE_SIDE_TYPES_REPORT.json	ハイセンスのとりつき種類を攻撃側・防御側の個別セレクトに分離ほか
+v345	DAMAGE_CALCULATOR_v345_REPAIR_REPORT.json	v343の正常な計算機HTML構造を復元ほか
+v346	DAMAGE_CALCULATOR_v346_LAYOUT_AND_CLEANUP_REPORT.json	使用する技・攻撃位置を上段に配置ほか
+v347	DAMAGE_CONTROL_WIDTH_v347_REPORT.txt	v347変更報告
+v348	DAMAGE_CALCULATOR_v348_WIDTH_REPORT.json	ダメージ計算機の入力幅統一
+v349	DAMAGE_CALCULATOR_v349_SIDE_SETTINGS_REPORT.json	攻撃側・防御側の詳細設定を独立ウィンドウ化
+v352	DAMAGE_CALCULATOR_v352_ULTIMATE_STAT_DEPENDENCY_REPORT.json	必殺技の能力依存選択を追加
+v353	DAMAGE_CALCULATOR_v353_SUMMARY_DISPLAY_FIX_REPORT.json	設定概要・簡易表示の表示不具合修正
+v354	ULTIMATE_POWER_v354_HRS_GAMEE_UPDATE_REPORT.json	必殺技の威力をHrs-Game・Game-eの値に更新
+v355	ULTIMATE_POWER_v355_USER_AND_KOURYAKUDAMASHII_REPORT.json	必殺技威力：ユーザー確認値の反映と攻略魂による補完
+v356	ULTIMATE_POWER_v356_UNGAIKYO_REPORT.json	うんがい鏡の必殺技威力をユーザー確認値に変更
+v357	ULTIMATE_POWER_v357_USER_CORRECTIONS_REPORT.json	必殺技のユーザー確認値を反映（4体）
+v358	ULTIMATE_RANGE_TOOL_v358_REPORT.json	必殺技範囲入力ツールを追加
+v359	ULTIMATE_RANGE_TOOL_v359_REPORT.json	必殺技範囲入力ツールに範囲12を追加
+v360	ULTIMATE_RANGE_TOOL_v360_REPORT.json	必殺技範囲入力ツールに範囲13・14を追加
+v361	ULTIMATE_RANGE_v361_DATA_REPORT.json	全698体の必殺技範囲を data.js に登録
+v362	ULTIMATE_RANGE_TOOL_v362_REPORT.json	必殺技範囲入力ツールに範囲15（9マス全部）を追加
+v363	ULTIMATE_RANGE_v363_DATA_REPORT.json	必殺技範囲の修正版（範囲15追加後）を data.js に反映
+v364	ULTIMATE_RANGE_DISPLAY_v364_REPORT.json	図鑑の必殺技欄に範囲（3×3マス）を表示
+v365	ULTIMATE_RANGE_FILTER_v365_REPORT.json	絞り込みに『必殺技の範囲』を追加
+v366	DAMAGE_CALCULATOR_v366_ULTIMATE_AUTOFILL_REPORT.json	ダメージ計算機：攻撃側の必殺技を図鑑の威力で選択可能に
+v367	STATS_IVCHECKER_v367_VERIFICATION_REPORT.json	Lv.60ステータスをIV Checkerと全698体照合
+v368	CARD_COMPACT_DESKTOP_v368_REPORT.json	PC幅で図鑑カードをコンパクト化
+v369	ULTIMATE_USER_CORRECTIONS_v369_REPORT.json	必殺技のユーザー訂正（2体）
+v370	DAMAGE_CALCULATOR_v370_COMPACT_LAYOUT_REPORT.json	PC幅でダメージ計算機のレイアウトをコンパクト化
+v371	STATBAR_COLOR_v371_REPORT.json	ステータスグラフのHPとすばやさの色を入れ替え
+v372	POSSESSION_USER_CORRECTION_v372_REPORT.json	フユニャン曹操のとりつき効果をちからアップに訂正
+v373	POSSESSION_RECHECK_v373_REPORT.json	全妖怪のとりつき効果を Hrs-Game・Game-e・攻略魂 の3サイトで再調査。出典がすべて一致し既存と異なる73体の効果（うち20体は技名も）と、強さ（…
+v374	POSSESSION_GAMEPEDIA_v374_REPORT.json	とりつき再調査に Gamepedia（攻略大百科）を追加して照合。No.135・211・246・280・622・681 の6体を修正（効果・説明文・技名）。他…
+v375	ATTRIBUTE_AFFINITY_v375_REPORT.json	全698体に得意属性・苦手属性（attributeAffinity）を追加し、図鑑カードと詳細表示のタグに「得意 X」「苦手 Y」を表示。Hrs-Game・G…
+v376	ATTRIBUTE_COLOR_v376_REPORT.json	index.html の affinityTags() で属性文字を span.attr-char で囲むほか
+v377	COMPARE_ENHANCED_v377_REPORT.json	showCompare() を拡張：既存の行（種族・初登場作品・ランク・HP・ちから・ようりょく・まもり・すばやさ・移動待機）と順序は維持ほか
+v378	COMPARE_CARDS_v378_REPORT.json	比較エリアの既定表示を、図鑑カードを縦長・小さめにしたカードの横並びに変更（最大4体）ほか
+v379	PARTY_BUILDER_v379_REPORT.json	図鑑カードの「比較」の横に「パーティ」チェックを追加（最大6体）ほか
+v380	PARTY_SKILLS_v380_REPORT.json	パーティ分析の「ステータス合計」枠を削除し、同じ位置に「スキル」枠（妖怪ごとのスキル名と効果）を追加ほか
+v381	PARTY_COMPACT_RANGE_v381_REPORT.json	「とりつき・必殺技」の必殺技欄に範囲図（3×3、赤=範囲）を追加ほか
+v382	DAMAGE_ATTR_AUTO_v382_REPORT.json	攻撃側に「技の属性」選択（既定：自動）を追加ほか
+v383	FIELD_LABEL_v383_REPORT.json	チェックボックスの表示を「フツーにする」「おれルール」のみに変更
+v384	DAMAGE_ORDER_KO_v384_REPORT.json	使用する技の並び：デフォルト（この妖怪の攻撃）→ 妖術 → 必殺技 → 共通技マスターの攻撃（初期選択はデフォルトの攻撃のまま）ほか
+v385	AFFINITY_FILTER_v385_REPORT.json	絞り込みの「属性」の後ろに「得意属性」「苦手属性」グループを追加（選択肢：火・水・雷・土・風・氷・なし・未確認、属性の文字は色分け）ほか
+v386	AFFINITY_USER_v386_REPORT.json	ユーザー確認値により、ウィスババ（得意 雷／苦手 土）、たまのこし（得意 風／苦手 氷）、アンドロイド山田（得意・苦手なし）を登録。得意・苦手の未確認は0体に…
+v387	POSSESSION_LABELS_v387_REPORT.json	data.js：とりつきの効果分類（effectStat／effectDegree）が未設定・表記ゆれ（例：HP/行動妨害、すばやさ/効果、味方を攻撃/混乱:…
+v388	MOVES_SKILLS_RECHECK_v388_REPORT.json	攻撃技・妖術・スキルを Hrs-Game・Game-e・Gamepedia で照合。2出典以上一致の18技（15体）を修正、妖術の属性を技名に合わせて76体分…
+v389	SHURIKEN_POWER_v389_REPORT.json	tech_master.js ATK-051 しゅりけん：42→48（旧値は previousPowerBeforeUserCorrection2 に保存）ほか
+v390	USER_CORRECTIONS_v390_REPORT.json	No.682 馬頭 必殺技「怒涛のお説教タイム」の威力：280→85（ユーザー確認値。Game-e 280・攻略魂 285 とは異なる）ほか
+v391	USER_CORRECTIONS_v391_REPORT.json	No.518 ツチノコパンダ・No.606 プラチナ鬼：得意・苦手なしをユーザー確認値として確定（値は変更なし、記録のみ）ほか
+v392	ULTIMATE_USER_VALUES_v392_REPORT.json	ユーザー確認値で必殺技を登録（威力12体、雷床・炎床、いきあたりバッタの技名「あたかも壁ガード」、サンデーパパの説明文）。index.html は変更なし。
+v393	DESCRIPTION_MASTER_SYNC_v393_REPORT.json	共通説明マスター（description_master.js）とdata.jsの整理・同期＋あたかも壁ガード説明文登録
+v394	EXCEL_MASTER_ALIGN_v394_REPORT.json	攻撃技の説明文をユーザー編集済み共通マスター（Excel）に統一
+v395	ATTRIBUTE_PLAY_v395_REPORT.json	属性あそびの倍率を +5%／個 に変更
+v396	MYNYAN_TRAINING_v396_REPORT.json	マイニャン（特別枠）追加とニャン輩特訓によるステータス計算
+v397	MYNYAN_MASSARANYAN_v397_REPORT.json	マイニャン＝No.573 マッサラニャンに統合／妖術・必殺技の付け替え
+v398	MYNYAN_SETTINGS_WINDOW_v398_REPORT.json	マイニャンの詳細設定ウィンドウ化・妖術候補の限定・得意苦手の連動・初期設定
+v399	MYNYAN_SKILL_v399_REPORT.json	マイニャンのスキルを付け替え可能に（初期設定：猛虎のねばり）
+v400	MYNYAN_TRAINERS_v400_REPORT.json	ニャン輩の特訓を56体に拡充・スキル候補に火のようじん追加・必殺技威力の確認
+v401	MYNYAN_TRAINERS_v401_REPORT.json	ニャン輩特訓：ネコ2世追加・セーラーニャンを先頭に・Tジバニャン保留
+v402	DAMAGE_FIELD_SWITCH_v402_REPORT.json	ダメージ計算機：場の効果に「スイッチ」（コアラニャンのスキル）を追加
+v403	DAMAGE_ALLSTATS_v403_REPORT.json	ダメージ計算機：攻撃側・防御側のステータスを5つ全部表示（棒グラフと同じ色）
+v404	DAMAGE_EQUIP_SOUL_v404_REPORT.json	ダメージ計算機：装備（神話のうでわ・神話のゆびわ）と魂（アンドロイド山田・怒気ドキ土器）を追加
+v405	DAMAGE_YAMADA_SOUL_v405_REPORT.json	アンドロイド山田の魂：削った体力の選び方を『n%削る』『HP1まで削る』に変更
+v406	DAMAGE_EQUIP_MERGE_v406_REPORT.json	ダメージ計算機：装備と魂を1つの『装備』欄にまとめる
+v407	DAMAGE_YAMADA_SOUL_CONFIRM_v407_REPORT.json	アンドロイド山田の魂の計算方法を『減ったHPの割合』で確定
+v408	DAMAGE_FORMATION_YAMADA_v408_REPORT.json	列倍率をちから参照／ようりょく参照で切り替え・山田の魂をようりょく参照の必殺技にも適用
+v409	DAMAGE_ATK_SETTINGS_LAYOUT_v409_REPORT.json	攻撃側の詳細設定の並び替え（4グループ化）
+v410	DAMAGE_ATK_SETTINGS_LAYOUT_v410_REPORT.json	攻撃側の詳細設定：属性あそびを超クリティカルの後ろへ移動
+v412	DAMAGE_DEF_LAYOUT_UNCHIKU_v412_REPORT.json	防御側の詳細設定の並び替え・場の効果に「うんちく」を追加
+v413	NOTICE_REMOVE_HAMDS_v413_REPORT.json	お知らせ文2つの削除・ページ名を「対戦大辞典」に変更・マイニャン特訓の増減表記をHAMDS表記に変更
+v414	ULTIMATE_LABELS_AFFINITY_CHECK_v414_REPORT.json	非ダメージ必殺技31体の効果ラベル付与・得意苦手属性のルール照合
+v415	ULTIMATE_LABEL_UNIFY_v415_REPORT.json	必殺技の効果ラベル（威力欄）の表記統一
+v416	ULTIMATE_LABEL_UNIFY_v416_REPORT.json	必殺技の効果ラベル：究極化・氷床に変更
+v417	FILTER_ULTIMATE_EFFECT_v417_REPORT.json	絞り込みに『必殺技の効果』を追加
+v418	DAMAGE_TRIBE_FORMATION_v418_REPORT.json	ダメージ計算機に陣（イサマシ・フシギ・ゴーケツ／真）を追加
+v419	DAMAGE_HIT_CHARM_v419_REPORT.json	ダメージ計算機に命中率（避ける確率）とプリチー陣を追加
+v420	DAMAGE_HIT_DISPLAY_v420_REPORT.json	命中率の表示を小さく・ダメージ結果ウィンドウにも表示
+v421	FEATURE_EQUIP2_622_v421_REPORT.json	No.622 フユニャン曹操に特徴『装備枠二つ』を追加
+v422	DAMAGE_SWAP_SIDES_v422_REPORT.json	ダメージ計算機に攻守入れ替えボタンを追加
+v423	MOBILE_SCROLL_THUMBNAIL_v423_REPORT.json	スマホで一気にスクロールすると再読み込みされる問題の対策（軽量サムネイル）
+v424	IMAGES_CLEANUP_v424_REPORT.json	imagesフォルダの整理（図鑑番号名に統一・重複画像削除）
+v425	IMAGES_SHRINK_v425_REPORT.json	元画像を長辺512px・256色PNGに軽量化
+v426	DAMAGE_HISTORY_v426_REPORT.json	ダメージ計算機に計算履歴を追加
+v427	DAMAGE_COMPARE_REVERSE_v427_REPORT.json	ダメージ計算機：技の比較・防御側の比較・確定数の確率・逆算・リセット
+v428	SITE_ICON_OGP_v428_REPORT.json	タブのアイコンとSNS用のタイトル・画像（OGP）
+v429	SITE_ICON_USER_v429_REPORT.json	タブのアイコンをユーザー提供の画像に変更、SNS用画像を一旦なし
+v430	PARTY_FORMATION_v430_REPORT.json	パーティ編成の強化（配置・性格・そうび・肉体改造）
+v431	PARTY_SETS_MEMO_v431_REPORT.json	パーティ編成：装備枠二つ、マイセット、メモ、一覧の並び、待機時間、盤面アイコンの配置
+v432	PARTY_COMPACT_SWAP_v432_REPORT.json	パーティ編成：右の一覧をコンパクトに、一覧から妖怪を入れ替え・追加
+v433	PARTY_DUPLICATE_BOARD_v433_REPORT.json	パーティ編成：同じ妖怪を選べるように、ボードを大きく
+v434	PARTY_PERFORMANCE_v434_REPORT.json	パーティ関連の軽量化（図鑑一覧の描き直しをやめる）
+v435	PARTY_AGERANK_RANKICON_v435_REPORT.json	パーティ：1枠ごとのアゲランクとランクアイコン
+v436	MYNYAN_RANK_BY_TRAINING_v436_REPORT.json	マイニャンの特訓回数によるランク変化
+v437	FILTER_ROW_MOVE_v437_REPORT.json	絞り込みボタンと検索欄をパーティ編成の下へ移動
+v438	PARTY_RANKICONS_PICKER_PERF_v438_REPORT.json	パーティ：全ランクのアイコン表示と、性格・そうび選択の軽量化
+v439	MYSET_REORDER_v439_REPORT.json	マイセットをドラッグで並べ替え
+v440	PARTY_ULT_RIGHT_v440_REPORT.json	パーティの必殺技欄を必殺技だけにしてボード・一覧の右へ
+v441	THEME_DAIJITEN_v441_REPORT.json	見た目を妖怪大辞典ふうの配色に
+v442	THEME_FIX_v442_REPORT.json	妖怪画像の丸い影を削除・ゲージの色を元に戻す
+v443	ZIP_FOLDER_TIME_v443_REPORT.json	ZIP解凍時にフォルダの更新日時が解凍日時になるように
+v444	STATUS_GAUGE_COLOR_v444_REPORT.json	ステータスのゲージ部分の色を元に戻す
+v445	STATUS_BADGE_PURPLE_v445_REPORT.json	ステータスのH・A・M・D・Sの四角を紫系に戻す
+v446	DMG_SPEED_COLOR_v446_REPORT.json	ダメージ計算機のすばやさの色を元に戻す
+v447	BULK_AGERANK_MOVE_v447_REPORT.json	アゲランク一括設定をパーティ編成の下に移動
+v448	COMPARE_PERF_v448_REPORT.json	比較の動作を軽くする
+v449	MYSET_SHARE_v449_REPORT.json	マイセットをURLと画像で共有（Cloudflare Worker対応）
+v450	ULT_EFFECT_ATTACK_v450_REPORT.json	絞り込みの「必殺技の効果」に「攻撃」を追加
+v451	SHARE_WORKER_URL_v451_REPORT.json	共有のCloudflare WorkerのURLを設定
+v452	YOKAI_GACHA_TOOL_v452_REPORT.json	妖怪ガシャ（別ページのツール）を追加
+v453	FIRST_APPEARANCE_v453_REPORT.json	全妖怪の初登場作品を調べ直し・「詳細未登録」表示の更新（照合表 FIRST_APPEARANCE_AUDIT_v453.csv）
+v454	FIRST_APPEARANCE_USER_FIX_v454_REPORT.json	初登場作品をユーザー指定で修正（照合表 FIRST_APPEARANCE_AUDIT_v454.csv）
+v455	FIRST_APPEARANCE_USER_FIX_v455_REPORT.json	初登場作品をユーザー指定で修正（照合表 FIRST_APPEARANCE_AUDIT_v455.csv）
+v456	DAMAGE_SPREAD_PLUS1_v456_REPORT.json	ダメージ計算機の乱数幅に「＋1（1ヒットごと）」を追加
+v457	CRITICAL_IGNORE_DEF_v457_REPORT.json	クリティカルは相手のまもりを無視・超クリティカルは暫定
+v458	CREDIT_v458_REPORT.json	最小限の権利表記とデータの出典を追加
+v459	CREDIT_TWO_SOURCES_v459_REPORT.json	データの出典を2サイトだけに
+v460	CREDIT_HOKA_v460_REPORT.json	データの出典に「ほか」を戻す
+v461	SOUL_NEED_v461_REPORT.json	必殺技の必要な妖気（技Lv10）とチャージ魂の移動マス数を追加（一覧 SOUL_NEED_v461.csv）
+v462	YOKI_ICON_v462_REPORT.json	「妖気」の文字を妖気の画像に変更
+v463	SOUL_NEED_REF_v463_REPORT.json	妖気の必要量を個別ページの参考値で補完・並べ替え「妖気の必要量」を追加（一覧 SOUL_NEED_v463.csv）
+v464	NOTE_REMOVE_v464_REPORT.json	必殺技欄の下の注釈を削除
+v465	WARUNORIN_SOUL_v465_REPORT.json	ワルノリンの妖気の必要量250を登録（ユーザー提供）
+v466	SORT2_v466_REPORT.json	並べ替えに「その中で並べ替え」（第2キー）を追加
+v467	SOUL_CMP_PARTY_v467_REPORT.json	比較画面とパーティ画面にも妖気を表示
+v468	SHARE_IMG_UP_v468_REPORT.json	共有画像の中身を上寄せ（Xのカードで下が隠れる対策）
+
+計146件（このINDEX.txtとREADME.txtを除く）。レポートは削除せず保管しています。

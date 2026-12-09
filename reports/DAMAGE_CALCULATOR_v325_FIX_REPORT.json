@@ -1,0 +1,8 @@
+{
+  "version": "v325",
+  "based_on": "v324",
+  "issue": "妖怪セレクトボックスが空で選択できない",
+  "root_cause": "ダメージ計算機JavaScript内に文字列としての \\\\n が混入し、構文エラーで初期化処理全体が停止していた",
+  "fix": "不正な \\\\n を実際の改行に修正",
+  "scope": "index.html only; existing data and assets preserved"
+}

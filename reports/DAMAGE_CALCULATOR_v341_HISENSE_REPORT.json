@@ -1,0 +1,20 @@
+{
+  "version": "v341",
+  "base": "v340_damage_quick_modal_details",
+  "source": "https://mtwildwood.net/yw3/moves/such-refinement",
+  "source_facts": {
+    "skill": "Such Refinement / ハイセンス",
+    "effect": "全ての妖怪の良い・悪いとりつき効果を強化",
+    "strength_points_per_source": 20,
+    "single_stat_relative_increase": 0.4,
+    "all_stats_relative_increase": 0.2,
+    "stacking": "複数の発動源は効果が加算"
+  },
+  "implementation": "発動数と単能力／全能力を選択。入力された攻撃側・防御側ステータスバフに対し、単能力は1個につき+40%、全能力は1個につき+20%の相対強化率として倍率適用する暫定モデル。",
+  "caveat": "現行計算機のステータスバフ欄は一般的な%入力であり、とりつき強度ポイントを完全に再現するものではない。とりつきの種類別・実機値による検証が必要。",
+  "validation": [
+    "ZIP integrity",
+    "JavaScript syntax",
+    "duplicate HTML id check"
+  ]
+}

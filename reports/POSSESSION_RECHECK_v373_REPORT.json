@@ -1,0 +1,2101 @@
+{
+  "version": "v373",
+  "date": "2026-11-10",
+  "task": "全妖怪のとりつき効果の再調査",
+  "sources": {
+    "hrsGame": "https://hrs-game.main.jp/youkai_watch3/daijiten-00.html（No.1-618、573/574なし）",
+    "gameE": "https://game-e.com/youkai-watch3/youkai/youkai-daijiten.php（No.1-690）",
+    "kouryakudamashii": "http://xn--3-meuj0hj7183d2vjv0jcu0b.xyz/（No.1-698、No.692なし。674/675は番号入替のため名前で照合）"
+  },
+  "method": "3サイトのとりつき効果を効果分類（対象能力＋上下、混乱、行動不能、移動不能、HP減少、回復、お金）に変換し、既存データと比較。取得できた出典がすべて一致し既存データと異なる場合のみ更新。出典同士が食い違うものは変更せず一覧化。",
+  "summary": {
+    "total": 698,
+    "agreeUnchanged": 615,
+    "updatedEffect": 73,
+    "updatedDegreeOnly": 7,
+    "conflictsUnchanged": 9,
+    "noSource": 1,
+    "excluded": [
+      {
+        "n": 299,
+        "reason": "既存データ（全ステータスアップ）は出典と一致。説明文中の「疲労回復」で機械分類が回復と誤判定しただけのため変更なし"
+      }
+    ]
+  },
+  "effectUpdates": [
+    {
+      "n": 55,
+      "yokai": "オオクワノ神",
+      "before": {
+        "name": "神の力",
+        "effect": "とりつかれた妖怪は戦いの神の力で、まもりがアップする。",
+        "stat": "まもり",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "神の力",
+        "effect": "とりつかれた妖怪は、ちからがアップする。",
+        "stat": "ちから",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "P+",
+        "G": "P+",
+        "K": "P+"
+      },
+      "hrs": "ちからアップ"
+    },
+    {
+      "n": 132,
+      "yokai": "犬神",
+      "before": {
+        "name": "犬神の加護",
+        "effect": "とりつかれた妖怪は犬神の加護でHPが少しずつ回復する。",
+        "stat": "HP",
+        "degree": "回復",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "犬神の加護",
+        "effect": "とりつかれた妖怪は、犬神のご加護で、ようりょくがアップする。",
+        "stat": "ようりょく",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "Y+",
+        "G": "Y+",
+        "K": "Y+"
+      },
+      "hrs": "ようりょくアップ"
+    },
+    {
+      "n": 135,
+      "yokai": "鬼ガマ",
+      "before": {
+        "name": "鬼の呪い",
+        "effect": "とりつかれた妖怪は鬼の呪いでちからがダウンする。",
+        "stat": "ちから",
+        "degree": "ダウン",
+        "alignment": "悪"
+      },
+      "after": {
+        "name": "鬼の呪い",
+        "effect": "HPが少しずつ減る（効果分類のみ確認。説明文は出典になし）",
+        "stat": "HP",
+        "degree": "減少",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "D",
+        "G": "D"
+      },
+      "hrs": "HP減少:弱"
+    },
+    {
+      "n": 136,
+      "yokai": "酒呑童子",
+      "before": {
+        "name": "鬼の呪い",
+        "effect": "とりつかれた妖怪は鬼の呪いでちからがダウンする。",
+        "stat": "ちから",
+        "degree": "ダウン",
+        "alignment": "悪"
+      },
+      "after": {
+        "name": "鬼の呪い",
+        "effect": "とりつかれた妖怪は、HPが少しずつ減ってしまう。",
+        "stat": "HP",
+        "degree": "減少",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "D",
+        "G": "D",
+        "K": "D"
+      },
+      "hrs": "HP減少:弱"
+    },
+    {
+      "n": 154,
+      "yokai": "アニ鬼",
+      "before": {
+        "name": "詳細なし",
+        "effect": "詳細なし",
+        "stat": "効果未確認",
+        "degree": "効果未確認",
+        "alignment": "悪"
+      },
+      "after": {
+        "name": "頭に血をのぼらせる",
+        "effect": "とりつかれた妖怪は、頭に血がのぼり、味方をすぐに攻撃してしまう。",
+        "stat": "混乱",
+        "degree": "混乱",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "C",
+        "G": "C",
+        "K": "C"
+      },
+      "hrs": "混乱:中"
+    },
+    {
+      "n": 155,
+      "yokai": "ブルックりん",
+      "before": {
+        "name": "詳細なし",
+        "effect": "詳細なし",
+        "stat": "効果未確認",
+        "degree": "効果未確認",
+        "alignment": "悪"
+      },
+      "after": {
+        "name": "グレさせる",
+        "effect": "とりつかれた妖怪は、たまに行動しなくなる。",
+        "stat": "行動妨害",
+        "degree": "行動妨害",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "A",
+        "G": "A",
+        "K": "A"
+      },
+      "hrs": "行動不可:弱"
+    },
+    {
+      "n": 158,
+      "yokai": "ポン骨",
+      "before": {
+        "name": "ポンコツにする",
+        "effect": "ポンコツになり、ちからがダウンする。",
+        "stat": "ちから",
+        "degree": "ダウン",
+        "alignment": "悪"
+      },
+      "after": {
+        "name": "ポンコツにする",
+        "effect": "とりつかれた妖怪は、味方をたまに攻撃する。",
+        "stat": "混乱",
+        "degree": "混乱",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "C",
+        "G": "C",
+        "K": "C"
+      },
+      "hrs": "混乱:弱"
+    },
+    {
+      "n": 169,
+      "yokai": "あそっ火山",
+      "before": {
+        "name": "興味しんしんにする",
+        "effect": "とりつかれた妖怪は興味しんしんになり、ようりょくがアップする。",
+        "stat": "ようりょく",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "興味しんしんにする",
+        "effect": "とりつかれた妖怪は、いろいろなことに興味がでて、ちからがアップする。",
+        "stat": "ちから",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "P+",
+        "G": "P+",
+        "K": "P+"
+      },
+      "hrs": "ちからアップ"
+    },
+    {
+      "n": 182,
+      "yokai": "ふじのやま",
+      "before": {
+        "name": "どすこいパワー",
+        "effect": "詳細なし",
+        "stat": "効果未確認",
+        "degree": "効果未確認",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "ねばり強くする",
+        "effect": "とりつかれた妖怪は、どひょうぎわのねばりが出て、まもりが大アップする。",
+        "stat": "まもり",
+        "degree": "大アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "G+",
+        "G": "G+",
+        "K": "G+"
+      },
+      "hrs": "まもり大アップ"
+    },
+    {
+      "n": 183,
+      "yokai": "さくらのじま",
+      "before": {
+        "name": "島の力",
+        "effect": "詳細なし",
+        "stat": "効果未確認",
+        "degree": "効果未確認",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "火山のめぐみ",
+        "effect": "とりつかれた妖怪は、火山の温泉パワーであたたまり、だんだんHPが回復する。",
+        "stat": "HP",
+        "degree": "回復",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "H",
+        "G": "H",
+        "K": "H"
+      },
+      "hrs": "HP回復:中"
+    },
+    {
+      "n": 186,
+      "yokai": "キンカク",
+      "before": {
+        "name": "金の力",
+        "effect": "詳細なし",
+        "stat": "効果未確認",
+        "degree": "効果未確認",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "金の力",
+        "effect": "とりつかれた妖怪は、黄金の守りにつつまれ、まもりがアップする。",
+        "stat": "まもり",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "G+",
+        "G": "G+",
+        "K": "G+"
+      },
+      "hrs": "まもりアップ"
+    },
+    {
+      "n": 187,
+      "yokai": "プラチナカク",
+      "before": {
+        "name": "プラチナの力",
+        "effect": "詳細なし",
+        "stat": "効果未確認",
+        "degree": "効果未確認",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "プラチナの力",
+        "effect": "とりつかれた妖怪は、まばゆいプラチナの力で、全ステータスが小アップする。",
+        "stat": "全ステータス",
+        "degree": "小アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "Z+",
+        "G": "Z+",
+        "K": "Z+"
+      },
+      "hrs": "全ステータス小アップ"
+    },
+    {
+      "n": 188,
+      "yokai": "イヌニャン",
+      "before": {
+        "name": "犬のおまわりさん",
+        "effect": "詳細なし",
+        "stat": "効果未確認",
+        "degree": "効果未確認",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "犬っぽくする",
+        "effect": "とりつかれた妖怪は、まもりがアップする。",
+        "stat": "まもり",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "G+",
+        "G": "G+",
+        "K": "G+"
+      },
+      "hrs": "まもりアップ"
+    },
+    {
+      "n": 189,
+      "yokai": "武者かぶと",
+      "before": {
+        "name": "武者の力",
+        "effect": "詳細なし",
+        "stat": "効果未確認",
+        "degree": "効果未確認",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "かぶとパワー",
+        "effect": "とりつかれた妖怪は、かぶとパワーでちからがアップする。",
+        "stat": "ちから",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "P+",
+        "G": "P+",
+        "K": "P+"
+      },
+      "hrs": "ちからアップ"
+    },
+    {
+      "n": 190,
+      "yokai": "かぶと無双",
+      "before": {
+        "name": "かぶとパワー",
+        "effect": "詳細なし",
+        "stat": "効果未確認",
+        "degree": "効果未確認",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "無双パワー",
+        "effect": "とりつかれた妖怪は、無双パワーでちからがアップする。",
+        "stat": "ちから",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "P+",
+        "G": "P+",
+        "K": "P+"
+      },
+      "hrs": "ちからアップ"
+    },
+    {
+      "n": 191,
+      "yokai": "オオツノノ神",
+      "before": {
+        "name": "鬼神の力",
+        "effect": "詳細なし",
+        "stat": "効果未確認",
+        "degree": "効果未確認",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "神の力",
+        "effect": "とりつかれた妖怪は、戦いの神の力で、まもりがアップする。",
+        "stat": "まもり",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "G+",
+        "G": "G+",
+        "K": "G+"
+      },
+      "hrs": "まもりアップ"
+    },
+    {
+      "n": 192,
+      "yokai": "キンタロニャン",
+      "before": {
+        "name": "金太郎の力",
+        "effect": "詳細なし",
+        "stat": "効果未確認",
+        "degree": "効果未確認",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "ちから持ちにする",
+        "effect": "とりつかれた妖怪は、ちからがアップする。",
+        "stat": "ちから",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "P+",
+        "G": "P+",
+        "K": "P+"
+      },
+      "hrs": "ちからアップ"
+    },
+    {
+      "n": 193,
+      "yokai": "ステーキング",
+      "before": {
+        "name": "ステーキパワー",
+        "effect": "詳細なし",
+        "stat": "効果未確認",
+        "degree": "効果未確認",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "ステーキの肉汁",
+        "effect": "とりつかれた妖怪は、ちからがアップする。",
+        "stat": "ちから",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "P+",
+        "G": "P+",
+        "K": "P+"
+      },
+      "hrs": "ちからアップ"
+    },
+    {
+      "n": 194,
+      "yokai": "ロボニャン",
+      "before": {
+        "name": "ロボットの力",
+        "effect": "詳細なし",
+        "stat": "効果未確認",
+        "degree": "効果未確認",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "鋼鉄パワー",
+        "effect": "とりつかれた妖怪は、鋼鉄のおはだを手に入れて、まもりがアップする。",
+        "stat": "まもり",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "G+",
+        "G": "G+",
+        "K": "G+"
+      },
+      "hrs": "まもりアップ"
+    },
+    {
+      "n": 195,
+      "yokai": "ロボニャンF型",
+      "before": {
+        "name": "ロボットの力",
+        "effect": "詳細なし",
+        "stat": "効果未確認",
+        "degree": "効果未確認",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "最新式の力",
+        "effect": "とりつかれた妖怪は、最新式のロボの力で、まもりがアップする。",
+        "stat": "まもり",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "G+",
+        "G": "G+",
+        "K": "G+"
+      },
+      "hrs": "まもりアップ"
+    },
+    {
+      "n": 196,
+      "yokai": "ロボニャンＵＳＡ",
+      "before": {
+        "name": "ロボットの力",
+        "effect": "詳細なし",
+        "stat": "効果未確認",
+        "degree": "効果未確認",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "USAテクノロジー",
+        "effect": "とりつかれた妖怪は、まもりがアップする。",
+        "stat": "まもり",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "G+",
+        "G": "G+",
+        "K": "G+"
+      },
+      "hrs": "まもりアップ"
+    },
+    {
+      "n": 197,
+      "yokai": "ゴルニャン",
+      "before": {
+        "name": "ゴールドパワー",
+        "effect": "詳細なし",
+        "stat": "効果未確認",
+        "degree": "効果未確認",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "黄金パワー",
+        "effect": "とりつかれた妖怪は、黄金のおはだを手に入れて、まもりが大アップする。",
+        "stat": "まもり",
+        "degree": "大アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "G+",
+        "G": "G+",
+        "K": "G+"
+      },
+      "hrs": "まもり大アップ"
+    },
+    {
+      "n": 198,
+      "yokai": "だいだらぼっち",
+      "before": {
+        "name": "だいだらの力",
+        "effect": "詳細なし",
+        "stat": "効果未確認",
+        "degree": "効果未確認",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "大地のいやし",
+        "effect": "とりつかれた妖怪は、大地のいやしにつつまれ、少しずつHPが回復する。",
+        "stat": "HP",
+        "degree": "回復",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "H",
+        "G": "H",
+        "K": "H"
+      },
+      "hrs": "HP回復:弱"
+    },
+    {
+      "n": 199,
+      "yokai": "うみぼうず",
+      "before": {
+        "name": "海の力",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "海の力",
+        "effect": "とりつかれた妖怪は、大海原の力を受けて、全ステータスが小アップする。",
+        "stat": "全ステータス",
+        "degree": "小アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "Z+",
+        "G": "Z+",
+        "K": "Z+"
+      },
+      "hrs": "全ステータス小アップ"
+    },
+    {
+      "n": 200,
+      "yokai": "大ガマ",
+      "before": {
+        "name": "大物にする",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "大物にする",
+        "effect": "とりつかれた妖怪は、まもりがアップする。",
+        "stat": "まもり",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "G+",
+        "G": "G+",
+        "K": "G+"
+      },
+      "hrs": "まもりアップ"
+    },
+    {
+      "n": 201,
+      "yokai": "大やもり",
+      "before": {
+        "name": "出不精にする",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "出不精にする",
+        "effect": "とりつかれた妖怪は、移動できなくなる。",
+        "stat": "移動妨害",
+        "degree": "移動妨害",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "V",
+        "G": "V",
+        "K": "V"
+      },
+      "hrs": "移動禁止"
+    },
+    {
+      "n": 202,
+      "yokai": "赤鬼",
+      "before": {
+        "name": "鬼の力",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "鬼の力",
+        "effect": "とりつかれた妖怪は、まもりがアップする。",
+        "stat": "まもり",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "G+",
+        "G": "G+",
+        "K": "G+"
+      },
+      "hrs": "まもりアップ"
+    },
+    {
+      "n": 203,
+      "yokai": "青鬼",
+      "before": {
+        "name": "鬼の力",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "鬼の力",
+        "effect": "とりつかれた妖怪は、まもりがアップする。",
+        "stat": "まもり",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "G+",
+        "G": "G+",
+        "K": "G+"
+      },
+      "hrs": "まもりアップ"
+    },
+    {
+      "n": 204,
+      "yokai": "黒鬼",
+      "before": {
+        "name": "鬼の力",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "鬼の力",
+        "effect": "とりつかれた妖怪は、まもりがアップする。",
+        "stat": "まもり",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "G+",
+        "G": "G+",
+        "K": "G+"
+      },
+      "hrs": "まもりアップ"
+    },
+    {
+      "n": 205,
+      "yokai": "カブキロイド",
+      "before": {
+        "name": "機械のちから",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "機械のちから",
+        "effect": "とりつかれた妖怪は、まもりがアップする。",
+        "stat": "まもり",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "G+",
+        "G": "G+",
+        "K": "G+"
+      },
+      "hrs": "まもりアップ"
+    },
+    {
+      "n": 206,
+      "yokai": "ザ・シャーク",
+      "before": {
+        "name": "サメ肌にする",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "サメ肌にする",
+        "effect": "とりつかれた妖怪は、まもりがアップする。",
+        "stat": "まもり",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "G+",
+        "G": "G+",
+        "K": "G+"
+      },
+      "hrs": "まもりアップ"
+    },
+    {
+      "n": 207,
+      "yokai": "エル・シャクレロ",
+      "before": {
+        "name": "サメ肌にする",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "サメ肌にする",
+        "effect": "とりつかれた妖怪は、まもりがアップする。",
+        "stat": "まもり",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "G+",
+        "G": "G+",
+        "K": "G+"
+      },
+      "hrs": "まもりアップ"
+    },
+    {
+      "n": 208,
+      "yokai": "スカイシャリマン",
+      "before": {
+        "name": "スカイパワー",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "スカイパワー",
+        "effect": "とりつかれた妖怪は、全ステータスが小アップする。",
+        "stat": "全ステータス",
+        "degree": "小アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "Z+",
+        "G": "Z+",
+        "K": "Z+"
+      },
+      "hrs": "全ステータス小アップ"
+    },
+    {
+      "n": 209,
+      "yokai": "びきゃく",
+      "before": {
+        "name": "気前をよくする",
+        "effect": "気前よくお金を使いすぎて、たまにお金をばらまく。",
+        "stat": "お金ばらまき",
+        "degree": "お金ばらまき",
+        "alignment": "悪"
+      },
+      "after": {
+        "name": "美脚にする",
+        "effect": "とりつかれた妖怪は、美脚効果で、すばやさがアップする。",
+        "stat": "すばやさ",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "S+",
+        "G": "S+",
+        "K": "S+"
+      },
+      "hrs": "すばやさアップ"
+    },
+    {
+      "n": 210,
+      "yokai": "ピヨピヨコ",
+      "before": {
+        "name": "ひよこにする",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "ピヨらせる",
+        "effect": "とりつかれた敵は、味方をすぐに攻撃する。",
+        "stat": "混乱",
+        "degree": "混乱",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "C",
+        "G": "C",
+        "K": "C"
+      },
+      "hrs": "混乱:中"
+    },
+    {
+      "n": 211,
+      "yokai": "ほっとけーキ",
+      "before": {
+        "name": "ホットケーキにする",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "ホットケーキにする",
+        "effect": "HPが少しずつ回復する（効果分類のみ確認。説明文は出典になし）",
+        "stat": "HP",
+        "degree": "回復",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "H",
+        "G": "H",
+        "K": "?"
+      },
+      "hrs": "HP回復:弱"
+    },
+    {
+      "n": 212,
+      "yokai": "いきあたりバッタ",
+      "before": {
+        "name": "いきあたりばったりにする",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "その場しのぎになる",
+        "effect": "とりつかれた妖怪は、まもりがダウンする。",
+        "stat": "まもり",
+        "degree": "ダウン",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "G-",
+        "G": "G-",
+        "K": "G-"
+      },
+      "hrs": "まもりダウン"
+    },
+    {
+      "n": 213,
+      "yokai": "しゃれこ婦人",
+      "before": {
+        "name": "ファッション命にする",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "ファッション命にする",
+        "effect": "とりつかれた妖怪は、まもりがダウンする。",
+        "stat": "まもり",
+        "degree": "ダウン",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "G-",
+        "G": "G-",
+        "K": "G-"
+      },
+      "hrs": "まもりダウン"
+    },
+    {
+      "n": 216,
+      "yokai": "セミまる",
+      "before": {
+        "name": "セミ流忍術",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "セミ流忍術",
+        "effect": "とりつかれた妖怪は、セミ流忍術の力で、すばやさがアップする。",
+        "stat": "すばやさ",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "S+",
+        "G": "S+",
+        "K": "S+"
+      },
+      "hrs": "すばやさアップ"
+    },
+    {
+      "n": 217,
+      "yokai": "カゲまる",
+      "before": {
+        "name": "セミ流忍術",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "セミ流忍術",
+        "effect": "とりつかれた妖怪は、セミ流忍術の力で、すばやさがアップする。",
+        "stat": "すばやさ",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "S+",
+        "G": "S+",
+        "K": "S+"
+      },
+      "hrs": "すばやさアップ"
+    },
+    {
+      "n": 218,
+      "yokai": "ヒグラシまる",
+      "before": {
+        "name": "セミ流忍術・亜琉",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "セミ流忍術・亜流",
+        "effect": "とりつかれた妖怪は、セミ流忍術・亜流の力で、すばやさが大アップする。",
+        "stat": "すばやさ",
+        "degree": "大アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "S+",
+        "G": "S+",
+        "K": "S+"
+      },
+      "hrs": "すばやさ大アップ"
+    },
+    {
+      "n": 219,
+      "yokai": "こてんパン",
+      "before": {
+        "name": "コテンパンにする",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "コテンパンにする",
+        "effect": "とりつかれた妖怪は、まもりがダウンする。",
+        "stat": "まもり",
+        "degree": "ダウン",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "G-",
+        "G": "G-",
+        "K": "G-"
+      },
+      "hrs": "まもりダウン"
+    },
+    {
+      "n": 220,
+      "yokai": "大化ケット",
+      "before": {
+        "name": "大化けさせる",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "大化けさせる",
+        "effect": "とりつかれた妖怪は、ちからがアップする。",
+        "stat": "ちから",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "P+",
+        "G": "P+",
+        "K": "P+"
+      },
+      "hrs": "ちからアップ"
+    },
+    {
+      "n": 221,
+      "yokai": "さむガリ",
+      "before": {
+        "name": "寒がらせる",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "寒がらせる",
+        "effect": "とりつかれた妖怪は、寒くて戦いどころではなくなり、ちからがダウンする。",
+        "stat": "ちから",
+        "degree": "ダウン",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "P-",
+        "G": "P-",
+        "K": "P-"
+      },
+      "hrs": "ちからダウン"
+    },
+    {
+      "n": 222,
+      "yokai": "ガリ王子",
+      "before": {
+        "name": "こごえさせる",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "こごえさせる",
+        "effect": "とりつかれた妖怪は、ぶるぶると体がこごえて、すばやさがダウンする。",
+        "stat": "すばやさ",
+        "degree": "ダウン",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "S-",
+        "G": "S-",
+        "K": "S-"
+      },
+      "hrs": "すばやさダウン"
+    },
+    {
+      "n": 223,
+      "yokai": "あつガルル",
+      "before": {
+        "name": "心を燃やす",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "心を燃やす",
+        "effect": "とりつかれた妖怪は、熱く燃える心になり、ちからがアップする。",
+        "stat": "ちから",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "P+",
+        "G": "P+",
+        "K": "P+"
+      },
+      "hrs": "ちからアップ"
+    },
+    {
+      "n": 224,
+      "yokai": "アンビリバ坊",
+      "before": {
+        "name": "驚異の力を呼び起こす",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "驚異の力を呼び起こす",
+        "effect": "とりつかれた妖怪は、全ステータスが小アップする。",
+        "stat": "全ステータス",
+        "degree": "小アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "Z+",
+        "G": "Z+",
+        "K": "Z+"
+      },
+      "hrs": "全ステータス小アップ"
+    },
+    {
+      "n": 225,
+      "yokai": "バッド坊や",
+      "before": {
+        "name": "ワルにする",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "ワルにする",
+        "effect": "とりつかれた妖怪は、たまに味方を攻撃する。",
+        "stat": "混乱",
+        "degree": "混乱",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "C",
+        "G": "C",
+        "K": "C"
+      },
+      "hrs": "混乱:弱"
+    },
+    {
+      "n": 226,
+      "yokai": "激辛ボーイ",
+      "before": {
+        "name": "激辛罰ゲーム",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "激辛罰ゲーム",
+        "effect": "とりつかれた妖怪は、HPが少しずつ減る。",
+        "stat": "HP",
+        "degree": "減少",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "D",
+        "G": "D",
+        "K": "D"
+      },
+      "hrs": "HP減少:弱"
+    },
+    {
+      "n": 227,
+      "yokai": "つらがわり",
+      "before": {
+        "name": "変な顔にする",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "変な顔にする",
+        "effect": "とりつかれた妖怪は、全ステータスが小ダウンする。",
+        "stat": "全ステータス",
+        "degree": "小ダウン",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "Z-",
+        "G": "Z-",
+        "K": "Z-"
+      },
+      "hrs": "全ステータス小ダウン"
+    },
+    {
+      "n": 228,
+      "yokai": "一つ目小僧",
+      "before": {
+        "name": "目力アップさせる",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": null
+      },
+      "after": {
+        "name": "目力アップさせる",
+        "effect": "とりつかれた妖怪は、目力がアップして、ちからもアップする。",
+        "stat": "ちから",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "P+",
+        "G": "P+",
+        "K": "P+"
+      },
+      "hrs": "ちからアップ"
+    },
+    {
+      "n": 243,
+      "yokai": "ジバニャン",
+      "before": {
+        "name": "しびれるお札",
+        "effect": "とりつかれた妖怪はしびれるお札で しばらく行動できなくなる。",
+        "stat": "行動妨害",
+        "degree": "行動妨害",
+        "alignment": "悪"
+      },
+      "after": {
+        "name": "しびれるお札",
+        "effect": "とりつかれた妖怪は、足がしびれるお札をはられ、移動できなくなる。",
+        "stat": "移動妨害",
+        "degree": "移動妨害",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "V",
+        "G": "V",
+        "K": "V"
+      },
+      "hrs": "移動禁止"
+    },
+    {
+      "n": 245,
+      "yokai": "ジバニャンＳ",
+      "before": {
+        "name": "しびれるお札S",
+        "effect": "とりつかれた妖怪はしびれるお札で しばらく行動できなくなる。",
+        "stat": "行動妨害",
+        "degree": "行動妨害",
+        "alignment": "悪"
+      },
+      "after": {
+        "name": "しびれるお札S",
+        "effect": "とりつかれた妖怪は、S級にしびれるお札をはられ、移動できなくなる。",
+        "stat": "移動妨害",
+        "degree": "移動妨害",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "V",
+        "G": "V",
+        "K": "V"
+      },
+      "hrs": "移動禁止"
+    },
+    {
+      "n": 248,
+      "yokai": "トゲニャン",
+      "before": {
+        "name": "針を刺す",
+        "effect": "とりつかれた妖怪はトゲを刺され ちからがダウンする。",
+        "stat": "ちから",
+        "degree": "ダウン",
+        "alignment": "悪"
+      },
+      "after": {
+        "name": "針を刺す",
+        "effect": "とりつかれた妖怪は、トゲがいっぱいささって、少しずつHPが減ってしまう。",
+        "stat": "HP",
+        "degree": "減少",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "D",
+        "G": "D",
+        "K": "D"
+      },
+      "hrs": "HP減少:弱"
+    },
+    {
+      "n": 249,
+      "yokai": "ワルニャン",
+      "before": {
+        "name": "グレさせる",
+        "effect": "とりつかれた妖怪はグレてさぼりがちになり たまに行動しなくなる。",
+        "stat": "行動妨害",
+        "degree": "行動妨害",
+        "alignment": "悪"
+      },
+      "after": {
+        "name": "グレさせる",
+        "effect": "とりつかれた妖怪は、悪いことにあこがれるあまり、味方をたまに攻撃する。",
+        "stat": "混乱",
+        "degree": "混乱",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "C",
+        "G": "C",
+        "K": "C"
+      },
+      "hrs": "混乱:弱"
+    },
+    {
+      "n": 280,
+      "yokai": "キウイニャン",
+      "before": {
+        "name": "キウイのうぶ毛",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": "未確認"
+      },
+      "after": {
+        "name": "キウイのうぶ毛",
+        "effect": "とりつかれた妖怪は、キウイのうぶ毛が生えて、まもりが大アップする。",
+        "stat": "まもり",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "G+",
+        "G": "G+",
+        "K": "G+"
+      },
+      "hrs": "まもりアップ"
+    },
+    {
+      "n": 288,
+      "yokai": "ダイヤニャン",
+      "before": {
+        "name": "ダイヤパワー",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": "未確認"
+      },
+      "after": {
+        "name": "ダイヤパワー",
+        "effect": "とりつかれた妖怪は、ダイヤのかがやきで、全ステータスがアップする。",
+        "stat": "全ステータス",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "Z+",
+        "G": "Z+",
+        "K": "Z+"
+      },
+      "hrs": "全ステータスアップ"
+    },
+    {
+      "n": 289,
+      "yokai": "ロボガッパ",
+      "before": {
+        "name": "鋼鉄パワー",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": "未確認"
+      },
+      "after": {
+        "name": "鋼鉄パワー",
+        "effect": "とりつかれた妖怪は、ロボットの鋼鉄パワーで、まもりがアップする。",
+        "stat": "まもり",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "G+",
+        "G": "G+",
+        "K": "G+"
+      },
+      "hrs": "まもりアップ"
+    },
+    {
+      "n": 292,
+      "yokai": "レッドＪ",
+      "before": {
+        "name": "狂暴にする",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": "未確認"
+      },
+      "after": {
+        "name": "狂暴にする",
+        "effect": "とりつかれた妖怪は、たまに味方を攻撃する。",
+        "stat": "混乱",
+        "degree": "混乱",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "C",
+        "G": "C",
+        "K": "C"
+      },
+      "hrs": "混乱:弱"
+    },
+    {
+      "n": 294,
+      "yokai": "かまいたち",
+      "before": {
+        "name": "するどいつむじ風",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": "未確認"
+      },
+      "after": {
+        "name": "するどいつむじ風",
+        "effect": "とりつかれた妖怪は、HPが少しずつ減ってしまう。",
+        "stat": "HP",
+        "degree": "減少",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "D",
+        "G": "D",
+        "K": "D"
+      },
+      "hrs": "HP減少:弱"
+    },
+    {
+      "n": 297,
+      "yokai": "ぷにニャン",
+      "before": {
+        "name": "ぷにぷにさせる",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": "未確認"
+      },
+      "after": {
+        "name": "ぷにぷにさせる",
+        "effect": "とりつかれた妖怪は、まもりがダウンする。",
+        "stat": "まもり",
+        "degree": "ダウン",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "G-",
+        "G": "G-",
+        "K": "G-"
+      },
+      "hrs": "まもりダウン"
+    },
+    {
+      "n": 311,
+      "yokai": "ワカメくん",
+      "before": {
+        "name": "ワカメの健康パワー",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": "未確認"
+      },
+      "after": {
+        "name": "ワカメの健康パワー",
+        "effect": "とりつかれた妖怪は、ワカメの健康パワーで、ちからが大アップする。",
+        "stat": "ちから",
+        "degree": "大アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "P+",
+        "G": "P+",
+        "K": "P+"
+      },
+      "hrs": "ちから大アップ"
+    },
+    {
+      "n": 312,
+      "yokai": "ワカメ☆スター",
+      "before": {
+        "name": "サンバのリズム",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": "未確認"
+      },
+      "after": {
+        "name": "サンバのリズム",
+        "effect": "とりつかれた妖怪は、サンバのリズムが伝わり、全ステータスがアップする。",
+        "stat": "全ステータス",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "Z+",
+        "G": "Z+",
+        "K": "Z+"
+      },
+      "hrs": "全ステータスアップ"
+    },
+    {
+      "n": 316,
+      "yokai": "ひも爺",
+      "before": {
+        "name": "おなかをすかせる",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": "未確認"
+      },
+      "after": {
+        "name": "おなかをすかせる",
+        "effect": "とりつかれた妖怪は、おなかがへってしまい、ちからがダウンする。",
+        "stat": "ちから",
+        "degree": "ダウン",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "P-",
+        "G": "P-",
+        "K": "P-"
+      },
+      "hrs": "ちからダウン"
+    },
+    {
+      "n": 322,
+      "yokai": "砂夫",
+      "before": {
+        "name": "素直にする",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": "未確認"
+      },
+      "after": {
+        "name": "素直にする",
+        "effect": "とりつかれた妖怪は、全ステータスが小アップ。",
+        "stat": "全ステータス",
+        "degree": "小アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "Z+",
+        "G": "Z+",
+        "K": "Z+"
+      },
+      "hrs": "全ステータス小アップ"
+    },
+    {
+      "n": 323,
+      "yokai": "大山砂夫",
+      "before": {
+        "name": "素直にする",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": "未確認"
+      },
+      "after": {
+        "name": "素直にする",
+        "effect": "とりつかれた妖怪は、全ステータスが小アップ。",
+        "stat": "全ステータス",
+        "degree": "小アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "Z+",
+        "G": "Z+",
+        "K": "Z+"
+      },
+      "hrs": "全ステータス小アップ"
+    },
+    {
+      "n": 328,
+      "yokai": "あしたガール",
+      "before": {
+        "name": "はげます",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": "未確認"
+      },
+      "after": {
+        "name": "はげます",
+        "effect": "とりつかれた妖怪は、全ステータスが小アップ。",
+        "stat": "全ステータス",
+        "degree": "小アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "Z+",
+        "G": "Z+",
+        "K": "Z+"
+      },
+      "hrs": "全ステータス小アップ"
+    },
+    {
+      "n": 350,
+      "yokai": "サンデーパパ",
+      "before": {
+        "name": "日曜気分にする",
+        "effect": "詳細なし",
+        "stat": null,
+        "degree": null,
+        "alignment": "未確認"
+      },
+      "after": {
+        "name": "日曜気分にする",
+        "effect": "とりつかれた妖怪は、たまに行動しなくなる。",
+        "stat": "行動妨害",
+        "degree": "行動妨害",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "A",
+        "G": "A",
+        "K": "A"
+      },
+      "hrs": "行動不可:弱"
+    },
+    {
+      "n": 501,
+      "yokai": "ダークニャン",
+      "before": {
+        "name": "闇の呪い",
+        "effect": "恐ろしい闇の呪いで、妖力がダウン。",
+        "stat": "ようりょく",
+        "degree": "ダウン",
+        "alignment": "悪"
+      },
+      "after": {
+        "name": "闇の呪い",
+        "effect": "とりつかれた妖怪は、闇の呪いにかけられて、全ステータスがダウンする。",
+        "stat": "全ステータス",
+        "degree": "ダウン",
+        "alignment": "悪"
+      },
+      "sources": {
+        "H": "Z-",
+        "G": "Z-",
+        "K": "Z-"
+      },
+      "hrs": "全ステータスダウン"
+    },
+    {
+      "n": 525,
+      "yokai": "笑ウツボ",
+      "before": {
+        "name": "楽しくさせる",
+        "effect": "調子が出てきて妖力が超アップ。",
+        "stat": "ようりょく",
+        "degree": "超アップ",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "楽しくさせる",
+        "effect": "とりつかれた妖怪は、笑っちゃうほど気分がよくなり、ちからがアップする。",
+        "stat": "ちから",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "P+",
+        "G": "P+",
+        "K": "P+"
+      },
+      "hrs": "ちからアップ"
+    },
+    {
+      "n": 542,
+      "yokai": "イザナミ",
+      "before": {
+        "name": "神の力",
+        "effect": "戦いの神の力で、力がアップ。",
+        "stat": "ちから",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "after": {
+        "name": "神の力",
+        "effect": "とりつかれた妖怪は、全ステータスが小アップする。",
+        "stat": "全ステータス",
+        "degree": "小アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "H": "Z+",
+        "G": "Z+",
+        "K": "Z+"
+      },
+      "hrs": "全ステータス小アップ"
+    },
+    {
+      "n": 620,
+      "yokai": "ヒーローニャン",
+      "before": {
+        "name": "友情パワーS",
+        "effect": "力がアップする。",
+        "stat": "ちから",
+        "degree": "アップ",
+        "alignment": null
+      },
+      "after": {
+        "name": "スーパーにする",
+        "effect": "とりつかれた妖怪は、まもりがアップする。",
+        "stat": "まもり",
+        "degree": "アップ",
+        "alignment": "良"
+      },
+      "sources": {
+        "G": "G+",
+        "K": "G+"
+      },
+      "hrs": null
+    },
+    {
+      "n": 682,
+      "yokai": "馬頭",
+      "before": {
+        "name": "獄卒の圧迫感",
+        "effect": "とりつかれた妖怪は圧迫され、行動しにくくなる。",
+        "stat": "その他",
+        "degree": "効果あり",
+        "alignment": "悪"
+      },
+      "after": {
+        "name": "獄卒の圧迫感",
+        "effect": "とりつかれた妖怪は、たまに行動しなくなる。",
+        "stat": "行動妨害",
+        "degree": "行動妨害",
+        "alignment": "悪"
+      },
+      "sources": {
+        "G": "A",
+        "K": "A"
+      },
+      "hrs": null
+    }
+  ],
+  "degreeUpdates": [
+    {
+      "n": 108,
+      "yokai": "フウ２",
+      "before": {
+        "effect": "すべてがフツーになり、全ステータスが少ダウン。",
+        "effectStat": "全ステータス",
+        "effectDegree": "ダウン",
+        "descriptionAudit": {
+          "source": "https://www.g-takumi.com/youkai3/youkai108.html",
+          "status": "ゲームの匠個別ページで技名・説明を直接確認。威力・効果タグはHrs-Game全妖怪一覧を照合",
+          "checked": "2026-10-22"
+        }
+      },
+      "after": {
+        "effect": "すべてがフツーになり、全ステータスが少ダウン。",
+        "effectStat": "全ステータス",
+        "effectDegree": "小ダウン"
+      }
+    },
+    {
+      "n": 353,
+      "yokai": "イーセンイッテル",
+      "before": {
+        "effect": "全ステータスアップ",
+        "effectStat": "全ステータス",
+        "effectDegree": "アップ",
+        "descriptionAudit": {
+          "source": "https://game-e.com/youkai-watch3/youkai-data/isenitteru.php",
+          "status": "対象妖怪の個別データのとりつき名・効果を検索結果本文で照合。ページ直接再閲覧は未完了",
+          "checked": "2026-10-23",
+          "evidence_type": "individual_monster_page_search_result"
+        }
+      },
+      "after": {
+        "effect": "とりつかれた妖怪は、全ステータスが小アップする。",
+        "effectStat": "全ステータス",
+        "effectDegree": "小アップ"
+      }
+    },
+    {
+      "n": 417,
+      "yokai": "ヨミテング",
+      "before": {
+        "effect": "恐ろしい黄泉の力で妖力がダウン。",
+        "effectStat": "ようりょく",
+        "effectDegree": "ダウン",
+        "descriptionAudit": {
+          "source": "https://www.g-takumi.com/youkai3/youkai417.html",
+          "sourceUrls": [
+            "https://www.g-takumi.com/youkai3/youkai417.html"
+          ],
+          "status": "ゲームの匠個別ページの「覚える技」欄で技名・効果文を確認",
+          "checked": "2026-10-23"
+        }
+      },
+      "after": {
+        "effect": "とりつかれた妖怪は、なぞの黄泉パワーで、ようりょくが大ダウンする。",
+        "effectStat": "ようりょく",
+        "effectDegree": "大ダウン"
+      }
+    },
+    {
+      "n": 454,
+      "yokai": "こおりんぼう",
+      "before": {
+        "effect": "寒さでかじかんで、力がダウン。",
+        "effectStat": "ちから",
+        "effectDegree": "ダウン",
+        "descriptionAudit": {
+          "source": "https://www.g-takumi.com/youkai3/youkai454.html",
+          "sourceUrls": [
+            "https://www.g-takumi.com/youkai3/youkai454.html"
+          ],
+          "status": "ゲームの匠個別ページの「覚える技」欄で技名・効果文を確認",
+          "checked": "2026-10-23"
+        }
+      },
+      "after": {
+        "effect": "とりつかれた妖怪は、さむさで体がかじかんで、ちからが大ダウンする。",
+        "effectStat": "ちから",
+        "effectDegree": "大ダウン"
+      }
+    },
+    {
+      "n": 471,
+      "yokai": "ごまスリー",
+      "before": {
+        "effect": "ついつい手加減してしまい、力が大ダウン。",
+        "effectStat": "ちから",
+        "effectDegree": "大ダウン",
+        "descriptionAudit": {
+          "source": "https://www.g-takumi.com/youkai3/youkai471.html",
+          "sourceUrls": [
+            "https://www.g-takumi.com/youkai3/youkai471.html"
+          ],
+          "status": "個別ページの「覚える技」欄で技名・効果文を確認",
+          "checked": "2026-10-23"
+        }
+      },
+      "after": {
+        "effect": "とりつかれた妖怪は、ちからが超ダウンする。",
+        "effectStat": "ちから",
+        "effectDegree": "超ダウン"
+      }
+    },
+    {
+      "n": 517,
+      "yokai": "フクリュウ",
+      "before": {
+        "effect": "ツチノコの幸運パワーで、全ステータスが小アップ。",
+        "effectStat": "全ステータス",
+        "effectDegree": "小アップ",
+        "descriptionAudit": {
+          "source": "https://www.g-takumi.com/youkai3/youkai517.html",
+          "sourceUrls": [
+            "https://www.g-takumi.com/youkai3/youkai517.html"
+          ],
+          "status": "個別ページの「覚える技」欄で技名・効果文を確認",
+          "checked": "2026-10-23"
+        }
+      },
+      "after": {
+        "effect": "とりつかれた妖怪は、フクリュウの幸運パワーで、全ステータスがアップする。",
+        "effectStat": "全ステータス",
+        "effectDegree": "アップ"
+      }
+    },
+    {
+      "n": 555,
+      "yokai": "トーシロザメ",
+      "before": {
+        "effect": "とりつかれた妖怪は戦いのシロート同然となり、ちからが大ダウンする。",
+        "effectStat": null,
+        "effectDegree": null,
+        "descriptionAudit": {
+          "source": "https://gameobera.blog.jp/archives/63364439.html",
+          "status": "個別資料でとりつき名・効果を確認。",
+          "checked": "2026-10-23"
+        }
+      },
+      "after": {
+        "effect": "とりつかれた妖怪は、戦いのシロートどうぜんになり、ちからがダウンする。",
+        "effectStat": "ちから",
+        "effectDegree": "ダウン"
+      }
+    }
+  ],
+  "degreeWarning": [
+    {
+      "n": 280,
+      "yokai": "キウイニャン",
+      "kouryakudamashii": "K:大アップ",
+      "hrs": "H:アップ",
+      "adopted": "アップ（Hrs-Game）",
+      "note": "説明文は攻略魂の「大アップ」表記のまま。強さは未確定"
+    }
+  ],
+  "conflictsUnchanged": [
+    {
+      "n": 5,
+      "yokai": "さきがけの助",
+      "possession": "特攻精神",
+      "current": "すばやさ/アップ",
+      "sources": {
+        "H": "G-",
+        "G": "S+",
+        "K": "S+"
+      },
+      "hrs": "まもりダウン"
+    },
+    {
+      "n": 76,
+      "yokai": "もうせん和尚",
+      "possession": "やる気をなくす",
+      "current": "全ステータス/ダウン",
+      "sources": {
+        "H": "Z-",
+        "G": "Z-",
+        "K": "P-"
+      },
+      "hrs": "全ステータスダウン"
+    },
+    {
+      "n": 181,
+      "yokai": "カクさん",
+      "possession": "拡散させる",
+      "current": "効果未確認/効果未確認",
+      "sources": {
+        "H": "G-",
+        "G": "G+",
+        "K": "G-"
+      },
+      "hrs": "まもりダウン"
+    },
+    {
+      "n": 246,
+      "yokai": "ジバニャン劉備",
+      "possession": "しびれるお札",
+      "current": "行動妨害/行動妨害",
+      "sources": {
+        "H": "V",
+        "G": "V",
+        "K": "S-"
+      },
+      "hrs": "移動禁止"
+    },
+    {
+      "n": 458,
+      "yokai": "ぶんぶん鳥",
+      "possession": "縄でしばる",
+      "current": "移動妨害/移動妨害",
+      "sources": {
+        "H": "V",
+        "G": "V",
+        "K": "A"
+      },
+      "hrs": "移動禁止"
+    },
+    {
+      "n": 527,
+      "yokai": "大蛇のツボ",
+      "possession": "大蛇の力",
+      "current": "すばやさ/アップ",
+      "sources": {
+        "H": "S+",
+        "G": "S-",
+        "K": "S+"
+      },
+      "hrs": "すばやさアップ"
+    },
+    {
+      "n": 628,
+      "yokai": "黒鬼呂布",
+      "possession": "無双の力",
+      "current": "ちから/アップ",
+      "sources": {
+        "G": "G+",
+        "K": "P+"
+      },
+      "hrs": null
+    },
+    {
+      "n": 651,
+      "yokai": "ぬらりひょん",
+      "possession": "動きをしばる",
+      "current": "移動妨害/移動妨害",
+      "sources": {
+        "G": "A",
+        "K": "V"
+      },
+      "hrs": null
+    },
+    {
+      "n": 681,
+      "yokai": "牛頭",
+      "possession": "獄卒の威圧感",
+      "current": "その他/効果あり",
+      "sources": {
+        "G": "A",
+        "K": "Y-"
+      },
+      "hrs": null
+    }
+  ],
+  "noSource": [
+    {
+      "n": 692,
+      "yokai": "Mr.スコップ",
+      "note": "3サイトとも記載なし。既存（たまに行動しなくなる）のまま"
+    }
+  ],
+  "nameUpdates": "No.154,155,182,183,188-198,209,210,212,218,620 の技名をGame-eと攻略魂で一致した名前に変更（詳細はeffectUpdatesのbefore/after）",
+  "nameUnresolved": [
+    {
+      "n": 211,
+      "current": "ホットケーキにする",
+      "gameE": "ほっとさせる",
+      "kouryakudamashii": "記載なし"
+    },
+    {
+      "n": 213,
+      "current": "ファッション命にする",
+      "gameE": "ファッション命にする",
+      "kouryakudamashii": "目立たせる"
+    },
+    {
+      "n": 622,
+      "current": "曹操の知略",
+      "gameE": "友情パワーS",
+      "kouryakudamashii": "覇道の力"
+    },
+    {
+      "n": 681,
+      "current": "獄卒の威圧感",
+      "gameE": "獄卒の圧迫感",
+      "kouryakudamashii": "獄卒の威圧感"
+    }
+  ],
+  "legend": {
+    "P": "ちから",
+    "Y": "ようりょく",
+    "G": "まもり",
+    "S": "すばやさ",
+    "Z": "全ステータス",
+    "+": "アップ",
+    "-": "ダウン",
+    "C": "混乱（味方を攻撃）",
+    "A": "行動不能",
+    "V": "移動不能",
+    "D": "HP減少",
+    "H": "HP回復",
+    "M": "お金ばらまき"
+  },
+  "notChanged": [
+    "index.html",
+    "description_master.js",
+    "skill_master.js",
+    "tech_master.js",
+    "images/",
+    "tools/",
+    "とりつき以外の技・ステータス"
+  ],
+  "valueConvention": "HP系は既存の多数派表記に合わせ effectStat=HP、effectDegree=回復／減少（カード表示「HP回復」「HP減少」）。",
+  "knownIssueNotFixed": "既存仕様：絞り込み「とりつき：対象能力＝HP・回復」「とりつき：効果＝HP減少」は effectStat=HP／effectDegree=減少 のとりつきに一致しない（v372以前から）。表示・絞り込みの処理は今回変更していない。"
+}

@@ -1,0 +1,18 @@
+{
+ "version": "v428",
+ "title": "タブのアイコンとSNS用のタイトル・画像（OGP）",
+ "publicUrl": "https://passessed83e.github.io/yw3-battle-encyclopedia/（ユーザー指定）",
+ "added": {
+  "images/site/favicon.ico": "16・32・48px",
+  "images/site/favicon-32.png": "32px",
+  "images/site/apple-touch-icon.png": "180px（スマホのホーム画面用）",
+  "images/site/ogp.png": "1200×630（SNS用）"
+ },
+ "design": "ゲームのロゴ・キャラクター画像は使わないオリジナルデザイン。紺の角丸に「対」の字とミント色の線（ページの配色 #101522・#8ce1d0 に合わせた）。小さいサイズで読みにくい「辞」は不採用。SNS用画像はタイトル・説明・機能・「非公式ファンサイト」の文字のみ",
+ "changed": [
+  "index.html の<head>に description・canonical・アイコン3種・og:*（type, site_name, title, description, url, image, image:width/height/alt, locale）・twitter:*（summary_large_image）を追加",
+  "tools/ultimate_range_tool.html にアイコン3種を追加"
+ ],
+ "notChanged": "ページの表示内容・レイアウト・データ・計算",
+ "note": "og:image・og:url は公開URLの絶対パス。GitHub Pagesのリポジトリ名やユーザー名を変えた場合は index.html の該当URLを書き換える必要がある。SNSは一度読み込んだ情報をしばらく保存するため、反映まで時間がかかる場合がある"
+}

@@ -1,0 +1,16 @@
+{
+  "version": "v340",
+  "base": "v339_damage_result_quick_modal",
+  "changes": [
+    "簡易ウィンドウ内に攻撃側・防御側の各補正値を小さい文字で表示",
+    "ステータスバフ、スポーツクラブ補正、装備等の補正、アゲランク、攻撃位置、クリティカル関連、属性関連を表示",
+    "チェックボックス項目はチェック済みのものだけ表示",
+    "攻撃側・防御側の妖怪画像を表示",
+    "相手の残りHPゲージと割合表示を追加"
+  ],
+  "validation": [
+    "ZIP integrity",
+    "JavaScript syntax",
+    "duplicate HTML id check"
+  ]
+}

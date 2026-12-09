@@ -586,7 +586,7 @@ if(compareView==='cards'){$('compareBody').innerHTML=compareViewBar()+compareCar
 const ac={'火':'fire','水':'water','風':'wind','土':'earth','雷':'thunder','氷':'ice'};const attrHtml=v=>ac[v]?`<span class="attr-char attr-${ac[v]}">${esc(v)}</span>`:esc(v);
 const mv=(x,t)=>(x.moves||[]).find(m=>m&&m.type===t);const pw=m=>m&&m.power!==undefined&&m.power!==null&&String(m.power).trim()!==''?String(m.power):'???';
 const posLabel=m=>{const st=effectStatFor(m)||'',dg=effectDegreeFor(m)||'';return st&&!['混乱','行動妨害','回復','HP減少','移動妨害','ダメージ','お金ばらまき','その他'].includes(st)?`${st}${dg}`:(dg&&dg!=='その他'?dg:st||'効果未確認')};
-const moveCell=(x,t)=>{const m=mv(x,t);if(!m)return '<span class="cmp-sub">詳細なし</span>';const nm=`<b>${esc(m.name||'技')}</b>`;if(t==='possession'){const l=posLabel(m);const cls=/ダウン|低下|減少|行動妨害|混乱|移動妨害/.test(l)?'alignment-bad':/アップ|回復/.test(l)?'alignment-good':'';return `${nm}<br><span class="${cls}">【${esc(l)}】</span>`}const at=t==='magic'||t==='ultimate'?attributeOf(m):'';const rg=t==='ultimate'?ultimateRangeHtml(m.range):'';return `<div class="cmp-move"><div>${nm}<br>【${at?attrHtml(at)+' ':''}${esc(pw(m))}】</div>${rg}</div>`};
+const moveCell=(x,t)=>{const m=mv(x,t);if(!m)return '<span class="cmp-sub">詳細なし</span>';const nm=`<b>${esc(m.name||'技')}</b>`;if(t==='possession'){const l=posLabel(m);const cls=/ダウン|低下|減少|行動妨害|混乱|移動妨害/.test(l)?'alignment-bad':/アップ|回復/.test(l)?'alignment-good':'';return `${nm}<br><span class="${cls}">【${esc(l)}】</span>`}const at=t==='magic'||t==='ultimate'?attributeOf(m):'';const rg=t==='ultimate'?ultimateRangeHtml(m.range):'';return `<div class="cmp-move"><div>${nm}<br>【${at?attrHtml(at)+' ':''}${esc(pw(m))}】${t==='ultimate'?soulInlineHtml(m)/* v467: 妖気 */:''}</div>${rg}</div>`};
 const aff=(x,k)=>{const a=x.attributeAffinity;if(!a)return '未登録';return a[k]==='なし'||a[k]==='未確認'?`<span class="cmp-sub">${esc(a[k])}</span>`:attrHtml(a[k])};
 const skillCell=x=>{const sk=(x.skills||[])[0];if(!sk)return '<span class="cmp-sub">詳細なし</span>';return typeof sk==='string'?`<b>${esc(sk)}</b>`:`<b>${esc(sk.name||'')}</b><br><span class="cmp-sub">${esc(sk.effect||'')}</span>`};
 let h='<table class="cmp-table"><thead><tr><th>項目</th>'+chosen.map(x=>`<th class="cmp-head"><div class="cmp-head-in"><img src="${esc(x.image)}" alt="" loading="lazy"><span>${esc(x.name)}</span><button type="button" class="cmp-remove" data-compare-remove="${esc(x.id)}" aria-label="${esc(x.name)}を比較から外す" title="比較から外す">×</button></div></th>`).join('')+'</tr></thead><tbody>';
@@ -1977,7 +1977,7 @@ ${setMsg?`<p class="pf-set-msg">${esc(setMsg)}</p>`:''}<p class="party-muted pf-
   /* 背景：バインダーの台紙 */
   g.fillStyle='#1b1625';g.fillRect(0,0,W,H);g.fillStyle='rgba(255,255,255,.035)';for(let y=2;y<H;y+=7)for(let x=(y%14?3:0);x<W;x+=7)g.fillRect(x,y,1.4,1.4);
   /* 見出し：表紙（赤茶の革と金の枠） */
-  const hg=g.createLinearGradient(0,0,W,96);hg.addColorStop(0,'#913b33');hg.addColorStop(.6,'#732c27');hg.addColorStop(1,'#5d2320');g.fillStyle=hg;g.fillRect(0,0,W,96);
+  /* v468: Xなどのカードで下側に重なるタイトル表示を避けるため、中身全体を0.9倍にして上寄せ（下に約74pxの余白）。見出しの帯は横幅いっぱいのまま */const SK=.9,OX=(W-W*SK)/2;const hg=g.createLinearGradient(0,0,W,96*SK);hg.addColorStop(0,'#913b33');hg.addColorStop(.6,'#732c27');hg.addColorStop(1,'#5d2320');g.fillStyle=hg;g.fillRect(0,0,W,96*SK);g.save();g.translate(OX,0);g.scale(SK,SK);
   g.strokeStyle='#d8b36e';g.lineWidth=2;g.strokeRect(9,9,W-18,78);g.strokeStyle='#b48b4b';g.lineWidth=1;g.strokeRect(14.5,14.5,W-29,67);
   g.textBaseline='alphabetic';g.fillStyle='#f1dcc7';g.font=`bold 17px ${FONT}`;g.fillText('妖怪ウォッチ3 対戦大辞典　マイセット',30,40);
   g.fillStyle='#f5d68f';g.font=`bold 32px ${FONT}`;g.fillText(fit(g,c.name||'マイセット',820),30,76);
@@ -2014,6 +2014,7 @@ ${setMsg?`<p class="pf-set-msg">${esc(setMsg)}</p>`:''}<p class="party-muted pf-
    for(const q of qs){const e=eqp(s.b[eqKey(q)]);let qx=px;if(e){drawFit(g,await get(e.icon),qx,ly-19,24,24);qx+=27;}g.font=`15px ${FONT}`;g.fillStyle='#f7f2fb';g.fillText(fit(g,s.b[eqNameKey(q)]||(e?e.name:'未設定'),each-(qx-px)-10),qx,ly);px+=each;}
    y+=RH;}
   if(!slots.length){g.fillStyle='#c2b6d4';g.font=`20px ${FONT}`;g.fillText('妖怪がいません',X+20,160);}
+  g.restore();
  }
  /* ---------- 共有ウィンドウ ---------- */
  const sov=document.createElement('div');sov.className='damage-side-settings-modal';sov.id='pfShare';sov.hidden=true;sov.setAttribute('role','dialog');sov.setAttribute('aria-modal','true');sov.setAttribute('aria-labelledby','pfShareTitle');
@@ -2204,7 +2205,7 @@ function analysis(ms){
 /* v440: 「とりつき・必殺技」を必殺技だけ（分類の表示なし）にして、ボードと一覧の右に置く */
 function ultBox(ms){
  if(!ms.length)return '';
- const rows=ms.map(x=>{const u=mvs(x,'ultimate')[0];return `<tr><th>${chip(x)}</th><td>${u?`<div class="party-ult"><span>${esc(u.name)} 【${attributeOf(u)?aHtml(attributeOf(u))+' ':''}${esc(String(u.power??'???'))}】</span>${ultimateRangeHtml(u.range)/* v381: 必殺技の範囲 */}</div>`:'詳細なし'}</td></tr>`}).join('');
+ const rows=ms.map(x=>{const u=mvs(x,'ultimate')[0];return `<tr><th>${chip(x)}</th><td>${u?`<div class="party-ult"><span>${esc(u.name)} 【${attributeOf(u)?aHtml(attributeOf(u))+' ':''}${esc(String(u.power??'???'))}】${typeof soulInlineHtml==='function'?soulInlineHtml(u)/* v467: 妖気 */:''}</span>${ultimateRangeHtml(u.range)/* v381: 必殺技の範囲 */}</div>`:'詳細なし'}</td></tr>`}).join('');
  return `<section class="party-box pf-ult-box"><h3>必殺技</h3><table class="party-table"><thead><tr><th>妖怪</th><th>必殺技</th></tr></thead><tbody>${rows}</tbody></table></section>`;}
 function renderParty(){
  /* v430: 配置（メイン3×3・サブ3）と同期してから描画 */if(window.YW3_PARTY_BOARD)window.YW3_PARTY_BOARD.sync();

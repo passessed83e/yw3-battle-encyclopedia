@@ -1,0 +1,4 @@
+{"version":"v386","date":"2026-11-12","task":"得意・苦手属性が未確認だった3体をユーザー確認値で登録",
+"updates":[{"n":595,"yokai":"ウィスババ","strong":"雷","weak":"土","sourcesBefore":"Game-e 雷/土、Gamepedia なし（Hrs-Game記載なし）"},{"n":265,"yokai":"たまのこし","strong":"風","weak":"氷","sourcesBefore":"Hrs-Game 風/氷、Game-e 雷/氷、Gamepedia なし"},{"n":574,"yokai":"アンドロイド山田","strong":"なし","weak":"なし","sourcesBefore":"Game-e なし、Gamepedia 雷/土（Hrs-Game記載なし）"}],
+"note":"変更前の値は各妖怪の attributeAffinity.previous に保存。これで得意・苦手の未確認は0体",
+"notChanged":["index.html","他の妖怪のデータ","画像"]}

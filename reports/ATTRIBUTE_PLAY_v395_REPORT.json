@@ -1,0 +1,22 @@
+{
+  "version": "v395",
+  "date": "2026-11-12",
+  "title": "属性あそびの倍率を +5%／個 に変更",
+  "userRequest": "あそびの効果を+5%に変更して",
+  "change": {
+    "before": "妖術威力 ×(1 + 0.2 × 個数)（妖怪ウォッチ2の1.2倍を元にした暫定値）",
+    "after": "妖術威力 ×(1 + 0.05 × 個数)（加算）"
+  },
+  "sources": [
+    "https://mtwildwood.net/ja/yw3/moves/fire-play",
+    "https://mtwildwood.net/ja/yw3/moves/water-play",
+    "https://mtwildwood.net/ja/yw3/moves/lightning-play",
+    "https://mtwildwood.net/ja/yw3/moves/earth-play",
+    "https://mtwildwood.net/ja/yw3/moves/wind-play",
+    "https://mtwildwood.net/ja/yw3/moves/snow-play"
+  ],
+  "sourceSummary": "敵味方全員のその属性の攻撃・妖術が×1.05。メイン・サブどちらでも有効、戦闘不能・スキル封印中は無効、両チームの所持者分が加算。うんちくが場にいると無効。",
+  "editedLocations": ["index.html ラベル dmgAttributePlay", "index.html 計算式（妖術）", "index.html 計算内訳の倍率表示（小数2桁に変更）"],
+  "notChanged": ["物理（ちから依存）の計算式には従来どおり適用しない", "data.js", "各マスター", "レイアウト・他機能"],
+  "note": "数値の出典はMt. Wildwood Wikiのみ（日本語攻略サイトに数値記載なし）"
+}

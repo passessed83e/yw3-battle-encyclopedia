@@ -1,0 +1,13 @@
+{
+  "version": "v401",
+  "date": "2026-11-13",
+  "title": "ニャン輩特訓：ネコ2世追加・セーラーニャンを先頭に・Tジバニャン保留",
+  "userRequest": "Nyanses IIはネコ２世／Tジバニャンは一旦パスで／セーラーニャンを選択肢の一番上に持ってきて",
+  "changes": [
+    "ネコ2世（Mt. WildwoodのNyanses II）を追加：1回あたり ちから-3・ようりょく+2・まもり0・すばやさ+2ポイント（ちから-15・ようりょく+10・すばやさ+10）。特訓値はMt. Wildwoodのみ、名称の対応はユーザー確認",
+    "特訓の選択肢の並びをセーラーニャンを先頭に変更（以降はMt. Wildwoodの並び、最後にネコ2世）",
+    "Tジバニャンはユーザー指示により保留（未登録のまま、trainersExcludedに保留と記録）"
+  ],
+  "trainerCount": 57,
+  "dataUnchanged": "data.js・index.html（v400と同一。変更はmynyan.jsのみ）"
+}

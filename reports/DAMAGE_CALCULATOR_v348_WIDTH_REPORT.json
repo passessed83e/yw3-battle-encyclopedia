@@ -1,0 +1,11 @@
+{
+  "version": "v348",
+  "title": "ダメージ計算機の入力幅統一",
+  "changes": [
+    "使用する技と攻撃位置の入力欄を2列均等幅に変更",
+    "クリティカル回数と超クリティカルの入力欄を2列均等幅に変更",
+    "ステータスバフ・スポーツクラブ補正などの2列コントロールと同程度の幅に統一"
+  ],
+  "implementation": "CSS only; damage calculation logic and data unchanged",
+  "validation": "ZIP integrity, JavaScript syntax, duplicate HTML IDs, required control counts"
+}

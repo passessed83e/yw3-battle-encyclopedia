@@ -1,0 +1,22 @@
+{
+  "version": "v404",
+  "date": "2026-11-13",
+  "title": "ダメージ計算機：装備（神話のうでわ・神話のゆびわ）と魂（アンドロイド山田・怒気ドキ土器）を追加",
+  "userRequest": "次は装備を追加したい。神話のうでわ／神話のゆびわ／怒気ドキ土器の魂／アンドロイド山田の魂。魂は全てLv10とする",
+  "equipment": [
+    {"name": "神話のうでわ", "effect": "ちから+65・すばやさ-40", "sources": ["https://mtwildwood.net/yw3/equipment（Mythical Bangle）", "https://youkai.gamepedia.jp/yw3/equipments/19872"]},
+    {"name": "神話のゆびわ", "effect": "ようりょく+65・まもり-40", "sources": ["https://mtwildwood.net/yw3/equipment（Mythical Ring）", "https://www.g-takumi.com/youkai3/soubi_list.php"]}
+  ],
+  "souls": [
+    {"name": "アンドロイド山田の魂", "effectText": "自分のHPが減るほど妖術で与えるダメージがアップする", "lv10Value": 100, "levelValues": [55,60,65,70,75,80,85,90,95,100], "implementation": "暫定：妖術のダメージ ×(1＋1.00×(1−残りHP割合))。攻撃側の残りHP（%）を入力", "sources": ["https://mtwildwood.net/yw3/soul-gems（Sighborg Y Soul）", "https://youkai.gamepedia.jp/yw3/spirits/8164", "https://game-e.com/youkai-watch3/kon/kon-ichiran.php"]},
+    {"name": "怒気ドキ土器の魂", "effectText": "ガード中 妖術で受けるダメージがダウン", "lv10Value": 50, "levelValues": [28,30,32,35,37,40,43,45,47,50], "implementation": "暫定：防御側がガード（壺ガード含む）中に妖術を受けたとき ×0.50", "sources": ["https://mtwildwood.net/yw3/soul-gems（Blownhistoppa Soul）", "https://game-e.com/youkai-watch3/kon/kon-ichiran.php", "https://enjoi.sakura.ne.jp/youkai-watch3/tamasii.html"]}
+  ],
+  "implementation": [
+    "攻撃側・防御側の詳細設定に『装備』の選択欄を追加。装備の増減は計算に使う能力へ加算（既存の『装備等の補正』と同じ扱い）。ステータス5つの表示にも反映",
+    "攻撃側に『魂（Lv10）』と『攻撃側の残りHP（%）』、防御側に『魂（Lv10）』を追加",
+    "計算の内訳・詳細設定の概要・結果ウィンドウの条件に装備・魂を表示",
+    "装備枠は各1つ。装備枠二つの妖怪の2つ目の装備は『装備等の補正（±）』で入力"
+  ],
+  "unknown": ["魂の効果値（55〜100、28〜50）の単位と計算方法：Mt. Wildwoodは値のみ。%として扱うのは暫定", "スイッチ中に装備の増減が入れ替わるか（現状は入れ替え後の参照能力に加算）"],
+  "unchanged": ["装備・魂を選ばない場合の計算結果（回帰テスト一致）", "data.js・mynyan.js・各マスター"]
+}

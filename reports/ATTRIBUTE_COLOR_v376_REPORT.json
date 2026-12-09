@@ -1,0 +1,8 @@
+{
+  "version": "v376",
+  "date": "2026-11-12",
+  "task": "得意・苦手タグの属性文字を色分け",
+  "colors": {"火": "#ff6b5e（赤）", "水": "#5ea8ff（青）", "風": "#5ed98a（緑）", "土": "#d9a066（茶）", "雷": "#ffd84d（黄）", "氷": "#8fe6f2（水色）"},
+  "changes": ["index.html の affinityTags() で属性文字を span.attr-char で囲む", "新規 style#attribute-color-v376 を追加"],
+  "notChanged": ["data.js", "タグの枠色（得意=緑枠、苦手=赤枠）", "なし・未確認の表示", "技の属性表示", "計算機・絞り込み", "画像"]
+}

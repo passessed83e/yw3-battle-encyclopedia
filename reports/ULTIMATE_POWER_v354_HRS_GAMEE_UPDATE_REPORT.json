@@ -1,0 +1,1053 @@
+{
+ "version": "v354",
+ "base": "v353",
+ "title": "必殺技の威力をHrs-Game・Game-eの値に更新",
+ "sources": {
+  "hrsGame": "https://hrs-game.main.jp/youkai_watch3/daijiten-00.html（daijiten-00〜08、No.1〜618のうち615体。No.573・574は掲載なし、No.594は『？』）",
+  "gameE": "https://game-e.com/youkai-watch3/youkai/youkai-daijiten.php 経由の個別ページ（No.1〜690の690体。No.691〜698は一覧に掲載なし）"
+ },
+ "retrieval": "Claude in Chrome上でページ内スクリプトにより全件取得。取り出したデータはページ内と手元のチェックサム一致を確認（Hrs-Game 615件、Game-e 690件）。",
+ "rule": [
+  "Hrs-Game王冠レベル値とGame-e威力Lv10が両方数値で一致 → 採用",
+  "片方だけに数値があり、もう片方は記載なし（『-』または掲載なし）→ その値を採用",
+  "両サイトの数値が食い違う、または一方が効果技で一方が数値 → 変更せず要確認",
+  "Game-eにLv1の値しかない（Lv10が『-』）→ Lv1はLv10と別物のため変更せず要確認",
+  "属性表記（無・火・吸収など）と『｜』以降の付記は威力に含めない。今のデータ側の『吸収201』『95+マグマ床』のような表記は数値が同じなら変更しない"
+ ],
+ "summary": {
+  "changed": 80,
+  "unchanged_same_value": 352,
+  "no_numeric_power_in_either_source": 222,
+  "needs_review": 44
+ },
+ "changed": [
+  {
+   "officialNo": 16,
+   "name": "なまなまはげ",
+   "before": "マグマ床",
+   "after": "95",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 93,
+   "name": "ババァーン",
+   "before": "222",
+   "after": "200",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 94,
+   "name": "ドクロ婆",
+   "before": "222",
+   "after": "200",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 95,
+   "name": "モテモ天",
+   "before": "222",
+   "after": "180",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 96,
+   "name": "モテマクール",
+   "before": "222",
+   "after": "180",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 129,
+   "name": "天狗",
+   "before": "222",
+   "after": "262",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 145,
+   "name": "迷い車",
+   "before": "279",
+   "after": "93",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 163,
+   "name": "魔ウンテン",
+   "before": "詳細なし",
+   "after": "279",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 167,
+   "name": "横綱うどん",
+   "before": "詳細なし",
+   "after": "200",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 168,
+   "name": "あっそう山",
+   "before": "詳細なし",
+   "after": "300",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 169,
+   "name": "あそっ火山",
+   "before": "詳細なし",
+   "after": "220",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 171,
+   "name": "プルファント",
+   "before": "詳細なし",
+   "after": "200",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 179,
+   "name": "カメッパ",
+   "before": "詳細なし",
+   "after": "200",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 184,
+   "name": "ドウカク",
+   "before": "詳細なし",
+   "after": "400",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 189,
+   "name": "武者かぶと",
+   "before": "140×1",
+   "after": "280",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 198,
+   "name": "だいだらぼっち",
+   "before": "270×1",
+   "after": "405",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 208,
+   "name": "スカイシャリマン",
+   "before": "詳細なし",
+   "after": "285",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 214,
+   "name": "カラカラさん",
+   "before": "詳細なし",
+   "after": "36×7",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 215,
+   "name": "ほね美人",
+   "before": "詳細なし",
+   "after": "220",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 220,
+   "name": "大化ケット",
+   "before": "詳細なし",
+   "after": "45×5",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 236,
+   "name": "江戸っ子パンダ",
+   "before": "詳細なし",
+   "after": "279",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 237,
+   "name": "大江戸忍者パンダ",
+   "before": "詳細なし",
+   "after": "280",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 242,
+   "name": "なみガッパ",
+   "before": "詳細なし",
+   "after": "300",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 244,
+   "name": "B-ジバニャン",
+   "before": "詳細なし",
+   "after": "56×5",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 245,
+   "name": "ジバニャンＳ",
+   "before": "詳細なし",
+   "after": "45×5",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 246,
+   "name": "ジバニャン劉備",
+   "before": "詳細なし",
+   "after": "45×5",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 248,
+   "name": "トゲニャン",
+   "before": "詳細なし",
+   "after": "34×7",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 250,
+   "name": "ブチニャン",
+   "before": "詳細なし",
+   "after": "22×10",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 253,
+   "name": "B-コマさん",
+   "before": "詳細なし",
+   "after": "56×5",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 254,
+   "name": "コマさんＳ",
+   "before": "詳細なし",
+   "after": "300",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 255,
+   "name": "コマさん孫策",
+   "before": "詳細なし",
+   "after": "300",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 256,
+   "name": "ジバコマ",
+   "before": "詳細なし",
+   "after": "300",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 257,
+   "name": "コマじろう",
+   "before": "詳細なし",
+   "after": "219",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 259,
+   "name": "コマじろうＳ",
+   "before": "73×1",
+   "after": "219",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 268,
+   "name": "裏キュン太",
+   "before": "120×1",
+   "after": "180",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 272,
+   "name": "サルニャン",
+   "before": "22×5",
+   "after": "44×5",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 278,
+   "name": "メロンニャン",
+   "before": "15×10",
+   "after": "22×10",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 279,
+   "name": "ミカンニャン",
+   "before": "90×1",
+   "after": "180",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 283,
+   "name": "スイカニャン",
+   "before": "22×7",
+   "after": "33×7",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 287,
+   "name": "トパニャン",
+   "before": "15×10",
+   "after": "22×10",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 288,
+   "name": "ダイヤニャン",
+   "before": "15×10",
+   "after": "22×10",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 289,
+   "name": "ロボガッパ",
+   "before": "29×7",
+   "after": "43×7",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 292,
+   "name": "レッドＪ",
+   "before": "190×1",
+   "after": "285",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 344,
+   "name": "どんちゃん",
+   "before": "110",
+   "after": "220",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 349,
+   "name": "はなしカミ",
+   "before": "110",
+   "after": "220",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 354,
+   "name": "カントリーバァバ",
+   "before": "90",
+   "after": "180",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 358,
+   "name": "キジニャン",
+   "before": "22×5",
+   "after": "44×5",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 361,
+   "name": "ロボG",
+   "before": "140",
+   "after": "280",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 363,
+   "name": "ゾロ目大明神",
+   "before": "135",
+   "after": "202",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 366,
+   "name": "いたれりつくせり",
+   "before": "120",
+   "after": "180",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 368,
+   "name": "絶オジイ",
+   "before": "140",
+   "after": "210",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 374,
+   "name": "カンフーマッハ",
+   "before": "160",
+   "after": "240",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 376,
+   "name": "チクリ魔",
+   "before": "15×5",
+   "after": "45×5",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 382,
+   "name": "ぎっくり男",
+   "before": "100",
+   "after": "200",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 404,
+   "name": "かりパックン",
+   "before": "HP吸収・味方全員に分配",
+   "after": "201",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 408,
+   "name": "ひとまか仙人",
+   "before": "100",
+   "after": "200",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 415,
+   "name": "ゴジダツ爺",
+   "before": "140",
+   "after": "280",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 425,
+   "name": "USAピョン(マリン)",
+   "before": "110",
+   "after": "220",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 428,
+   "name": "B-USAピョン",
+   "before": "28×5",
+   "after": "56×5",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 429,
+   "name": "USAピョン仲達",
+   "before": "190",
+   "after": "285",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 430,
+   "name": "ミツマタノヅチ",
+   "before": "25×6",
+   "after": "37×6",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 452,
+   "name": "じめりんぼう",
+   "before": "73",
+   "after": "219",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 453,
+   "name": "雨ふらし",
+   "before": "詳細なし",
+   "after": "220",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 463,
+   "name": "ブカッコウ",
+   "before": "詳細なし",
+   "after": "70",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 474,
+   "name": "ふあんかん",
+   "before": "詳細なし",
+   "after": "228",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 476,
+   "name": "口だけおんな",
+   "before": "詳細なし",
+   "after": "45×5",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 496,
+   "name": "ヨッチャ～",
+   "before": "まもり大ダウン",
+   "after": "120",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 500,
+   "name": "のぼせトンマン",
+   "before": "詳細なし",
+   "after": "222",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 507,
+   "name": "女郎蜘蛛",
+   "before": "詳細なし",
+   "after": "232",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 517,
+   "name": "フクリュウ",
+   "before": "詳細なし",
+   "after": "180",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 522,
+   "name": "オッタマゲーター",
+   "before": "詳細なし",
+   "after": "45×5",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 525,
+   "name": "笑ウツボ",
+   "before": "詳細なし",
+   "after": "180",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 530,
+   "name": "キライギョ",
+   "before": "詳細なし",
+   "after": "201",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 531,
+   "name": "ゾウオ",
+   "before": "詳細なし",
+   "after": "280",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 550,
+   "name": "ひっぱりダコ",
+   "before": "詳細なし",
+   "after": "40",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 562,
+   "name": "ロボノコ",
+   "before": "詳細なし",
+   "after": "180",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 568,
+   "name": "つられたろう丸",
+   "before": "詳細なし",
+   "after": "222",
+   "basis": "両サイト一致"
+  },
+  {
+   "officialNo": 229,
+   "name": "コンたん",
+   "before": "味方全員HP回復",
+   "after": "180",
+   "basis": "Hrs-Gameのみ"
+  },
+  {
+   "officialNo": 424,
+   "name": "USAピョン(アメフト)",
+   "before": "140",
+   "after": "280",
+   "basis": "Hrs-Gameのみ"
+  },
+  {
+   "officialNo": 682,
+   "name": "馬頭",
+   "before": "詳細なし",
+   "after": "280",
+   "basis": "Game-eのみ"
+  }
+ ],
+ "extra_change": "No.496 ヨッチャ～: 威力が文字（まもり大ダウン）から数値になると図鑑の『悪』表示が消えるため、必殺技にalignment『悪』を明示。分類フィルタ（必殺技の分類）の判定が変わった妖怪は0体。",
+ "needs_review": {
+  "conflict_numbers": [
+   {
+    "officialNo": 4,
+    "name": "がらあきん坊",
+    "currentPower": "34×7",
+    "hrsGame": "45×5",
+    "gameE_Lv1_Lv10": [
+     "17×7",
+     "34×7"
+    ]
+   },
+   {
+    "officialNo": 5,
+    "name": "さきがけの助",
+    "currentPower": "280",
+    "hrsGame": "45×5",
+    "gameE_Lv1_Lv10": [
+     "140",
+     "280"
+    ]
+   },
+   {
+    "officialNo": 102,
+    "name": "でんぱく小僧",
+    "currentPower": "220",
+    "hrsGame": "220",
+    "gameE_Lv1_Lv10": [
+     "73",
+     "219"
+    ]
+   },
+   {
+    "officialNo": 263,
+    "name": "おきラクーン",
+    "currentPower": "220",
+    "hrsGame": "230",
+    "gameE_Lv1_Lv10": [
+     "115",
+     "220"
+    ]
+   },
+   {
+    "officialNo": 608,
+    "name": "ブシニャン",
+    "currentPower": "24×10",
+    "hrsGame": "16×10",
+    "gameE_Lv1_Lv10": [
+     "16×10",
+     "24×10"
+    ]
+   }
+  ],
+  "hrs_effect_but_gameE_number": [
+   {
+    "officialNo": 50,
+    "name": "いばる～ん",
+    "currentPower": "400",
+    "hrsGame": "*",
+    "gameE_Lv1_Lv10": [
+     "200",
+     "400"
+    ]
+   },
+   {
+    "officialNo": 99,
+    "name": "あやまり倒し",
+    "currentPower": "行動不可:中",
+    "hrsGame": "*",
+    "gameE_Lv1_Lv10": [
+     "190",
+     "190"
+    ]
+   },
+   {
+    "officialNo": 595,
+    "name": "ウィスババ",
+    "currentPower": "285",
+    "hrsGame": "*",
+    "gameE_Lv1_Lv10": [
+     "190",
+     "285"
+    ]
+   }
+  ],
+  "gameE_lv1_only": [
+   {
+    "officialNo": 573,
+    "name": "マッサラニャン",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "10×3",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 623,
+    "name": "ひとりよがり",
+    "currentPower": "",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "140",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 625,
+    "name": "ガランドゥ",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "20",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 626,
+    "name": "バケルトン",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "190",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 627,
+    "name": "メカオロチ",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "90",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 629,
+    "name": "メカキュウビ",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "150",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 631,
+    "name": "デバミ",
+    "currentPower": "HP回復",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "90",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 632,
+    "name": "しらんプリン",
+    "currentPower": "HP回復",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "90",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 633,
+    "name": "ミーフー",
+    "currentPower": "HP回復",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "90",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 635,
+    "name": "Tジバニャン",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "15×5",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 636,
+    "name": "Tコマさん",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "100",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 637,
+    "name": "卵の君",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "155",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 638,
+    "name": "ワルノリン",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "190",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 646,
+    "name": "ダークコマー",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "100",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 648,
+    "name": "夜行",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "16×10",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 651,
+    "name": "ぬらりひょん",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "190",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 655,
+    "name": "ウィスパー孔明",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "60",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 659,
+    "name": "ゴーキングデッド",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "16×10",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 660,
+    "name": "パンドラ",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "148",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 662,
+    "name": "ニャステト",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "15×5",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 663,
+    "name": "ズラビス",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "100",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 666,
+    "name": "ジェントル面犬",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "90",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 667,
+    "name": "自慢ハッタン",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "19×8",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 668,
+    "name": "難陀竜王",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "200",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 670,
+    "name": "ぬらり神",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "190",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 671,
+    "name": "覚醒日ノ神",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "155",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 672,
+    "name": "先代閻魔大王",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "190",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 674,
+    "name": "ノストラダマス",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "155",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 675,
+    "name": "シヴァラク",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "30×5",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 683,
+    "name": "イソノナミ",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "110",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 685,
+    "name": "ツキノヤミ",
+    "currentPower": "詳細なし",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "150",
+     "-"
+    ]
+   }
+  ],
+  "current_number_but_no_number_in_sources": [
+   {
+    "officialNo": 85,
+    "name": "ハナホ人",
+    "currentPower": "200",
+    "hrsGame": "*",
+    "gameE_Lv1_Lv10": [
+     "-",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 87,
+    "name": "まるナゲット",
+    "currentPower": "201",
+    "hrsGame": "*",
+    "gameE_Lv1_Lv10": [
+     "-",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 118,
+    "name": "うんがい鏡",
+    "currentPower": "300",
+    "hrsGame": "*",
+    "gameE_Lv1_Lv10": [
+     "-",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 119,
+    "name": "うんがい三面鏡",
+    "currentPower": "300",
+    "hrsGame": "*",
+    "gameE_Lv1_Lv10": [
+     "-",
+     "-"
+    ]
+   },
+   {
+    "officialNo": 620,
+    "name": "ヒーローニャン",
+    "currentPower": "280",
+    "hrsGame": null,
+    "gameE_Lv1_Lv10": [
+     "15×5",
+     "-"
+    ]
+   }
+  ],
+  "not_in_either_source": [
+   691,
+   692,
+   693,
+   694,
+   695,
+   696,
+   697,
+   698
+  ]
+ },
+ "unchanged": [
+  "index.html",
+  "画像",
+  "描画・計算ロジック",
+  "必殺技以外の技・スキル・ステータス",
+  "必殺技名・効果説明"
+ ]
+}

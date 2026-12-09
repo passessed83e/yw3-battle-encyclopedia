@@ -1,0 +1,6575 @@
+{
+ "version": "v425",
+ "title": "元画像（images/yokai/）の軽量化",
+ "changed": [
+  "長辺が512pxを超える元画像504枚を長辺512pxに縮小し、256色PNG（透過あり）で保存（ファイル名・形式・パスは変更なし）",
+  "長辺512px以下の194枚は変更なし"
+ ],
+ "reason": "元画像は計算機・比較・パーティでは最大68px程度、一覧では読み込み失敗時の予備としてのみ表示されるため、512pxで十分。ZIP容量とスマホのメモリ使用量を減らす",
+ "result": {
+  "images/yokai 合計MB": {
+   "before": 47.1,
+   "after": 27.3
+  },
+  "全画像を展開したときのメモリMB": {
+   "before": 1388,
+   "after": 572
+  }
+ },
+ "notChanged": "images/thumb/（一覧用サムネイル）、data.js、index.html、レイアウト、計算式",
+ "note": "単純に512pxへ縮小しただけ（フルカラーPNG）だと合計89MBに増えたため、256色化を採用。4体（No.001・150・300・600）を元画像と並べて見た目に差がないことを目視確認",
+ "files": [
+  {
+   "file": "images/yokai/002.png",
+   "before": [
+    462,
+    676
+   ],
+   "after": [
+    350,
+    512
+   ],
+   "bytesBefore": 47122,
+   "bytesAfter": 23186
+  },
+  {
+   "file": "images/yokai/016.png",
+   "before": [
+    688,
+    662
+   ],
+   "after": [
+    512,
+    493
+   ],
+   "bytesBefore": 81660,
+   "bytesAfter": 44275
+  },
+  {
+   "file": "images/yokai/019.png",
+   "before": [
+    604,
+    536
+   ],
+   "after": [
+    512,
+    454
+   ],
+   "bytesBefore": 43092,
+   "bytesAfter": 29862
+  },
+  {
+   "file": "images/yokai/024.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 64696,
+   "bytesAfter": 22456
+  },
+  {
+   "file": "images/yokai/025.png",
+   "before": [
+    626,
+    598
+   ],
+   "after": [
+    512,
+    489
+   ],
+   "bytesBefore": 51828,
+   "bytesAfter": 29960
+  },
+  {
+   "file": "images/yokai/032.png",
+   "before": [
+    634,
+    506
+   ],
+   "after": [
+    512,
+    409
+   ],
+   "bytesBefore": 39858,
+   "bytesAfter": 27316
+  },
+  {
+   "file": "images/yokai/033.png",
+   "before": [
+    314,
+    622
+   ],
+   "after": [
+    258,
+    512
+   ],
+   "bytesBefore": 36204,
+   "bytesAfter": 24718
+  },
+  {
+   "file": "images/yokai/034.png",
+   "before": [
+    570,
+    752
+   ],
+   "after": [
+    388,
+    512
+   ],
+   "bytesBefore": 66708,
+   "bytesAfter": 34006
+  },
+  {
+   "file": "images/yokai/036.png",
+   "before": [
+    806,
+    710
+   ],
+   "after": [
+    512,
+    451
+   ],
+   "bytesBefore": 70150,
+   "bytesAfter": 32083
+  },
+  {
+   "file": "images/yokai/050.png",
+   "before": [
+    628,
+    636
+   ],
+   "after": [
+    506,
+    512
+   ],
+   "bytesBefore": 54340,
+   "bytesAfter": 32263
+  },
+  {
+   "file": "images/yokai/065.png",
+   "before": [
+    488,
+    714
+   ],
+   "after": [
+    350,
+    512
+   ],
+   "bytesBefore": 52474,
+   "bytesAfter": 25362
+  },
+  {
+   "file": "images/yokai/066.png",
+   "before": [
+    504,
+    738
+   ],
+   "after": [
+    350,
+    512
+   ],
+   "bytesBefore": 54762,
+   "bytesAfter": 25168
+  },
+  {
+   "file": "images/yokai/067.png",
+   "before": [
+    430,
+    806
+   ],
+   "after": [
+    273,
+    512
+   ],
+   "bytesBefore": 52484,
+   "bytesAfter": 24706
+  },
+  {
+   "file": "images/yokai/081.png",
+   "before": [
+    602,
+    520
+   ],
+   "after": [
+    512,
+    442
+   ],
+   "bytesBefore": 50274,
+   "bytesAfter": 30053
+  },
+  {
+   "file": "images/yokai/083.png",
+   "before": [
+    524,
+    746
+   ],
+   "after": [
+    360,
+    512
+   ],
+   "bytesBefore": 47370,
+   "bytesAfter": 28312
+  },
+  {
+   "file": "images/yokai/086.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 122882,
+   "bytesAfter": 28439
+  },
+  {
+   "file": "images/yokai/087.png",
+   "before": [
+    536,
+    494
+   ],
+   "after": [
+    512,
+    472
+   ],
+   "bytesBefore": 28200,
+   "bytesAfter": 22888
+  },
+  {
+   "file": "images/yokai/109.png",
+   "before": [
+    470,
+    712
+   ],
+   "after": [
+    338,
+    512
+   ],
+   "bytesBefore": 48208,
+   "bytesAfter": 24814
+  },
+  {
+   "file": "images/yokai/110.png",
+   "before": [
+    692,
+    590
+   ],
+   "after": [
+    512,
+    437
+   ],
+   "bytesBefore": 44448,
+   "bytesAfter": 29784
+  },
+  {
+   "file": "images/yokai/111.png",
+   "before": [
+    434,
+    616
+   ],
+   "after": [
+    361,
+    512
+   ],
+   "bytesBefore": 33796,
+   "bytesAfter": 24149
+  },
+  {
+   "file": "images/yokai/112.png",
+   "before": [
+    458,
+    594
+   ],
+   "after": [
+    395,
+    512
+   ],
+   "bytesBefore": 42066,
+   "bytesAfter": 29040
+  },
+  {
+   "file": "images/yokai/123.png",
+   "before": [
+    396,
+    680
+   ],
+   "after": [
+    298,
+    512
+   ],
+   "bytesBefore": 34486,
+   "bytesAfter": 19218
+  },
+  {
+   "file": "images/yokai/124.png",
+   "before": [
+    532,
+    580
+   ],
+   "after": [
+    470,
+    512
+   ],
+   "bytesBefore": 58750,
+   "bytesAfter": 37771
+  },
+  {
+   "file": "images/yokai/126.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 59986,
+   "bytesAfter": 18746
+  },
+  {
+   "file": "images/yokai/128.png",
+   "before": [
+    506,
+    748
+   ],
+   "after": [
+    346,
+    512
+   ],
+   "bytesBefore": 51822,
+   "bytesAfter": 26665
+  },
+  {
+   "file": "images/yokai/136.png",
+   "before": [
+    652,
+    744
+   ],
+   "after": [
+    449,
+    512
+   ],
+   "bytesBefore": 59428,
+   "bytesAfter": 33506
+  },
+  {
+   "file": "images/yokai/137.png",
+   "before": [
+    536,
+    844
+   ],
+   "after": [
+    325,
+    512
+   ],
+   "bytesBefore": 48180,
+   "bytesAfter": 20296
+  },
+  {
+   "file": "images/yokai/138.png",
+   "before": [
+    474,
+    728
+   ],
+   "after": [
+    333,
+    512
+   ],
+   "bytesBefore": 44056,
+   "bytesAfter": 23293
+  },
+  {
+   "file": "images/yokai/139.png",
+   "before": [
+    554,
+    508
+   ],
+   "after": [
+    512,
+    469
+   ],
+   "bytesBefore": 42918,
+   "bytesAfter": 33797
+  },
+  {
+   "file": "images/yokai/140.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 93874,
+   "bytesAfter": 34509
+  },
+  {
+   "file": "images/yokai/141.png",
+   "before": [
+    616,
+    692
+   ],
+   "after": [
+    456,
+    512
+   ],
+   "bytesBefore": 68630,
+   "bytesAfter": 35743
+  },
+  {
+   "file": "images/yokai/142.png",
+   "before": [
+    1000,
+    984
+   ],
+   "after": [
+    512,
+    504
+   ],
+   "bytesBefore": 112358,
+   "bytesAfter": 36663
+  },
+  {
+   "file": "images/yokai/143.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 53308,
+   "bytesAfter": 18107
+  },
+  {
+   "file": "images/yokai/144.png",
+   "before": [
+    1138,
+    1196
+   ],
+   "after": [
+    487,
+    512
+   ],
+   "bytesBefore": 133678,
+   "bytesAfter": 33012
+  },
+  {
+   "file": "images/yokai/145.png",
+   "before": [
+    1024,
+    1024
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 106832,
+   "bytesAfter": 33431
+  },
+  {
+   "file": "images/yokai/146.png",
+   "before": [
+    1000,
+    976
+   ],
+   "after": [
+    512,
+    500
+   ],
+   "bytesBefore": 116018,
+   "bytesAfter": 39526
+  },
+  {
+   "file": "images/yokai/147.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 55722,
+   "bytesAfter": 19149
+  },
+  {
+   "file": "images/yokai/148.png",
+   "before": [
+    316,
+    608
+   ],
+   "after": [
+    266,
+    512
+   ],
+   "bytesBefore": 44160,
+   "bytesAfter": 26474
+  },
+  {
+   "file": "images/yokai/149.png",
+   "before": [
+    1000,
+    883
+   ],
+   "after": [
+    512,
+    452
+   ],
+   "bytesBefore": 84342,
+   "bytesAfter": 28921
+  },
+  {
+   "file": "images/yokai/150.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 92710,
+   "bytesAfter": 30863
+  },
+  {
+   "file": "images/yokai/151.png",
+   "before": [
+    650,
+    622
+   ],
+   "after": [
+    512,
+    490
+   ],
+   "bytesBefore": 56814,
+   "bytesAfter": 32032
+  },
+  {
+   "file": "images/yokai/152.png",
+   "before": [
+    731,
+    751
+   ],
+   "after": [
+    498,
+    512
+   ],
+   "bytesBefore": 43714,
+   "bytesAfter": 20216
+  },
+  {
+   "file": "images/yokai/153.png",
+   "before": [
+    772,
+    838
+   ],
+   "after": [
+    472,
+    512
+   ],
+   "bytesBefore": 97838,
+   "bytesAfter": 36509
+  },
+  {
+   "file": "images/yokai/154.png",
+   "before": [
+    1000,
+    1029
+   ],
+   "after": [
+    498,
+    512
+   ],
+   "bytesBefore": 112886,
+   "bytesAfter": 36536
+  },
+  {
+   "file": "images/yokai/155.png",
+   "before": [
+    434,
+    588
+   ],
+   "after": [
+    378,
+    512
+   ],
+   "bytesBefore": 38672,
+   "bytesAfter": 28929
+  },
+  {
+   "file": "images/yokai/157.png",
+   "before": [
+    574,
+    494
+   ],
+   "after": [
+    512,
+    441
+   ],
+   "bytesBefore": 42086,
+   "bytesAfter": 31193
+  },
+  {
+   "file": "images/yokai/158.png",
+   "before": [
+    382,
+    642
+   ],
+   "after": [
+    305,
+    512
+   ],
+   "bytesBefore": 26288,
+   "bytesAfter": 16676
+  },
+  {
+   "file": "images/yokai/159.png",
+   "before": [
+    820,
+    987
+   ],
+   "after": [
+    425,
+    512
+   ],
+   "bytesBefore": 107256,
+   "bytesAfter": 27812
+  },
+  {
+   "file": "images/yokai/160.png",
+   "before": [
+    572,
+    636
+   ],
+   "after": [
+    460,
+    512
+   ],
+   "bytesBefore": 45164,
+   "bytesAfter": 23565
+  },
+  {
+   "file": "images/yokai/161.png",
+   "before": [
+    760,
+    1024
+   ],
+   "after": [
+    380,
+    512
+   ],
+   "bytesBefore": 53814,
+   "bytesAfter": 15538
+  },
+  {
+   "file": "images/yokai/162.png",
+   "before": [
+    616,
+    624
+   ],
+   "after": [
+    505,
+    512
+   ],
+   "bytesBefore": 51470,
+   "bytesAfter": 35620
+  },
+  {
+   "file": "images/yokai/163.png",
+   "before": [
+    584,
+    718
+   ],
+   "after": [
+    416,
+    512
+   ],
+   "bytesBefore": 52410,
+   "bytesAfter": 27966
+  },
+  {
+   "file": "images/yokai/164.png",
+   "before": [
+    1000,
+    727
+   ],
+   "after": [
+    512,
+    372
+   ],
+   "bytesBefore": 90776,
+   "bytesAfter": 26913
+  },
+  {
+   "file": "images/yokai/165.png",
+   "before": [
+    1000,
+    728
+   ],
+   "after": [
+    512,
+    373
+   ],
+   "bytesBefore": 79956,
+   "bytesAfter": 26231
+  },
+  {
+   "file": "images/yokai/166.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 89046,
+   "bytesAfter": 30987
+  },
+  {
+   "file": "images/yokai/167.png",
+   "before": [
+    868,
+    846
+   ],
+   "after": [
+    512,
+    499
+   ],
+   "bytesBefore": 144390,
+   "bytesAfter": 51357
+  },
+  {
+   "file": "images/yokai/168.png",
+   "before": [
+    920,
+    745
+   ],
+   "after": [
+    512,
+    415
+   ],
+   "bytesBefore": 71532,
+   "bytesAfter": 27003
+  },
+  {
+   "file": "images/yokai/170.png",
+   "before": [
+    948,
+    611
+   ],
+   "after": [
+    512,
+    330
+   ],
+   "bytesBefore": 71566,
+   "bytesAfter": 21857
+  },
+  {
+   "file": "images/yokai/171.png",
+   "before": [
+    950,
+    611
+   ],
+   "after": [
+    512,
+    329
+   ],
+   "bytesBefore": 68894,
+   "bytesAfter": 21476
+  },
+  {
+   "file": "images/yokai/172.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 114510,
+   "bytesAfter": 38121
+  },
+  {
+   "file": "images/yokai/173.png",
+   "before": [
+    582,
+    975
+   ],
+   "after": [
+    306,
+    512
+   ],
+   "bytesBefore": 87920,
+   "bytesAfter": 28521
+  },
+  {
+   "file": "images/yokai/174.png",
+   "before": [
+    462,
+    690
+   ],
+   "after": [
+    343,
+    512
+   ],
+   "bytesBefore": 45030,
+   "bytesAfter": 24040
+  },
+  {
+   "file": "images/yokai/176.png",
+   "before": [
+    392,
+    578
+   ],
+   "after": [
+    347,
+    512
+   ],
+   "bytesBefore": 35922,
+   "bytesAfter": 22935
+  },
+  {
+   "file": "images/yokai/177.png",
+   "before": [
+    1000,
+    1041
+   ],
+   "after": [
+    492,
+    512
+   ],
+   "bytesBefore": 93862,
+   "bytesAfter": 27969
+  },
+  {
+   "file": "images/yokai/180.png",
+   "before": [
+    868,
+    708
+   ],
+   "after": [
+    512,
+    418
+   ],
+   "bytesBefore": 85058,
+   "bytesAfter": 34272
+  },
+  {
+   "file": "images/yokai/181.png",
+   "before": [
+    562,
+    652
+   ],
+   "after": [
+    441,
+    512
+   ],
+   "bytesBefore": 57530,
+   "bytesAfter": 36992
+  },
+  {
+   "file": "images/yokai/182.png",
+   "before": [
+    880,
+    678
+   ],
+   "after": [
+    512,
+    394
+   ],
+   "bytesBefore": 74932,
+   "bytesAfter": 29979
+  },
+  {
+   "file": "images/yokai/183.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 95552,
+   "bytesAfter": 29869
+  },
+  {
+   "file": "images/yokai/184.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 108794,
+   "bytesAfter": 33862
+  },
+  {
+   "file": "images/yokai/185.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 101064,
+   "bytesAfter": 32940
+  },
+  {
+   "file": "images/yokai/186.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 113602,
+   "bytesAfter": 35962
+  },
+  {
+   "file": "images/yokai/187.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 112600,
+   "bytesAfter": 34017
+  },
+  {
+   "file": "images/yokai/189.png",
+   "before": [
+    640,
+    752
+   ],
+   "after": [
+    436,
+    512
+   ],
+   "bytesBefore": 70226,
+   "bytesAfter": 28196
+  },
+  {
+   "file": "images/yokai/190.png",
+   "before": [
+    1000,
+    892
+   ],
+   "after": [
+    512,
+    457
+   ],
+   "bytesBefore": 113542,
+   "bytesAfter": 39855
+  },
+  {
+   "file": "images/yokai/191.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 112826,
+   "bytesAfter": 40376
+  },
+  {
+   "file": "images/yokai/193.png",
+   "before": [
+    552,
+    556
+   ],
+   "after": [
+    508,
+    512
+   ],
+   "bytesBefore": 59056,
+   "bytesAfter": 42367
+  },
+  {
+   "file": "images/yokai/194.png",
+   "before": [
+    722,
+    618
+   ],
+   "after": [
+    512,
+    438
+   ],
+   "bytesBefore": 47500,
+   "bytesAfter": 27991
+  },
+  {
+   "file": "images/yokai/195.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 90292,
+   "bytesAfter": 33118
+  },
+  {
+   "file": "images/yokai/196.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 85492,
+   "bytesAfter": 33923
+  },
+  {
+   "file": "images/yokai/197.png",
+   "before": [
+    944,
+    808
+   ],
+   "after": [
+    512,
+    438
+   ],
+   "bytesBefore": 90342,
+   "bytesAfter": 32661
+  },
+  {
+   "file": "images/yokai/198.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 70826,
+   "bytesAfter": 23384
+  },
+  {
+   "file": "images/yokai/199.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 68252,
+   "bytesAfter": 22159
+  },
+  {
+   "file": "images/yokai/200.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 80192,
+   "bytesAfter": 28647
+  },
+  {
+   "file": "images/yokai/201.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 81320,
+   "bytesAfter": 28665
+  },
+  {
+   "file": "images/yokai/202.png",
+   "before": [
+    756,
+    838
+   ],
+   "after": [
+    462,
+    512
+   ],
+   "bytesBefore": 103480,
+   "bytesAfter": 37620
+  },
+  {
+   "file": "images/yokai/203.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 112506,
+   "bytesAfter": 33315
+  },
+  {
+   "file": "images/yokai/204.png",
+   "before": [
+    756,
+    884
+   ],
+   "after": [
+    438,
+    512
+   ],
+   "bytesBefore": 98048,
+   "bytesAfter": 36868
+  },
+  {
+   "file": "images/yokai/206.png",
+   "before": [
+    584,
+    748
+   ],
+   "after": [
+    400,
+    512
+   ],
+   "bytesBefore": 65006,
+   "bytesAfter": 35329
+  },
+  {
+   "file": "images/yokai/207.png",
+   "before": [
+    584,
+    748
+   ],
+   "after": [
+    400,
+    512
+   ],
+   "bytesBefore": 62404,
+   "bytesAfter": 31862
+  },
+  {
+   "file": "images/yokai/208.png",
+   "before": [
+    660,
+    754
+   ],
+   "after": [
+    448,
+    512
+   ],
+   "bytesBefore": 60562,
+   "bytesAfter": 31758
+  },
+  {
+   "file": "images/yokai/209.png",
+   "before": [
+    434,
+    592
+   ],
+   "after": [
+    375,
+    512
+   ],
+   "bytesBefore": 27224,
+   "bytesAfter": 17226
+  },
+  {
+   "file": "images/yokai/212.png",
+   "before": [
+    382,
+    582
+   ],
+   "after": [
+    336,
+    512
+   ],
+   "bytesBefore": 31580,
+   "bytesAfter": 23172
+  },
+  {
+   "file": "images/yokai/213.png",
+   "before": [
+    1000,
+    1033
+   ],
+   "after": [
+    496,
+    512
+   ],
+   "bytesBefore": 88502,
+   "bytesAfter": 28501
+  },
+  {
+   "file": "images/yokai/214.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 101810,
+   "bytesAfter": 33147
+  },
+  {
+   "file": "images/yokai/215.png",
+   "before": [
+    1000,
+    1012
+   ],
+   "after": [
+    506,
+    512
+   ],
+   "bytesBefore": 105382,
+   "bytesAfter": 34926
+  },
+  {
+   "file": "images/yokai/216.png",
+   "before": [
+    962,
+    962
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 106706,
+   "bytesAfter": 29653
+  },
+  {
+   "file": "images/yokai/217.png",
+   "before": [
+    1024,
+    1024
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 110950,
+   "bytesAfter": 33533
+  },
+  {
+   "file": "images/yokai/218.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 97612,
+   "bytesAfter": 32909
+  },
+  {
+   "file": "images/yokai/219.png",
+   "before": [
+    390,
+    558
+   ],
+   "after": [
+    358,
+    512
+   ],
+   "bytesBefore": 35938,
+   "bytesAfter": 25229
+  },
+  {
+   "file": "images/yokai/220.png",
+   "before": [
+    392,
+    726
+   ],
+   "after": [
+    276,
+    512
+   ],
+   "bytesBefore": 43010,
+   "bytesAfter": 22000
+  },
+  {
+   "file": "images/yokai/221.png",
+   "before": [
+    990,
+    990
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 63564,
+   "bytesAfter": 18715
+  },
+  {
+   "file": "images/yokai/222.png",
+   "before": [
+    1000,
+    1053
+   ],
+   "after": [
+    486,
+    512
+   ],
+   "bytesBefore": 111956,
+   "bytesAfter": 33291
+  },
+  {
+   "file": "images/yokai/223.png",
+   "before": [
+    1000,
+    1023
+   ],
+   "after": [
+    500,
+    512
+   ],
+   "bytesBefore": 119980,
+   "bytesAfter": 35837
+  },
+  {
+   "file": "images/yokai/227.png",
+   "before": [
+    1000,
+    901
+   ],
+   "after": [
+    512,
+    461
+   ],
+   "bytesBefore": 92660,
+   "bytesAfter": 32259
+  },
+  {
+   "file": "images/yokai/228.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 63418,
+   "bytesAfter": 24113
+  },
+  {
+   "file": "images/yokai/230.png",
+   "before": [
+    360,
+    534
+   ],
+   "after": [
+    345,
+    512
+   ],
+   "bytesBefore": 29314,
+   "bytesAfter": 23365
+  },
+  {
+   "file": "images/yokai/233.png",
+   "before": [
+    640,
+    360
+   ],
+   "after": [
+    512,
+    288
+   ],
+   "bytesBefore": 26858,
+   "bytesAfter": 15114
+  },
+  {
+   "file": "images/yokai/234.png",
+   "before": [
+    706,
+    316
+   ],
+   "after": [
+    512,
+    229
+   ],
+   "bytesBefore": 29976,
+   "bytesAfter": 15089
+  },
+  {
+   "file": "images/yokai/235.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 92936,
+   "bytesAfter": 34830
+  },
+  {
+   "file": "images/yokai/236.png",
+   "before": [
+    494,
+    594
+   ],
+   "after": [
+    426,
+    512
+   ],
+   "bytesBefore": 44044,
+   "bytesAfter": 27673
+  },
+  {
+   "file": "images/yokai/237.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 102648,
+   "bytesAfter": 34061
+  },
+  {
+   "file": "images/yokai/238.png",
+   "before": [
+    386,
+    600
+   ],
+   "after": [
+    329,
+    512
+   ],
+   "bytesBefore": 27288,
+   "bytesAfter": 21020
+  },
+  {
+   "file": "images/yokai/239.png",
+   "before": [
+    468,
+    540
+   ],
+   "after": [
+    444,
+    512
+   ],
+   "bytesBefore": 41404,
+   "bytesAfter": 36114
+  },
+  {
+   "file": "images/yokai/240.png",
+   "before": [
+    1000,
+    925
+   ],
+   "after": [
+    512,
+    474
+   ],
+   "bytesBefore": 107286,
+   "bytesAfter": 34534
+  },
+  {
+   "file": "images/yokai/241.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 103500,
+   "bytesAfter": 37032
+  },
+  {
+   "file": "images/yokai/242.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 97798,
+   "bytesAfter": 32606
+  },
+  {
+   "file": "images/yokai/243.png",
+   "before": [
+    820,
+    844
+   ],
+   "after": [
+    497,
+    512
+   ],
+   "bytesBefore": 83540,
+   "bytesAfter": 32518
+  },
+  {
+   "file": "images/yokai/244.png",
+   "before": [
+    520,
+    520
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 56858,
+   "bytesAfter": 40823
+  },
+  {
+   "file": "images/yokai/245.png",
+   "before": [
+    440,
+    579
+   ],
+   "after": [
+    389,
+    512
+   ],
+   "bytesBefore": 94106,
+   "bytesAfter": 49318
+  },
+  {
+   "file": "images/yokai/246.png",
+   "before": [
+    394,
+    552
+   ],
+   "after": [
+    365,
+    512
+   ],
+   "bytesBefore": 68754,
+   "bytesAfter": 64104
+  },
+  {
+   "file": "images/yokai/247.png",
+   "before": [
+    764,
+    764
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 61314,
+   "bytesAfter": 24128
+  },
+  {
+   "file": "images/yokai/248.png",
+   "before": [
+    1000,
+    946
+   ],
+   "after": [
+    512,
+    484
+   ],
+   "bytesBefore": 112464,
+   "bytesAfter": 38745
+  },
+  {
+   "file": "images/yokai/249.png",
+   "before": [
+    965,
+    920
+   ],
+   "after": [
+    512,
+    488
+   ],
+   "bytesBefore": 85696,
+   "bytesAfter": 28978
+  },
+  {
+   "file": "images/yokai/250.png",
+   "before": [
+    670,
+    843
+   ],
+   "after": [
+    407,
+    512
+   ],
+   "bytesBefore": 83216,
+   "bytesAfter": 29276
+  },
+  {
+   "file": "images/yokai/251.png",
+   "before": [
+    1000,
+    1054
+   ],
+   "after": [
+    486,
+    512
+   ],
+   "bytesBefore": 76112,
+   "bytesAfter": 27602
+  },
+  {
+   "file": "images/yokai/252.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 109770,
+   "bytesAfter": 37324
+  },
+  {
+   "file": "images/yokai/253.png",
+   "before": [
+    614,
+    614
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 43280,
+   "bytesAfter": 27303
+  },
+  {
+   "file": "images/yokai/254.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 157828,
+   "bytesAfter": 48586
+  },
+  {
+   "file": "images/yokai/255.png",
+   "before": [
+    400,
+    594
+   ],
+   "after": [
+    345,
+    512
+   ],
+   "bytesBefore": 58540,
+   "bytesAfter": 48497
+  },
+  {
+   "file": "images/yokai/256.png",
+   "before": [
+    392,
+    582
+   ],
+   "after": [
+    345,
+    512
+   ],
+   "bytesBefore": 34848,
+   "bytesAfter": 26208
+  },
+  {
+   "file": "images/yokai/257.png",
+   "before": [
+    392,
+    580
+   ],
+   "after": [
+    346,
+    512
+   ],
+   "bytesBefore": 37044,
+   "bytesAfter": 25930
+  },
+  {
+   "file": "images/yokai/258.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 108372,
+   "bytesAfter": 35490
+  },
+  {
+   "file": "images/yokai/259.png",
+   "before": [
+    636,
+    977
+   ],
+   "after": [
+    333,
+    512
+   ],
+   "bytesBefore": 186562,
+   "bytesAfter": 44581
+  },
+  {
+   "file": "images/yokai/260.png",
+   "before": [
+    372,
+    572
+   ],
+   "after": [
+    333,
+    512
+   ],
+   "bytesBefore": 29126,
+   "bytesAfter": 20550
+  },
+  {
+   "file": "images/yokai/261.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 107246,
+   "bytesAfter": 31837
+  },
+  {
+   "file": "images/yokai/262.png",
+   "before": [
+    476,
+    652
+   ],
+   "after": [
+    374,
+    512
+   ],
+   "bytesBefore": 40302,
+   "bytesAfter": 20481
+  },
+  {
+   "file": "images/yokai/263.png",
+   "before": [
+    768,
+    444
+   ],
+   "after": [
+    512,
+    296
+   ],
+   "bytesBefore": 48022,
+   "bytesAfter": 27480
+  },
+  {
+   "file": "images/yokai/264.png",
+   "before": [
+    334,
+    522
+   ],
+   "after": [
+    328,
+    512
+   ],
+   "bytesBefore": 34610,
+   "bytesAfter": 26175
+  },
+  {
+   "file": "images/yokai/266.png",
+   "before": [
+    510,
+    700
+   ],
+   "after": [
+    373,
+    512
+   ],
+   "bytesBefore": 51512,
+   "bytesAfter": 26226
+  },
+  {
+   "file": "images/yokai/267.png",
+   "before": [
+    640,
+    693
+   ],
+   "after": [
+    473,
+    512
+   ],
+   "bytesBefore": 63550,
+   "bytesAfter": 34335
+  },
+  {
+   "file": "images/yokai/268.png",
+   "before": [
+    477,
+    523
+   ],
+   "after": [
+    467,
+    512
+   ],
+   "bytesBefore": 43858,
+   "bytesAfter": 33346
+  },
+  {
+   "file": "images/yokai/269.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 60616,
+   "bytesAfter": 21913
+  },
+  {
+   "file": "images/yokai/270.png",
+   "before": [
+    987,
+    987
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 141240,
+   "bytesAfter": 44687
+  },
+  {
+   "file": "images/yokai/273.png",
+   "before": [
+    1000,
+    1007
+   ],
+   "after": [
+    508,
+    512
+   ],
+   "bytesBefore": 101140,
+   "bytesAfter": 28759
+  },
+  {
+   "file": "images/yokai/274.png",
+   "before": [
+    945,
+    670
+   ],
+   "after": [
+    512,
+    363
+   ],
+   "bytesBefore": 113262,
+   "bytesAfter": 40288
+  },
+  {
+   "file": "images/yokai/275.png",
+   "before": [
+    1000,
+    1011
+   ],
+   "after": [
+    506,
+    512
+   ],
+   "bytesBefore": 81202,
+   "bytesAfter": 28532
+  },
+  {
+   "file": "images/yokai/276.png",
+   "before": [
+    470,
+    864
+   ],
+   "after": [
+    279,
+    512
+   ],
+   "bytesBefore": 55530,
+   "bytesAfter": 25896
+  },
+  {
+   "file": "images/yokai/277.png",
+   "before": [
+    470,
+    864
+   ],
+   "after": [
+    279,
+    512
+   ],
+   "bytesBefore": 52702,
+   "bytesAfter": 22287
+  },
+  {
+   "file": "images/yokai/278.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 103834,
+   "bytesAfter": 35965
+  },
+  {
+   "file": "images/yokai/279.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 99252,
+   "bytesAfter": 31809
+  },
+  {
+   "file": "images/yokai/280.png",
+   "before": [
+    953,
+    1012
+   ],
+   "after": [
+    482,
+    512
+   ],
+   "bytesBefore": 128790,
+   "bytesAfter": 41458
+  },
+  {
+   "file": "images/yokai/281.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 85066,
+   "bytesAfter": 31515
+  },
+  {
+   "file": "images/yokai/282.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 85608,
+   "bytesAfter": 29444
+  },
+  {
+   "file": "images/yokai/283.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 93190,
+   "bytesAfter": 33120
+  },
+  {
+   "file": "images/yokai/288.png",
+   "before": [
+    850,
+    850
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 138270,
+   "bytesAfter": 55229
+  },
+  {
+   "file": "images/yokai/291.png",
+   "before": [
+    963,
+    1034
+   ],
+   "after": [
+    477,
+    512
+   ],
+   "bytesBefore": 114988,
+   "bytesAfter": 33948
+  },
+  {
+   "file": "images/yokai/292.png",
+   "before": [
+    950,
+    950
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 106856,
+   "bytesAfter": 33705
+  },
+  {
+   "file": "images/yokai/293.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 93792,
+   "bytesAfter": 33905
+  },
+  {
+   "file": "images/yokai/294.png",
+   "before": [
+    602,
+    602
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 50002,
+   "bytesAfter": 37696
+  },
+  {
+   "file": "images/yokai/295.png",
+   "before": [
+    628,
+    770
+   ],
+   "after": [
+    418,
+    512
+   ],
+   "bytesBefore": 55912,
+   "bytesAfter": 29562
+  },
+  {
+   "file": "images/yokai/296.png",
+   "before": [
+    392,
+    648
+   ],
+   "after": [
+    310,
+    512
+   ],
+   "bytesBefore": 25918,
+   "bytesAfter": 14648
+  },
+  {
+   "file": "images/yokai/298.png",
+   "before": [
+    390,
+    538
+   ],
+   "after": [
+    371,
+    512
+   ],
+   "bytesBefore": 29348,
+   "bytesAfter": 24516
+  },
+  {
+   "file": "images/yokai/299.png",
+   "before": [
+    428,
+    562
+   ],
+   "after": [
+    390,
+    512
+   ],
+   "bytesBefore": 39968,
+   "bytesAfter": 29649
+  },
+  {
+   "file": "images/yokai/300.png",
+   "before": [
+    674,
+    540
+   ],
+   "after": [
+    512,
+    410
+   ],
+   "bytesBefore": 41008,
+   "bytesAfter": 28166
+  },
+  {
+   "file": "images/yokai/301.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 76876,
+   "bytesAfter": 27914
+  },
+  {
+   "file": "images/yokai/302.png",
+   "before": [
+    440,
+    706
+   ],
+   "after": [
+    319,
+    512
+   ],
+   "bytesBefore": 44480,
+   "bytesAfter": 21072
+  },
+  {
+   "file": "images/yokai/303.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 98450,
+   "bytesAfter": 35618
+  },
+  {
+   "file": "images/yokai/304.png",
+   "before": [
+    894,
+    674
+   ],
+   "after": [
+    512,
+    386
+   ],
+   "bytesBefore": 67398,
+   "bytesAfter": 28263
+  },
+  {
+   "file": "images/yokai/305.png",
+   "before": [
+    892,
+    674
+   ],
+   "after": [
+    512,
+    387
+   ],
+   "bytesBefore": 62796,
+   "bytesAfter": 28891
+  },
+  {
+   "file": "images/yokai/306.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 55388,
+   "bytesAfter": 19623
+  },
+  {
+   "file": "images/yokai/309.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 66422,
+   "bytesAfter": 22560
+  },
+  {
+   "file": "images/yokai/310.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 68038,
+   "bytesAfter": 23890
+  },
+  {
+   "file": "images/yokai/311.png",
+   "before": [
+    552,
+    945
+   ],
+   "after": [
+    299,
+    512
+   ],
+   "bytesBefore": 70634,
+   "bytesAfter": 26994
+  },
+  {
+   "file": "images/yokai/312.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 98264,
+   "bytesAfter": 36608
+  },
+  {
+   "file": "images/yokai/313.png",
+   "before": [
+    552,
+    945
+   ],
+   "after": [
+    299,
+    512
+   ],
+   "bytesBefore": 63644,
+   "bytesAfter": 22319
+  },
+  {
+   "file": "images/yokai/314.png",
+   "before": [
+    552,
+    945
+   ],
+   "after": [
+    299,
+    512
+   ],
+   "bytesBefore": 76046,
+   "bytesAfter": 25626
+  },
+  {
+   "file": "images/yokai/316.png",
+   "before": [
+    1000,
+    1001
+   ],
+   "after": [
+    511,
+    512
+   ],
+   "bytesBefore": 62618,
+   "bytesAfter": 25123
+  },
+  {
+   "file": "images/yokai/317.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 86666,
+   "bytesAfter": 32157
+  },
+  {
+   "file": "images/yokai/318.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 59648,
+   "bytesAfter": 21851
+  },
+  {
+   "file": "images/yokai/319.png",
+   "before": [
+    512,
+    578
+   ],
+   "after": [
+    454,
+    512
+   ],
+   "bytesBefore": 52920,
+   "bytesAfter": 37262
+  },
+  {
+   "file": "images/yokai/320.png",
+   "before": [
+    585,
+    727
+   ],
+   "after": [
+    412,
+    512
+   ],
+   "bytesBefore": 46838,
+   "bytesAfter": 20758
+  },
+  {
+   "file": "images/yokai/321.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 67414,
+   "bytesAfter": 21414
+  },
+  {
+   "file": "images/yokai/322.png",
+   "before": [
+    416,
+    574
+   ],
+   "after": [
+    371,
+    512
+   ],
+   "bytesBefore": 44394,
+   "bytesAfter": 27767
+  },
+  {
+   "file": "images/yokai/323.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 103140,
+   "bytesAfter": 32510
+  },
+  {
+   "file": "images/yokai/324.png",
+   "before": [
+    548,
+    564
+   ],
+   "after": [
+    497,
+    512
+   ],
+   "bytesBefore": 39426,
+   "bytesAfter": 28138
+  },
+  {
+   "file": "images/yokai/325.png",
+   "before": [
+    634,
+    620
+   ],
+   "after": [
+    512,
+    501
+   ],
+   "bytesBefore": 64484,
+   "bytesAfter": 47592
+  },
+  {
+   "file": "images/yokai/327.png",
+   "before": [
+    534,
+    506
+   ],
+   "after": [
+    512,
+    485
+   ],
+   "bytesBefore": 39104,
+   "bytesAfter": 32865
+  },
+  {
+   "file": "images/yokai/328.png",
+   "before": [
+    624,
+    524
+   ],
+   "after": [
+    512,
+    430
+   ],
+   "bytesBefore": 46290,
+   "bytesAfter": 31247
+  },
+  {
+   "file": "images/yokai/331.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 57840,
+   "bytesAfter": 17237
+  },
+  {
+   "file": "images/yokai/332.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 81996,
+   "bytesAfter": 28916
+  },
+  {
+   "file": "images/yokai/333.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 91486,
+   "bytesAfter": 29765
+  },
+  {
+   "file": "images/yokai/334.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 109890,
+   "bytesAfter": 34935
+  },
+  {
+   "file": "images/yokai/335.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 89944,
+   "bytesAfter": 28991
+  },
+  {
+   "file": "images/yokai/336.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 84882,
+   "bytesAfter": 30058
+  },
+  {
+   "file": "images/yokai/337.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 121694,
+   "bytesAfter": 38101
+  },
+  {
+   "file": "images/yokai/338.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 79812,
+   "bytesAfter": 27485
+  },
+  {
+   "file": "images/yokai/339.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 72896,
+   "bytesAfter": 26303
+  },
+  {
+   "file": "images/yokai/340.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 75922,
+   "bytesAfter": 24198
+  },
+  {
+   "file": "images/yokai/341.png",
+   "before": [
+    1000,
+    839
+   ],
+   "after": [
+    512,
+    430
+   ],
+   "bytesBefore": 104998,
+   "bytesAfter": 34983
+  },
+  {
+   "file": "images/yokai/342.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 60436,
+   "bytesAfter": 22580
+  },
+  {
+   "file": "images/yokai/343.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 83512,
+   "bytesAfter": 28042
+  },
+  {
+   "file": "images/yokai/344.png",
+   "before": [
+    686,
+    465
+   ],
+   "after": [
+    512,
+    347
+   ],
+   "bytesBefore": 44786,
+   "bytesAfter": 22594
+  },
+  {
+   "file": "images/yokai/345.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 95120,
+   "bytesAfter": 27842
+  },
+  {
+   "file": "images/yokai/346.png",
+   "before": [
+    1000,
+    897
+   ],
+   "after": [
+    512,
+    459
+   ],
+   "bytesBefore": 101086,
+   "bytesAfter": 33711
+  },
+  {
+   "file": "images/yokai/347.png",
+   "before": [
+    1000,
+    897
+   ],
+   "after": [
+    512,
+    459
+   ],
+   "bytesBefore": 100782,
+   "bytesAfter": 34983
+  },
+  {
+   "file": "images/yokai/348.png",
+   "before": [
+    304,
+    626
+   ],
+   "after": [
+    249,
+    512
+   ],
+   "bytesBefore": 29912,
+   "bytesAfter": 18684
+  },
+  {
+   "file": "images/yokai/349.png",
+   "before": [
+    484,
+    628
+   ],
+   "after": [
+    395,
+    512
+   ],
+   "bytesBefore": 41872,
+   "bytesAfter": 28874
+  },
+  {
+   "file": "images/yokai/350.png",
+   "before": [
+    572,
+    402
+   ],
+   "after": [
+    512,
+    360
+   ],
+   "bytesBefore": 36192,
+   "bytesAfter": 24837
+  },
+  {
+   "file": "images/yokai/351.png",
+   "before": [
+    426,
+    654
+   ],
+   "after": [
+    334,
+    512
+   ],
+   "bytesBefore": 34942,
+   "bytesAfter": 22144
+  },
+  {
+   "file": "images/yokai/352.png",
+   "before": [
+    574,
+    452
+   ],
+   "after": [
+    512,
+    403
+   ],
+   "bytesBefore": 38896,
+   "bytesAfter": 28533
+  },
+  {
+   "file": "images/yokai/353.png",
+   "before": [
+    654,
+    588
+   ],
+   "after": [
+    512,
+    460
+   ],
+   "bytesBefore": 50856,
+   "bytesAfter": 34463
+  },
+  {
+   "file": "images/yokai/354.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 103212,
+   "bytesAfter": 39382
+  },
+  {
+   "file": "images/yokai/355.png",
+   "before": [
+    1000,
+    917
+   ],
+   "after": [
+    512,
+    470
+   ],
+   "bytesBefore": 65820,
+   "bytesAfter": 20553
+  },
+  {
+   "file": "images/yokai/356.png",
+   "before": [
+    608,
+    790
+   ],
+   "after": [
+    394,
+    512
+   ],
+   "bytesBefore": 47178,
+   "bytesAfter": 22516
+  },
+  {
+   "file": "images/yokai/357.png",
+   "before": [
+    608,
+    790
+   ],
+   "after": [
+    394,
+    512
+   ],
+   "bytesBefore": 47132,
+   "bytesAfter": 22948
+  },
+  {
+   "file": "images/yokai/358.png",
+   "before": [
+    542,
+    542
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 41572,
+   "bytesAfter": 33074
+  },
+  {
+   "file": "images/yokai/360.png",
+   "before": [
+    474,
+    660
+   ],
+   "after": [
+    368,
+    512
+   ],
+   "bytesBefore": 57604,
+   "bytesAfter": 35550
+  },
+  {
+   "file": "images/yokai/362.png",
+   "before": [
+    1000,
+    885
+   ],
+   "after": [
+    512,
+    453
+   ],
+   "bytesBefore": 85850,
+   "bytesAfter": 30608
+  },
+  {
+   "file": "images/yokai/363.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 65382,
+   "bytesAfter": 22188
+  },
+  {
+   "file": "images/yokai/364.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 111246,
+   "bytesAfter": 41122
+  },
+  {
+   "file": "images/yokai/365.png",
+   "before": [
+    572,
+    572
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 52420,
+   "bytesAfter": 37349
+  },
+  {
+   "file": "images/yokai/366.png",
+   "before": [
+    776,
+    520
+   ],
+   "after": [
+    512,
+    343
+   ],
+   "bytesBefore": 69068,
+   "bytesAfter": 32954
+  },
+  {
+   "file": "images/yokai/367.png",
+   "before": [
+    868,
+    948
+   ],
+   "after": [
+    469,
+    512
+   ],
+   "bytesBefore": 108974,
+   "bytesAfter": 34445
+  },
+  {
+   "file": "images/yokai/368.png",
+   "before": [
+    868,
+    948
+   ],
+   "after": [
+    469,
+    512
+   ],
+   "bytesBefore": 107714,
+   "bytesAfter": 32378
+  },
+  {
+   "file": "images/yokai/369.png",
+   "before": [
+    1000,
+    1025
+   ],
+   "after": [
+    500,
+    512
+   ],
+   "bytesBefore": 108682,
+   "bytesAfter": 32429
+  },
+  {
+   "file": "images/yokai/370.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 102124,
+   "bytesAfter": 35032
+  },
+  {
+   "file": "images/yokai/371.png",
+   "before": [
+    664,
+    710
+   ],
+   "after": [
+    479,
+    512
+   ],
+   "bytesBefore": 83590,
+   "bytesAfter": 44507
+  },
+  {
+   "file": "images/yokai/372.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 133668,
+   "bytesAfter": 45715
+  },
+  {
+   "file": "images/yokai/373.png",
+   "before": [
+    618,
+    630
+   ],
+   "after": [
+    502,
+    512
+   ],
+   "bytesBefore": 50264,
+   "bytesAfter": 32990
+  },
+  {
+   "file": "images/yokai/374.png",
+   "before": [
+    618,
+    630
+   ],
+   "after": [
+    502,
+    512
+   ],
+   "bytesBefore": 49180,
+   "bytesAfter": 32014
+  },
+  {
+   "file": "images/yokai/378.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 69170,
+   "bytesAfter": 23503
+  },
+  {
+   "file": "images/yokai/379.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 68766,
+   "bytesAfter": 21449
+  },
+  {
+   "file": "images/yokai/380.png",
+   "before": [
+    712,
+    712
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 52194,
+   "bytesAfter": 25075
+  },
+  {
+   "file": "images/yokai/381.png",
+   "before": [
+    1000,
+    1023
+   ],
+   "after": [
+    500,
+    512
+   ],
+   "bytesBefore": 90164,
+   "bytesAfter": 32523
+  },
+  {
+   "file": "images/yokai/382.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 81262,
+   "bytesAfter": 29087
+  },
+  {
+   "file": "images/yokai/383.png",
+   "before": [
+    923,
+    1010
+   ],
+   "after": [
+    468,
+    512
+   ],
+   "bytesBefore": 99298,
+   "bytesAfter": 29666
+  },
+  {
+   "file": "images/yokai/384.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 98994,
+   "bytesAfter": 33902
+  },
+  {
+   "file": "images/yokai/385.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 72078,
+   "bytesAfter": 23648
+  },
+  {
+   "file": "images/yokai/386.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 97362,
+   "bytesAfter": 30442
+  },
+  {
+   "file": "images/yokai/387.png",
+   "before": [
+    554,
+    646
+   ],
+   "after": [
+    439,
+    512
+   ],
+   "bytesBefore": 32672,
+   "bytesAfter": 19705
+  },
+  {
+   "file": "images/yokai/388.png",
+   "before": [
+    604,
+    756
+   ],
+   "after": [
+    409,
+    512
+   ],
+   "bytesBefore": 63598,
+   "bytesAfter": 32499
+  },
+  {
+   "file": "images/yokai/389.png",
+   "before": [
+    968,
+    1272
+   ],
+   "after": [
+    390,
+    512
+   ],
+   "bytesBefore": 92904,
+   "bytesAfter": 19455
+  },
+  {
+   "file": "images/yokai/390.png",
+   "before": [
+    1000,
+    1030
+   ],
+   "after": [
+    497,
+    512
+   ],
+   "bytesBefore": 102306,
+   "bytesAfter": 27192
+  },
+  {
+   "file": "images/yokai/391.png",
+   "before": [
+    1000,
+    1027
+   ],
+   "after": [
+    499,
+    512
+   ],
+   "bytesBefore": 110496,
+   "bytesAfter": 30154
+  },
+  {
+   "file": "images/yokai/392.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 40302,
+   "bytesAfter": 13394
+  },
+  {
+   "file": "images/yokai/393.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 78856,
+   "bytesAfter": 24378
+  },
+  {
+   "file": "images/yokai/394.png",
+   "before": [
+    1000,
+    1036
+   ],
+   "after": [
+    494,
+    512
+   ],
+   "bytesBefore": 99160,
+   "bytesAfter": 29836
+  },
+  {
+   "file": "images/yokai/395.png",
+   "before": [
+    578,
+    578
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 37512,
+   "bytesAfter": 27814
+  },
+  {
+   "file": "images/yokai/396.png",
+   "before": [
+    1000,
+    1047
+   ],
+   "after": [
+    489,
+    512
+   ],
+   "bytesBefore": 68780,
+   "bytesAfter": 22750
+  },
+  {
+   "file": "images/yokai/397.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 58062,
+   "bytesAfter": 19214
+  },
+  {
+   "file": "images/yokai/398.png",
+   "before": [
+    637,
+    939
+   ],
+   "after": [
+    347,
+    512
+   ],
+   "bytesBefore": 70370,
+   "bytesAfter": 22019
+  },
+  {
+   "file": "images/yokai/399.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 73600,
+   "bytesAfter": 25625
+  },
+  {
+   "file": "images/yokai/400.png",
+   "before": [
+    972,
+    972
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 125422,
+   "bytesAfter": 37982
+  },
+  {
+   "file": "images/yokai/401.png",
+   "before": [
+    1000,
+    1023
+   ],
+   "after": [
+    500,
+    512
+   ],
+   "bytesBefore": 71970,
+   "bytesAfter": 23503
+  },
+  {
+   "file": "images/yokai/402.png",
+   "before": [
+    1000,
+    918
+   ],
+   "after": [
+    512,
+    470
+   ],
+   "bytesBefore": 75648,
+   "bytesAfter": 23762
+  },
+  {
+   "file": "images/yokai/403.png",
+   "before": [
+    1000,
+    908
+   ],
+   "after": [
+    512,
+    465
+   ],
+   "bytesBefore": 75794,
+   "bytesAfter": 22615
+  },
+  {
+   "file": "images/yokai/404.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 59308,
+   "bytesAfter": 21134
+  },
+  {
+   "file": "images/yokai/406.png",
+   "before": [
+    438,
+    766
+   ],
+   "after": [
+    293,
+    512
+   ],
+   "bytesBefore": 55750,
+   "bytesAfter": 27658
+  },
+  {
+   "file": "images/yokai/407.png",
+   "before": [
+    550,
+    598
+   ],
+   "after": [
+    471,
+    512
+   ],
+   "bytesBefore": 70206,
+   "bytesAfter": 43546
+  },
+  {
+   "file": "images/yokai/408.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 95982,
+   "bytesAfter": 33252
+  },
+  {
+   "file": "images/yokai/409.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 54478,
+   "bytesAfter": 19814
+  },
+  {
+   "file": "images/yokai/411.png",
+   "before": [
+    398,
+    596
+   ],
+   "after": [
+    342,
+    512
+   ],
+   "bytesBefore": 48794,
+   "bytesAfter": 32727
+  },
+  {
+   "file": "images/yokai/412.png",
+   "before": [
+    524,
+    688
+   ],
+   "after": [
+    390,
+    512
+   ],
+   "bytesBefore": 43758,
+   "bytesAfter": 26441
+  },
+  {
+   "file": "images/yokai/413.png",
+   "before": [
+    746,
+    704
+   ],
+   "after": [
+    512,
+    483
+   ],
+   "bytesBefore": 44638,
+   "bytesAfter": 24214
+  },
+  {
+   "file": "images/yokai/414.png",
+   "before": [
+    530,
+    600
+   ],
+   "after": [
+    452,
+    512
+   ],
+   "bytesBefore": 43152,
+   "bytesAfter": 31573
+  },
+  {
+   "file": "images/yokai/416.png",
+   "before": [
+    1000,
+    1030
+   ],
+   "after": [
+    497,
+    512
+   ],
+   "bytesBefore": 89470,
+   "bytesAfter": 30911
+  },
+  {
+   "file": "images/yokai/417.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 79228,
+   "bytesAfter": 29790
+  },
+  {
+   "file": "images/yokai/418.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 89084,
+   "bytesAfter": 28327
+  },
+  {
+   "file": "images/yokai/419.png",
+   "before": [
+    961,
+    961
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 105038,
+   "bytesAfter": 34587
+  },
+  {
+   "file": "images/yokai/420.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 90338,
+   "bytesAfter": 32749
+  },
+  {
+   "file": "images/yokai/421.png",
+   "before": [
+    392,
+    680
+   ],
+   "after": [
+    295,
+    512
+   ],
+   "bytesBefore": 50454,
+   "bytesAfter": 30881
+  },
+  {
+   "file": "images/yokai/423.png",
+   "before": [
+    967,
+    1118
+   ],
+   "after": [
+    443,
+    512
+   ],
+   "bytesBefore": 109654,
+   "bytesAfter": 31444
+  },
+  {
+   "file": "images/yokai/428.png",
+   "before": [
+    322,
+    644
+   ],
+   "after": [
+    256,
+    512
+   ],
+   "bytesBefore": 136882,
+   "bytesAfter": 26824
+  },
+  {
+   "file": "images/yokai/429.png",
+   "before": [
+    446,
+    580
+   ],
+   "after": [
+    394,
+    512
+   ],
+   "bytesBefore": 63464,
+   "bytesAfter": 55186
+  },
+  {
+   "file": "images/yokai/430.png",
+   "before": [
+    788,
+    530
+   ],
+   "after": [
+    512,
+    344
+   ],
+   "bytesBefore": 74676,
+   "bytesAfter": 33040
+  },
+  {
+   "file": "images/yokai/431.png",
+   "before": [
+    1000,
+    827
+   ],
+   "after": [
+    512,
+    423
+   ],
+   "bytesBefore": 113916,
+   "bytesAfter": 34734
+  },
+  {
+   "file": "images/yokai/432.png",
+   "before": [
+    947,
+    783
+   ],
+   "after": [
+    512,
+    423
+   ],
+   "bytesBefore": 79068,
+   "bytesAfter": 30857
+  },
+  {
+   "file": "images/yokai/433.png",
+   "before": [
+    1000,
+    689
+   ],
+   "after": [
+    512,
+    353
+   ],
+   "bytesBefore": 136960,
+   "bytesAfter": 44500
+  },
+  {
+   "file": "images/yokai/434.png",
+   "before": [
+    640,
+    947
+   ],
+   "after": [
+    346,
+    512
+   ],
+   "bytesBefore": 60324,
+   "bytesAfter": 20204
+  },
+  {
+   "file": "images/yokai/435.png",
+   "before": [
+    1000,
+    979
+   ],
+   "after": [
+    512,
+    501
+   ],
+   "bytesBefore": 119288,
+   "bytesAfter": 37089
+  },
+  {
+   "file": "images/yokai/436.png",
+   "before": [
+    1000,
+    943
+   ],
+   "after": [
+    512,
+    483
+   ],
+   "bytesBefore": 107286,
+   "bytesAfter": 30553
+  },
+  {
+   "file": "images/yokai/437.png",
+   "before": [
+    560,
+    1016
+   ],
+   "after": [
+    282,
+    512
+   ],
+   "bytesBefore": 62842,
+   "bytesAfter": 18569
+  },
+  {
+   "file": "images/yokai/438.png",
+   "before": [
+    560,
+    1016
+   ],
+   "after": [
+    282,
+    512
+   ],
+   "bytesBefore": 73848,
+   "bytesAfter": 23327
+  },
+  {
+   "file": "images/yokai/439.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 81404,
+   "bytesAfter": 26934
+  },
+  {
+   "file": "images/yokai/440.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 79468,
+   "bytesAfter": 26252
+  },
+  {
+   "file": "images/yokai/441.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 76438,
+   "bytesAfter": 22454
+  },
+  {
+   "file": "images/yokai/442.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 95852,
+   "bytesAfter": 32287
+  },
+  {
+   "file": "images/yokai/443.png",
+   "before": [
+    666,
+    848
+   ],
+   "after": [
+    402,
+    512
+   ],
+   "bytesBefore": 63050,
+   "bytesAfter": 30967
+  },
+  {
+   "file": "images/yokai/444.png",
+   "before": [
+    664,
+    846
+   ],
+   "after": [
+    402,
+    512
+   ],
+   "bytesBefore": 57596,
+   "bytesAfter": 26731
+  },
+  {
+   "file": "images/yokai/445.png",
+   "before": [
+    708,
+    596
+   ],
+   "after": [
+    512,
+    431
+   ],
+   "bytesBefore": 60760,
+   "bytesAfter": 31053
+  },
+  {
+   "file": "images/yokai/450.png",
+   "before": [
+    939,
+    943
+   ],
+   "after": [
+    510,
+    512
+   ],
+   "bytesBefore": 65368,
+   "bytesAfter": 21613
+  },
+  {
+   "file": "images/yokai/451.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 63168,
+   "bytesAfter": 19912
+  },
+  {
+   "file": "images/yokai/452.png",
+   "before": [
+    890,
+    919
+   ],
+   "after": [
+    496,
+    512
+   ],
+   "bytesBefore": 51992,
+   "bytesAfter": 18672
+  },
+  {
+   "file": "images/yokai/453.png",
+   "before": [
+    676,
+    490
+   ],
+   "after": [
+    512,
+    371
+   ],
+   "bytesBefore": 39150,
+   "bytesAfter": 20429
+  },
+  {
+   "file": "images/yokai/454.png",
+   "before": [
+    1000,
+    1085
+   ],
+   "after": [
+    472,
+    512
+   ],
+   "bytesBefore": 52658,
+   "bytesAfter": 18915
+  },
+  {
+   "file": "images/yokai/455.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 67148,
+   "bytesAfter": 21515
+  },
+  {
+   "file": "images/yokai/456.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 42856,
+   "bytesAfter": 14985
+  },
+  {
+   "file": "images/yokai/457.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 62576,
+   "bytesAfter": 20514
+  },
+  {
+   "file": "images/yokai/458.png",
+   "before": [
+    718,
+    720
+   ],
+   "after": [
+    511,
+    512
+   ],
+   "bytesBefore": 56894,
+   "bytesAfter": 30116
+  },
+  {
+   "file": "images/yokai/459.png",
+   "before": [
+    945,
+    772
+   ],
+   "after": [
+    512,
+    418
+   ],
+   "bytesBefore": 89484,
+   "bytesAfter": 30027
+  },
+  {
+   "file": "images/yokai/460.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 84136,
+   "bytesAfter": 29966
+  },
+  {
+   "file": "images/yokai/461.png",
+   "before": [
+    1000,
+    1404
+   ],
+   "after": [
+    365,
+    512
+   ],
+   "bytesBefore": 141924,
+   "bytesAfter": 32685
+  },
+  {
+   "file": "images/yokai/462.png",
+   "before": [
+    1000,
+    637
+   ],
+   "after": [
+    512,
+    326
+   ],
+   "bytesBefore": 53864,
+   "bytesAfter": 20461
+  },
+  {
+   "file": "images/yokai/463.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 59378,
+   "bytesAfter": 21456
+  },
+  {
+   "file": "images/yokai/464.png",
+   "before": [
+    1000,
+    638
+   ],
+   "after": [
+    512,
+    327
+   ],
+   "bytesBefore": 53620,
+   "bytesAfter": 17761
+  },
+  {
+   "file": "images/yokai/465.png",
+   "before": [
+    1000,
+    946
+   ],
+   "after": [
+    512,
+    484
+   ],
+   "bytesBefore": 63650,
+   "bytesAfter": 22468
+  },
+  {
+   "file": "images/yokai/466.png",
+   "before": [
+    818,
+    648
+   ],
+   "after": [
+    512,
+    406
+   ],
+   "bytesBefore": 67604,
+   "bytesAfter": 30127
+  },
+  {
+   "file": "images/yokai/467.png",
+   "before": [
+    818,
+    648
+   ],
+   "after": [
+    512,
+    406
+   ],
+   "bytesBefore": 69400,
+   "bytesAfter": 29544
+  },
+  {
+   "file": "images/yokai/468.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 44798,
+   "bytesAfter": 13215
+  },
+  {
+   "file": "images/yokai/469.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 48516,
+   "bytesAfter": 20985
+  },
+  {
+   "file": "images/yokai/472.png",
+   "before": [
+    916,
+    760
+   ],
+   "after": [
+    512,
+    425
+   ],
+   "bytesBefore": 85646,
+   "bytesAfter": 34938
+  },
+  {
+   "file": "images/yokai/473.png",
+   "before": [
+    1000,
+    1062
+   ],
+   "after": [
+    482,
+    512
+   ],
+   "bytesBefore": 94880,
+   "bytesAfter": 29110
+  },
+  {
+   "file": "images/yokai/474.png",
+   "before": [
+    498,
+    604
+   ],
+   "after": [
+    422,
+    512
+   ],
+   "bytesBefore": 38150,
+   "bytesAfter": 24525
+  },
+  {
+   "file": "images/yokai/475.png",
+   "before": [
+    474,
+    580
+   ],
+   "after": [
+    418,
+    512
+   ],
+   "bytesBefore": 37712,
+   "bytesAfter": 20671
+  },
+  {
+   "file": "images/yokai/476.png",
+   "before": [
+    1000,
+    1003
+   ],
+   "after": [
+    510,
+    512
+   ],
+   "bytesBefore": 89384,
+   "bytesAfter": 30970
+  },
+  {
+   "file": "images/yokai/477.png",
+   "before": [
+    1000,
+    1003
+   ],
+   "after": [
+    510,
+    512
+   ],
+   "bytesBefore": 89334,
+   "bytesAfter": 32925
+  },
+  {
+   "file": "images/yokai/478.png",
+   "before": [
+    1000,
+    522
+   ],
+   "after": [
+    512,
+    267
+   ],
+   "bytesBefore": 53178,
+   "bytesAfter": 18460
+  },
+  {
+   "file": "images/yokai/479.png",
+   "before": [
+    788,
+    412
+   ],
+   "after": [
+    512,
+    268
+   ],
+   "bytesBefore": 39934,
+   "bytesAfter": 16384
+  },
+  {
+   "file": "images/yokai/480.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 65864,
+   "bytesAfter": 26277
+  },
+  {
+   "file": "images/yokai/481.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 85420,
+   "bytesAfter": 27486
+  },
+  {
+   "file": "images/yokai/482.png",
+   "before": [
+    1000,
+    1068
+   ],
+   "after": [
+    479,
+    512
+   ],
+   "bytesBefore": 140410,
+   "bytesAfter": 48237
+  },
+  {
+   "file": "images/yokai/483.png",
+   "before": [
+    713,
+    794
+   ],
+   "after": [
+    460,
+    512
+   ],
+   "bytesBefore": 83368,
+   "bytesAfter": 32437
+  },
+  {
+   "file": "images/yokai/484.png",
+   "before": [
+    1000,
+    797
+   ],
+   "after": [
+    512,
+    408
+   ],
+   "bytesBefore": 89202,
+   "bytesAfter": 28679
+  },
+  {
+   "file": "images/yokai/485.png",
+   "before": [
+    626,
+    498
+   ],
+   "after": [
+    512,
+    407
+   ],
+   "bytesBefore": 41978,
+   "bytesAfter": 28587
+  },
+  {
+   "file": "images/yokai/488.png",
+   "before": [
+    654,
+    578
+   ],
+   "after": [
+    512,
+    453
+   ],
+   "bytesBefore": 40608,
+   "bytesAfter": 23945
+  },
+  {
+   "file": "images/yokai/489.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 76676,
+   "bytesAfter": 24100
+  },
+  {
+   "file": "images/yokai/490.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 72482,
+   "bytesAfter": 24579
+  },
+  {
+   "file": "images/yokai/491.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 46822,
+   "bytesAfter": 16884
+  },
+  {
+   "file": "images/yokai/492.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 83396,
+   "bytesAfter": 29468
+  },
+  {
+   "file": "images/yokai/494.png",
+   "before": [
+    458,
+    598
+   ],
+   "after": [
+    392,
+    512
+   ],
+   "bytesBefore": 35120,
+   "bytesAfter": 20859
+  },
+  {
+   "file": "images/yokai/495.png",
+   "before": [
+    502,
+    700
+   ],
+   "after": [
+    367,
+    512
+   ],
+   "bytesBefore": 35278,
+   "bytesAfter": 22717
+  },
+  {
+   "file": "images/yokai/496.png",
+   "before": [
+    422,
+    628
+   ],
+   "after": [
+    344,
+    512
+   ],
+   "bytesBefore": 29446,
+   "bytesAfter": 19125
+  },
+  {
+   "file": "images/yokai/497.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 75944,
+   "bytesAfter": 28858
+  },
+  {
+   "file": "images/yokai/498.png",
+   "before": [
+    1000,
+    1013
+   ],
+   "after": [
+    505,
+    512
+   ],
+   "bytesBefore": 116360,
+   "bytesAfter": 35072
+  },
+  {
+   "file": "images/yokai/499.png",
+   "before": [
+    566,
+    752
+   ],
+   "after": [
+    385,
+    512
+   ],
+   "bytesBefore": 63258,
+   "bytesAfter": 34962
+  },
+  {
+   "file": "images/yokai/500.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 107920,
+   "bytesAfter": 38992
+  },
+  {
+   "file": "images/yokai/501.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 53008,
+   "bytesAfter": 17746
+  },
+  {
+   "file": "images/yokai/502.png",
+   "before": [
+    820,
+    776
+   ],
+   "after": [
+    512,
+    485
+   ],
+   "bytesBefore": 75372,
+   "bytesAfter": 31545
+  },
+  {
+   "file": "images/yokai/503.png",
+   "before": [
+    840,
+    400
+   ],
+   "after": [
+    512,
+    244
+   ],
+   "bytesBefore": 51884,
+   "bytesAfter": 21773
+  },
+  {
+   "file": "images/yokai/504.png",
+   "before": [
+    420,
+    648
+   ],
+   "after": [
+    332,
+    512
+   ],
+   "bytesBefore": 38216,
+   "bytesAfter": 23982
+  },
+  {
+   "file": "images/yokai/505.png",
+   "before": [
+    420,
+    648
+   ],
+   "after": [
+    332,
+    512
+   ],
+   "bytesBefore": 37960,
+   "bytesAfter": 24534
+  },
+  {
+   "file": "images/yokai/506.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 82470,
+   "bytesAfter": 29438
+  },
+  {
+   "file": "images/yokai/507.png",
+   "before": [
+    492,
+    858
+   ],
+   "after": [
+    294,
+    512
+   ],
+   "bytesBefore": 68804,
+   "bytesAfter": 31394
+  },
+  {
+   "file": "images/yokai/508.png",
+   "before": [
+    606,
+    1092
+   ],
+   "after": [
+    284,
+    512
+   ],
+   "bytesBefore": 74452,
+   "bytesAfter": 27857
+  },
+  {
+   "file": "images/yokai/509.png",
+   "before": [
+    602,
+    1086
+   ],
+   "after": [
+    284,
+    512
+   ],
+   "bytesBefore": 81386,
+   "bytesAfter": 27969
+  },
+  {
+   "file": "images/yokai/510.png",
+   "before": [
+    622,
+    938
+   ],
+   "after": [
+    340,
+    512
+   ],
+   "bytesBefore": 58470,
+   "bytesAfter": 20389
+  },
+  {
+   "file": "images/yokai/511.png",
+   "before": [
+    916,
+    982
+   ],
+   "after": [
+    478,
+    512
+   ],
+   "bytesBefore": 71686,
+   "bytesAfter": 24900
+  },
+  {
+   "file": "images/yokai/512.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 59146,
+   "bytesAfter": 21372
+  },
+  {
+   "file": "images/yokai/514.png",
+   "before": [
+    360,
+    600
+   ],
+   "after": [
+    307,
+    512
+   ],
+   "bytesBefore": 26000,
+   "bytesAfter": 17645
+  },
+  {
+   "file": "images/yokai/515.png",
+   "before": [
+    554,
+    798
+   ],
+   "after": [
+    355,
+    512
+   ],
+   "bytesBefore": 48642,
+   "bytesAfter": 23449
+  },
+  {
+   "file": "images/yokai/516.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 68884,
+   "bytesAfter": 23906
+  },
+  {
+   "file": "images/yokai/517.png",
+   "before": [
+    486,
+    560
+   ],
+   "after": [
+    444,
+    512
+   ],
+   "bytesBefore": 38150,
+   "bytesAfter": 28680
+  },
+  {
+   "file": "images/yokai/518.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 60292,
+   "bytesAfter": 21502
+  },
+  {
+   "file": "images/yokai/519.png",
+   "before": [
+    560,
+    560
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 27050,
+   "bytesAfter": 19300
+  },
+  {
+   "file": "images/yokai/520.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 62064,
+   "bytesAfter": 20030
+  },
+  {
+   "file": "images/yokai/521.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 94704,
+   "bytesAfter": 32204
+  },
+  {
+   "file": "images/yokai/522.png",
+   "before": [
+    430,
+    644
+   ],
+   "after": [
+    342,
+    512
+   ],
+   "bytesBefore": 45386,
+   "bytesAfter": 28364
+  },
+  {
+   "file": "images/yokai/525.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 66346,
+   "bytesAfter": 21950
+  },
+  {
+   "file": "images/yokai/526.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 67538,
+   "bytesAfter": 25343
+  },
+  {
+   "file": "images/yokai/527.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 65780,
+   "bytesAfter": 21966
+  },
+  {
+   "file": "images/yokai/528.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 80628,
+   "bytesAfter": 28265
+  },
+  {
+   "file": "images/yokai/529.png",
+   "before": [
+    929,
+    923
+   ],
+   "after": [
+    512,
+    509
+   ],
+   "bytesBefore": 142198,
+   "bytesAfter": 49755
+  },
+  {
+   "file": "images/yokai/530.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 81672,
+   "bytesAfter": 26655
+  },
+  {
+   "file": "images/yokai/531.png",
+   "before": [
+    1000,
+    1042
+   ],
+   "after": [
+    491,
+    512
+   ],
+   "bytesBefore": 95922,
+   "bytesAfter": 28483
+  },
+  {
+   "file": "images/yokai/532.png",
+   "before": [
+    618,
+    945
+   ],
+   "after": [
+    335,
+    512
+   ],
+   "bytesBefore": 79900,
+   "bytesAfter": 26387
+  },
+  {
+   "file": "images/yokai/533.png",
+   "before": [
+    1000,
+    888
+   ],
+   "after": [
+    512,
+    455
+   ],
+   "bytesBefore": 49806,
+   "bytesAfter": 20354
+  },
+  {
+   "file": "images/yokai/534.png",
+   "before": [
+    1000,
+    886
+   ],
+   "after": [
+    512,
+    454
+   ],
+   "bytesBefore": 91976,
+   "bytesAfter": 32925
+  },
+  {
+   "file": "images/yokai/535.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 80198,
+   "bytesAfter": 25012
+  },
+  {
+   "file": "images/yokai/536.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 99298,
+   "bytesAfter": 31370
+  },
+  {
+   "file": "images/yokai/537.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 74496,
+   "bytesAfter": 25229
+  },
+  {
+   "file": "images/yokai/538.png",
+   "before": [
+    700,
+    724
+   ],
+   "after": [
+    495,
+    512
+   ],
+   "bytesBefore": 72738,
+   "bytesAfter": 42347
+  },
+  {
+   "file": "images/yokai/539.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 125974,
+   "bytesAfter": 42090
+  },
+  {
+   "file": "images/yokai/540.png",
+   "before": [
+    596,
+    612
+   ],
+   "after": [
+    499,
+    512
+   ],
+   "bytesBefore": 51414,
+   "bytesAfter": 33121
+  },
+  {
+   "file": "images/yokai/541.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 132246,
+   "bytesAfter": 42782
+  },
+  {
+   "file": "images/yokai/542.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 127428,
+   "bytesAfter": 41951
+  },
+  {
+   "file": "images/yokai/543.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 63626,
+   "bytesAfter": 21815
+  },
+  {
+   "file": "images/yokai/544.png",
+   "before": [
+    578,
+    578
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 45844,
+   "bytesAfter": 31448
+  },
+  {
+   "file": "images/yokai/545.png",
+   "before": [
+    578,
+    580
+   ],
+   "after": [
+    510,
+    512
+   ],
+   "bytesBefore": 46744,
+   "bytesAfter": 33725
+  },
+  {
+   "file": "images/yokai/546.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 74554,
+   "bytesAfter": 25378
+  },
+  {
+   "file": "images/yokai/547.png",
+   "before": [
+    688,
+    698
+   ],
+   "after": [
+    505,
+    512
+   ],
+   "bytesBefore": 37664,
+   "bytesAfter": 15337
+  },
+  {
+   "file": "images/yokai/548.png",
+   "before": [
+    410,
+    574
+   ],
+   "after": [
+    366,
+    512
+   ],
+   "bytesBefore": 25578,
+   "bytesAfter": 16106
+  },
+  {
+   "file": "images/yokai/549.png",
+   "before": [
+    620,
+    688
+   ],
+   "after": [
+    461,
+    512
+   ],
+   "bytesBefore": 44472,
+   "bytesAfter": 26276
+  },
+  {
+   "file": "images/yokai/551.png",
+   "before": [
+    520,
+    618
+   ],
+   "after": [
+    431,
+    512
+   ],
+   "bytesBefore": 42620,
+   "bytesAfter": 31681
+  },
+  {
+   "file": "images/yokai/552.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 26722,
+   "bytesAfter": 8781
+  },
+  {
+   "file": "images/yokai/553.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 26544,
+   "bytesAfter": 8903
+  },
+  {
+   "file": "images/yokai/554.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 89034,
+   "bytesAfter": 30058
+  },
+  {
+   "file": "images/yokai/555.png",
+   "before": [
+    1000,
+    1028
+   ],
+   "after": [
+    498,
+    512
+   ],
+   "bytesBefore": 103398,
+   "bytesAfter": 31668
+  },
+  {
+   "file": "images/yokai/556.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 66318,
+   "bytesAfter": 22040
+  },
+  {
+   "file": "images/yokai/557.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 64392,
+   "bytesAfter": 22952
+  },
+  {
+   "file": "images/yokai/558.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 86396,
+   "bytesAfter": 25985
+  },
+  {
+   "file": "images/yokai/559.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 85830,
+   "bytesAfter": 26297
+  },
+  {
+   "file": "images/yokai/560.png",
+   "before": [
+    502,
+    628
+   ],
+   "after": [
+    409,
+    512
+   ],
+   "bytesBefore": 43206,
+   "bytesAfter": 31212
+  },
+  {
+   "file": "images/yokai/561.png",
+   "before": [
+    414,
+    662
+   ],
+   "after": [
+    320,
+    512
+   ],
+   "bytesBefore": 51008,
+   "bytesAfter": 25994
+  },
+  {
+   "file": "images/yokai/565.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 81434,
+   "bytesAfter": 26303
+  },
+  {
+   "file": "images/yokai/566.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 85018,
+   "bytesAfter": 28526
+  },
+  {
+   "file": "images/yokai/567.png",
+   "before": [
+    1000,
+    1019
+   ],
+   "after": [
+    502,
+    512
+   ],
+   "bytesBefore": 108334,
+   "bytesAfter": 32509
+  },
+  {
+   "file": "images/yokai/568.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 92038,
+   "bytesAfter": 31913
+  },
+  {
+   "file": "images/yokai/569.png",
+   "before": [
+    552,
+    618
+   ],
+   "after": [
+    457,
+    512
+   ],
+   "bytesBefore": 65684,
+   "bytesAfter": 34373
+  },
+  {
+   "file": "images/yokai/570.png",
+   "before": [
+    684,
+    862
+   ],
+   "after": [
+    406,
+    512
+   ],
+   "bytesBefore": 67590,
+   "bytesAfter": 28240
+  },
+  {
+   "file": "images/yokai/571.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 72860,
+   "bytesAfter": 26339
+  },
+  {
+   "file": "images/yokai/572.png",
+   "before": [
+    496,
+    586
+   ],
+   "after": [
+    433,
+    512
+   ],
+   "bytesBefore": 39178,
+   "bytesAfter": 26185
+  },
+  {
+   "file": "images/yokai/574.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 85196,
+   "bytesAfter": 29857
+  },
+  {
+   "file": "images/yokai/576.png",
+   "before": [
+    376,
+    834
+   ],
+   "after": [
+    231,
+    512
+   ],
+   "bytesBefore": 39386,
+   "bytesAfter": 17955
+  },
+  {
+   "file": "images/yokai/577.png",
+   "before": [
+    482,
+    704
+   ],
+   "after": [
+    351,
+    512
+   ],
+   "bytesBefore": 53646,
+   "bytesAfter": 27959
+  },
+  {
+   "file": "images/yokai/578.png",
+   "before": [
+    412,
+    870
+   ],
+   "after": [
+    242,
+    512
+   ],
+   "bytesBefore": 49486,
+   "bytesAfter": 20367
+  },
+  {
+   "file": "images/yokai/579.png",
+   "before": [
+    488,
+    992
+   ],
+   "after": [
+    252,
+    512
+   ],
+   "bytesBefore": 57786,
+   "bytesAfter": 19818
+  },
+  {
+   "file": "images/yokai/580.png",
+   "before": [
+    552,
+    648
+   ],
+   "after": [
+    436,
+    512
+   ],
+   "bytesBefore": 46540,
+   "bytesAfter": 26794
+  },
+  {
+   "file": "images/yokai/581.png",
+   "before": [
+    688,
+    496
+   ],
+   "after": [
+    512,
+    369
+   ],
+   "bytesBefore": 39418,
+   "bytesAfter": 19886
+  },
+  {
+   "file": "images/yokai/582.png",
+   "before": [
+    474,
+    698
+   ],
+   "after": [
+    348,
+    512
+   ],
+   "bytesBefore": 49544,
+   "bytesAfter": 24937
+  },
+  {
+   "file": "images/yokai/583.png",
+   "before": [
+    484,
+    550
+   ],
+   "after": [
+    451,
+    512
+   ],
+   "bytesBefore": 41998,
+   "bytesAfter": 27315
+  },
+  {
+   "file": "images/yokai/584.png",
+   "before": [
+    482,
+    714
+   ],
+   "after": [
+    346,
+    512
+   ],
+   "bytesBefore": 35870,
+   "bytesAfter": 17631
+  },
+  {
+   "file": "images/yokai/587.png",
+   "before": [
+    300,
+    522
+   ],
+   "after": [
+    294,
+    512
+   ],
+   "bytesBefore": 17704,
+   "bytesAfter": 13248
+  },
+  {
+   "file": "images/yokai/588.png",
+   "before": [
+    596,
+    612
+   ],
+   "after": [
+    499,
+    512
+   ],
+   "bytesBefore": 50260,
+   "bytesAfter": 31996
+  },
+  {
+   "file": "images/yokai/589.png",
+   "before": [
+    442,
+    630
+   ],
+   "after": [
+    359,
+    512
+   ],
+   "bytesBefore": 40820,
+   "bytesAfter": 24794
+  },
+  {
+   "file": "images/yokai/591.png",
+   "before": [
+    380,
+    576
+   ],
+   "after": [
+    338,
+    512
+   ],
+   "bytesBefore": 41992,
+   "bytesAfter": 32867
+  },
+  {
+   "file": "images/yokai/592.png",
+   "before": [
+    468,
+    586
+   ],
+   "after": [
+    409,
+    512
+   ],
+   "bytesBefore": 49260,
+   "bytesAfter": 36584
+  },
+  {
+   "file": "images/yokai/593.png",
+   "before": [
+    480,
+    584
+   ],
+   "after": [
+    421,
+    512
+   ],
+   "bytesBefore": 41132,
+   "bytesAfter": 30947
+  },
+  {
+   "file": "images/yokai/594.png",
+   "before": [
+    506,
+    582
+   ],
+   "after": [
+    445,
+    512
+   ],
+   "bytesBefore": 52150,
+   "bytesAfter": 33600
+  },
+  {
+   "file": "images/yokai/595.png",
+   "before": [
+    562,
+    518
+   ],
+   "after": [
+    512,
+    472
+   ],
+   "bytesBefore": 37870,
+   "bytesAfter": 27449
+  },
+  {
+   "file": "images/yokai/596.png",
+   "before": [
+    464,
+    706
+   ],
+   "after": [
+    336,
+    512
+   ],
+   "bytesBefore": 70932,
+   "bytesAfter": 42965
+  },
+  {
+   "file": "images/yokai/597.png",
+   "before": [
+    646,
+    726
+   ],
+   "after": [
+    456,
+    512
+   ],
+   "bytesBefore": 68104,
+   "bytesAfter": 37881
+  },
+  {
+   "file": "images/yokai/598.png",
+   "before": [
+    590,
+    618
+   ],
+   "after": [
+    489,
+    512
+   ],
+   "bytesBefore": 55154,
+   "bytesAfter": 43331
+  },
+  {
+   "file": "images/yokai/599.png",
+   "before": [
+    666,
+    568
+   ],
+   "after": [
+    512,
+    437
+   ],
+   "bytesBefore": 55702,
+   "bytesAfter": 33133
+  },
+  {
+   "file": "images/yokai/600.png",
+   "before": [
+    496,
+    788
+   ],
+   "after": [
+    322,
+    512
+   ],
+   "bytesBefore": 61286,
+   "bytesAfter": 37360
+  },
+  {
+   "file": "images/yokai/601.png",
+   "before": [
+    388,
+    630
+   ],
+   "after": [
+    315,
+    512
+   ],
+   "bytesBefore": 37242,
+   "bytesAfter": 28737
+  },
+  {
+   "file": "images/yokai/602.png",
+   "before": [
+    520,
+    602
+   ],
+   "after": [
+    442,
+    512
+   ],
+   "bytesBefore": 38598,
+   "bytesAfter": 28658
+  },
+  {
+   "file": "images/yokai/603.png",
+   "before": [
+    588,
+    720
+   ],
+   "after": [
+    418,
+    512
+   ],
+   "bytesBefore": 51402,
+   "bytesAfter": 30100
+  },
+  {
+   "file": "images/yokai/604.png",
+   "before": [
+    514,
+    502
+   ],
+   "after": [
+    512,
+    500
+   ],
+   "bytesBefore": 41932,
+   "bytesAfter": 33781
+  },
+  {
+   "file": "images/yokai/605.png",
+   "before": [
+    496,
+    584
+   ],
+   "after": [
+    435,
+    512
+   ],
+   "bytesBefore": 45118,
+   "bytesAfter": 32424
+  },
+  {
+   "file": "images/yokai/606.png",
+   "before": [
+    950,
+    890
+   ],
+   "after": [
+    512,
+    480
+   ],
+   "bytesBefore": 107664,
+   "bytesAfter": 38297
+  },
+  {
+   "file": "images/yokai/607.png",
+   "before": [
+    718,
+    746
+   ],
+   "after": [
+    493,
+    512
+   ],
+   "bytesBefore": 70024,
+   "bytesAfter": 37646
+  },
+  {
+   "file": "images/yokai/608.png",
+   "before": [
+    558,
+    558
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 59514,
+   "bytesAfter": 42581
+  },
+  {
+   "file": "images/yokai/609.png",
+   "before": [
+    662,
+    662
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 55154,
+   "bytesAfter": 31212
+  },
+  {
+   "file": "images/yokai/610.png",
+   "before": [
+    918,
+    918
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 106646,
+   "bytesAfter": 35095
+  },
+  {
+   "file": "images/yokai/611.png",
+   "before": [
+    845,
+    880
+   ],
+   "after": [
+    492,
+    512
+   ],
+   "bytesBefore": 70528,
+   "bytesAfter": 24887
+  },
+  {
+   "file": "images/yokai/612.png",
+   "before": [
+    658,
+    658
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 57122,
+   "bytesAfter": 36546
+  },
+  {
+   "file": "images/yokai/613.png",
+   "before": [
+    558,
+    604
+   ],
+   "after": [
+    473,
+    512
+   ],
+   "bytesBefore": 42938,
+   "bytesAfter": 27311
+  },
+  {
+   "file": "images/yokai/614.png",
+   "before": [
+    544,
+    544
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 49820,
+   "bytesAfter": 33557
+  },
+  {
+   "file": "images/yokai/615.png",
+   "before": [
+    600,
+    538
+   ],
+   "after": [
+    512,
+    459
+   ],
+   "bytesBefore": 53754,
+   "bytesAfter": 36430
+  },
+  {
+   "file": "images/yokai/616.png",
+   "before": [
+    558,
+    562
+   ],
+   "after": [
+    508,
+    512
+   ],
+   "bytesBefore": 39750,
+   "bytesAfter": 30360
+  },
+  {
+   "file": "images/yokai/617.png",
+   "before": [
+    494,
+    674
+   ],
+   "after": [
+    375,
+    512
+   ],
+   "bytesBefore": 52364,
+   "bytesAfter": 35373
+  },
+  {
+   "file": "images/yokai/618.png",
+   "before": [
+    520,
+    752
+   ],
+   "after": [
+    354,
+    512
+   ],
+   "bytesBefore": 68080,
+   "bytesAfter": 34232
+  },
+  {
+   "file": "images/yokai/622.png",
+   "before": [
+    452,
+    570
+   ],
+   "after": [
+    406,
+    512
+   ],
+   "bytesBefore": 55330,
+   "bytesAfter": 48572
+  },
+  {
+   "file": "images/yokai/623.png",
+   "before": [
+    548,
+    522
+   ],
+   "after": [
+    512,
+    488
+   ],
+   "bytesBefore": 44276,
+   "bytesAfter": 34446
+  },
+  {
+   "file": "images/yokai/624.png",
+   "before": [
+    616,
+    452
+   ],
+   "after": [
+    512,
+    376
+   ],
+   "bytesBefore": 51760,
+   "bytesAfter": 30372
+  },
+  {
+   "file": "images/yokai/625.png",
+   "before": [
+    598,
+    668
+   ],
+   "after": [
+    458,
+    512
+   ],
+   "bytesBefore": 47884,
+   "bytesAfter": 26191
+  },
+  {
+   "file": "images/yokai/626.png",
+   "before": [
+    600,
+    844
+   ],
+   "after": [
+    364,
+    512
+   ],
+   "bytesBefore": 78476,
+   "bytesAfter": 35905
+  },
+  {
+   "file": "images/yokai/627.png",
+   "before": [
+    878,
+    1140
+   ],
+   "after": [
+    394,
+    512
+   ],
+   "bytesBefore": 122644,
+   "bytesAfter": 33873
+  },
+  {
+   "file": "images/yokai/628.png",
+   "before": [
+    866,
+    934
+   ],
+   "after": [
+    475,
+    512
+   ],
+   "bytesBefore": 188124,
+   "bytesAfter": 65534
+  },
+  {
+   "file": "images/yokai/629.png",
+   "before": [
+    736,
+    756
+   ],
+   "after": [
+    498,
+    512
+   ],
+   "bytesBefore": 66570,
+   "bytesAfter": 45384
+  },
+  {
+   "file": "images/yokai/630.png",
+   "before": [
+    480,
+    820
+   ],
+   "after": [
+    300,
+    512
+   ],
+   "bytesBefore": 63446,
+   "bytesAfter": 25446
+  },
+  {
+   "file": "images/yokai/632.png",
+   "before": [
+    528,
+    522
+   ],
+   "after": [
+    512,
+    506
+   ],
+   "bytesBefore": 33122,
+   "bytesAfter": 28664
+  },
+  {
+   "file": "images/yokai/633.png",
+   "before": [
+    490,
+    524
+   ],
+   "after": [
+    479,
+    512
+   ],
+   "bytesBefore": 24564,
+   "bytesAfter": 19155
+  },
+  {
+   "file": "images/yokai/636.png",
+   "before": [
+    408,
+    530
+   ],
+   "after": [
+    394,
+    512
+   ],
+   "bytesBefore": 39706,
+   "bytesAfter": 36435
+  },
+  {
+   "file": "images/yokai/637.png",
+   "before": [
+    498,
+    664
+   ],
+   "after": [
+    384,
+    512
+   ],
+   "bytesBefore": 51602,
+   "bytesAfter": 31373
+  },
+  {
+   "file": "images/yokai/638.png",
+   "before": [
+    578,
+    556
+   ],
+   "after": [
+    512,
+    493
+   ],
+   "bytesBefore": 59322,
+   "bytesAfter": 35947
+  },
+  {
+   "file": "images/yokai/639.png",
+   "before": [
+    384,
+    632
+   ],
+   "after": [
+    311,
+    512
+   ],
+   "bytesBefore": 33706,
+   "bytesAfter": 24525
+  },
+  {
+   "file": "images/yokai/641.png",
+   "before": [
+    558,
+    584
+   ],
+   "after": [
+    489,
+    512
+   ],
+   "bytesBefore": 45714,
+   "bytesAfter": 36678
+  },
+  {
+   "file": "images/yokai/642.png",
+   "before": [
+    318,
+    584
+   ],
+   "after": [
+    279,
+    512
+   ],
+   "bytesBefore": 29728,
+   "bytesAfter": 20583
+  },
+  {
+   "file": "images/yokai/644.png",
+   "before": [
+    612,
+    584
+   ],
+   "after": [
+    512,
+    489
+   ],
+   "bytesBefore": 33690,
+   "bytesAfter": 20815
+  },
+  {
+   "file": "images/yokai/645.png",
+   "before": [
+    374,
+    968
+   ],
+   "after": [
+    198,
+    512
+   ],
+   "bytesBefore": 40152,
+   "bytesAfter": 14388
+  },
+  {
+   "file": "images/yokai/646.png",
+   "before": [
+    552,
+    610
+   ],
+   "after": [
+    463,
+    512
+   ],
+   "bytesBefore": 42964,
+   "bytesAfter": 27467
+  },
+  {
+   "file": "images/yokai/647.png",
+   "before": [
+    454,
+    564
+   ],
+   "after": [
+    412,
+    512
+   ],
+   "bytesBefore": 40152,
+   "bytesAfter": 32681
+  },
+  {
+   "file": "images/yokai/648.png",
+   "before": [
+    578,
+    864
+   ],
+   "after": [
+    343,
+    512
+   ],
+   "bytesBefore": 46058,
+   "bytesAfter": 22320
+  },
+  {
+   "file": "images/yokai/649.png",
+   "before": [
+    762,
+    810
+   ],
+   "after": [
+    482,
+    512
+   ],
+   "bytesBefore": 113498,
+   "bytesAfter": 45228
+  },
+  {
+   "file": "images/yokai/651.png",
+   "before": [
+    1000,
+    1000
+   ],
+   "after": [
+    512,
+    512
+   ],
+   "bytesBefore": 92674,
+   "bytesAfter": 33650
+  },
+  {
+   "file": "images/yokai/653.png",
+   "before": [
+    584,
+    672
+   ],
+   "after": [
+    445,
+    512
+   ],
+   "bytesBefore": 46350,
+   "bytesAfter": 24577
+  },
+  {
+   "file": "images/yokai/656.png",
+   "before": [
+    498,
+    768
+   ],
+   "after": [
+    332,
+    512
+   ],
+   "bytesBefore": 69944,
+   "bytesAfter": 35599
+  },
+  {
+   "file": "images/yokai/657.png",
+   "before": [
+    538,
+    686
+   ],
+   "after": [
+    402,
+    512
+   ],
+   "bytesBefore": 59906,
+   "bytesAfter": 35595
+  },
+  {
+   "file": "images/yokai/658.png",
+   "before": [
+    766,
+    932
+   ],
+   "after": [
+    421,
+    512
+   ],
+   "bytesBefore": 141302,
+   "bytesAfter": 47514
+  },
+  {
+   "file": "images/yokai/659.png",
+   "before": [
+    792,
+    816
+   ],
+   "after": [
+    497,
+    512
+   ],
+   "bytesBefore": 132670,
+   "bytesAfter": 53124
+  },
+  {
+   "file": "images/yokai/660.png",
+   "before": [
+    528,
+    560
+   ],
+   "after": [
+    483,
+    512
+   ],
+   "bytesBefore": 56754,
+   "bytesAfter": 45950
+  },
+  {
+   "file": "images/yokai/661.png",
+   "before": [
+    728,
+    620
+   ],
+   "after": [
+    512,
+    436
+   ],
+   "bytesBefore": 59524,
+   "bytesAfter": 37465
+  },
+  {
+   "file": "images/yokai/663.png",
+   "before": [
+    488,
+    550
+   ],
+   "after": [
+    454,
+    512
+   ],
+   "bytesBefore": 49152,
+   "bytesAfter": 42464
+  },
+  {
+   "file": "images/yokai/664.png",
+   "before": [
+    408,
+    522
+   ],
+   "after": [
+    400,
+    512
+   ],
+   "bytesBefore": 43958,
+   "bytesAfter": 38439
+  },
+  {
+   "file": "images/yokai/666.png",
+   "before": [
+    536,
+    586
+   ],
+   "after": [
+    468,
+    512
+   ],
+   "bytesBefore": 39196,
+   "bytesAfter": 28361
+  },
+  {
+   "file": "images/yokai/667.png",
+   "before": [
+    590,
+    740
+   ],
+   "after": [
+    408,
+    512
+   ],
+   "bytesBefore": 71082,
+   "bytesAfter": 42356
+  },
+  {
+   "file": "images/yokai/668.png",
+   "before": [
+    570,
+    672
+   ],
+   "after": [
+    434,
+    512
+   ],
+   "bytesBefore": 45644,
+   "bytesAfter": 28147
+  },
+  {
+   "file": "images/yokai/669.png",
+   "before": [
+    1000,
+    1040
+   ],
+   "after": [
+    492,
+    512
+   ],
+   "bytesBefore": 73538,
+   "bytesAfter": 24020
+  },
+  {
+   "file": "images/yokai/670.png",
+   "before": [
+    702,
+    986
+   ],
+   "after": [
+    365,
+    512
+   ],
+   "bytesBefore": 155008,
+   "bytesAfter": 46559
+  },
+  {
+   "file": "images/yokai/672.png",
+   "before": [
+    790,
+    800
+   ],
+   "after": [
+    506,
+    512
+   ],
+   "bytesBefore": 153426,
+   "bytesAfter": 63867
+  },
+  {
+   "file": "images/yokai/673.png",
+   "before": [
+    466,
+    850
+   ],
+   "after": [
+    281,
+    512
+   ],
+   "bytesBefore": 68206,
+   "bytesAfter": 32692
+  },
+  {
+   "file": "images/yokai/674.png",
+   "before": [
+    610,
+    702
+   ],
+   "after": [
+    445,
+    512
+   ],
+   "bytesBefore": 73998,
+   "bytesAfter": 46293
+  },
+  {
+   "file": "images/yokai/675.png",
+   "before": [
+    830,
+    718
+   ],
+   "after": [
+    512,
+    443
+   ],
+   "bytesBefore": 76856,
+   "bytesAfter": 37455
+  },
+  {
+   "file": "images/yokai/676.png",
+   "before": [
+    466,
+    708
+   ],
+   "after": [
+    337,
+    512
+   ],
+   "bytesBefore": 51812,
+   "bytesAfter": 31154
+  },
+  {
+   "file": "images/yokai/677.png",
+   "before": [
+    692,
+    894
+   ],
+   "after": [
+    396,
+    512
+   ],
+   "bytesBefore": 104296,
+   "bytesAfter": 35409
+  },
+  {
+   "file": "images/yokai/678.png",
+   "before": [
+    692,
+    894
+   ],
+   "after": [
+    396,
+    512
+   ],
+   "bytesBefore": 105620,
+   "bytesAfter": 35873
+  },
+  {
+   "file": "images/yokai/681.png",
+   "before": [
+    418,
+    862
+   ],
+   "after": [
+    248,
+    512
+   ],
+   "bytesBefore": 59896,
+   "bytesAfter": 24502
+  },
+  {
+   "file": "images/yokai/682.png",
+   "before": [
+    582,
+    880
+   ],
+   "after": [
+    339,
+    512
+   ],
+   "bytesBefore": 70554,
+   "bytesAfter": 29834
+  },
+  {
+   "file": "images/yokai/683.png",
+   "before": [
+    742,
+    578
+   ],
+   "after": [
+    512,
+    399
+   ],
+   "bytesBefore": 71372,
+   "bytesAfter": 42377
+  },
+  {
+   "file": "images/yokai/684.png",
+   "before": [
+    676,
+    730
+   ],
+   "after": [
+    474,
+    512
+   ],
+   "bytesBefore": 87080,
+   "bytesAfter": 50459
+  },
+  {
+   "file": "images/yokai/685.png",
+   "before": [
+    498,
+    760
+   ],
+   "after": [
+    335,
+    512
+   ],
+   "bytesBefore": 55964,
+   "bytesAfter": 33286
+  },
+  {
+   "file": "images/yokai/686.png",
+   "before": [
+    720,
+    930
+   ],
+   "after": [
+    396,
+    512
+   ],
+   "bytesBefore": 85546,
+   "bytesAfter": 29155
+  },
+  {
+   "file": "images/yokai/687.png",
+   "before": [
+    446,
+    624
+   ],
+   "after": [
+    366,
+    512
+   ],
+   "bytesBefore": 39676,
+   "bytesAfter": 25938
+  },
+  {
+   "file": "images/yokai/688.png",
+   "before": [
+    556,
+    880
+   ],
+   "after": [
+    323,
+    512
+   ],
+   "bytesBefore": 85278,
+   "bytesAfter": 34181
+  },
+  {
+   "file": "images/yokai/689.png",
+   "before": [
+    534,
+    908
+   ],
+   "after": [
+    301,
+    512
+   ],
+   "bytesBefore": 107638,
+   "bytesAfter": 37212
+  },
+  {
+   "file": "images/yokai/690.png",
+   "before": [
+    488,
+    920
+   ],
+   "after": [
+    272,
+    512
+   ],
+   "bytesBefore": 85848,
+   "bytesAfter": 31016
+  },
+  {
+   "file": "images/yokai/691.png",
+   "before": [
+    484,
+    640
+   ],
+   "after": [
+    387,
+    512
+   ],
+   "bytesBefore": 48498,
+   "bytesAfter": 28241
+  },
+  {
+   "file": "images/yokai/692.png",
+   "before": [
+    576,
+    476
+   ],
+   "after": [
+    512,
+    423
+   ],
+   "bytesBefore": 41172,
+   "bytesAfter": 30744
+  },
+  {
+   "file": "images/yokai/693.png",
+   "before": [
+    568,
+    814
+   ],
+   "after": [
+    357,
+    512
+   ],
+   "bytesBefore": 77528,
+   "bytesAfter": 38949
+  },
+  {
+   "file": "images/yokai/695.png",
+   "before": [
+    742,
+    718
+   ],
+   "after": [
+    512,
+    495
+   ],
+   "bytesBefore": 79912,
+   "bytesAfter": 48099
+  },
+  {
+   "file": "images/yokai/696.png",
+   "before": [
+    510,
+    798
+   ],
+   "after": [
+    327,
+    512
+   ],
+   "bytesBefore": 63204,
+   "bytesAfter": 30729
+  },
+  {
+   "file": "images/yokai/697.png",
+   "before": [
+    1000,
+    857
+   ],
+   "after": [
+    512,
+    439
+   ],
+   "bytesBefore": 170440,
+   "bytesAfter": 53058
+  },
+  {
+   "file": "images/yokai/698.png",
+   "before": [
+    936,
+    1056
+   ],
+   "after": [
+    454,
+    512
+   ],
+   "bytesBefore": 251074,
+   "bytesAfter": 64712
+  }
+ ]
+}

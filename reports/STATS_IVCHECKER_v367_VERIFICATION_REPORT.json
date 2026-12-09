@@ -1,0 +1,15 @@
+{
+ "version": "v367",
+ "base": "v366",
+ "title": "Lv.60ステータスをIV Checkerと全698体照合",
+ "source": "https://togenyanweb.appspot.com/Yokai/yw3/ivChecker.html",
+ "conditions": "Lv.60、アゲランク0、性格なし、スポーツクラブ0。HPは個体値16の行、ちから・ようりょく・まもり・すばやさは個体値8の行（指示書のLv.60ステータス条件どおり）",
+ "method": "Claude in ChromeでIV Checkerを開き、全752選択肢（ボス等を含む）の計算をページ内で実行して結果表を取得。data.jsの698体と妖怪名で照合。",
+ "result": {"compared": 698, "match": 698, "mismatch": 0},
+ "special_cases": [
+  "No.424〜427（USAピョンのアメフト・マリン・ミリタリー・ドライビング）：IV Checkerの選択肢が同名・同じ値で区別できず、どれを選んでも基本形の結果になるため、ページ内でのみ一時的に名前を区別できる形にしてサイト自身の計算を実行。サイト内データ yokaiData の番号424〜427の種族値を使用。数値は変更せず、確認後に名前を元に戻した。",
+  "No.428 B-USAピョン（IV Checker表記：Ｂ‐ＵＳＡピョン）、No.544 D-レックス（Ｄ‐レックス）は表記違いのため個別に照合。"
+ ],
+ "data_change": "data.js の stats（数値）は変更なし。各妖怪の statAudit に ivCheckerVerification（条件・結果・照合日）を追加し、status を『IV Checkerの表示値と直接照合し一致』に更新（旧statusは previousStatus に保存）。statAuditが無かった145体には新規作成。",
+ "unchanged": ["ステータスの数値", "index.html", "画像", "計算ロジック"]
+}

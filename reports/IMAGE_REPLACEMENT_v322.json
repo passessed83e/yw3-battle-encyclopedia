@@ -1,0 +1,44 @@
+{
+  "version": "v322",
+  "baseVersion": "v321",
+  "change": "ユーザー提供画像への差し替え",
+  "replacements": [
+    {
+      "officialNo": 253,
+      "yokaiName": "B-コマさん",
+      "imagePath": "images/yokai/253.png",
+      "oldSha256": "b5f896b99eb382a5300b271f8060d91168f507ded433f165ea197a4ab05561d0",
+      "newSha256": "7044565cde32819264cdfc6b3630d59d80d3288bb6e08d906f8e1a811a2c3008",
+      "uploadedFile": "Ｂコマさん.png",
+      "dimensions": [
+        614,
+        614
+      ]
+    },
+    {
+      "officialNo": 244,
+      "yokaiName": "B-ジバニャン",
+      "imagePath": "images/yokai/244.png",
+      "oldSha256": "dfc32a63dd6a456c40ae4876f04f4a500c4d476f43fa2171aceb61a6567187e4",
+      "newSha256": "00aad9dd8839fe7e5720b25a5adb37bd85ab053712dbec02ebabd6b54119ff0b",
+      "uploadedFile": "Ｂジバニャン.png",
+      "dimensions": [
+        520,
+        520
+      ]
+    },
+    {
+      "officialNo": 553,
+      "yokaiName": "しどろもどろ",
+      "imagePath": "images/yokai/553.png",
+      "oldSha256": "1e4bcf287885fc75bd59de4a8e3e21f84da00288d7febeb72e59bd6755e9c06e",
+      "newSha256": "b361e5e0ee0b15cd19187702e63ca06718e425361379b2742e35f4e8c21cb002",
+      "uploadedFile": "しどろもどろ.png",
+      "dimensions": [
+        1000,
+        1000
+      ]
+    }
+  ],
+  "note": "HTML/JS/妖怪データは変更せず、指定された3体のローカル画像だけを置換。"
+}

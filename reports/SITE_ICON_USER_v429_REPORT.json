@@ -1,0 +1,10 @@
+{
+ "version": "v429",
+ "title": "タブのアイコンをユーザー提供の画像に変更、SNS用画像を一旦なし",
+ "changed": [
+  "images/site/favicon.ico（16・32・48px）・favicon-32.png・apple-touch-icon.png（180px、紺の背景 #101522 の上に160pxで配置）をユーザー提供の画像（64×64 PNG・透過あり）から作り直し",
+  "images/site/ogp.png を削除し、index.html から og:image・og:image:width・og:image:height・og:image:alt・twitter:image を削除。twitter:card を summary_large_image → summary に変更（ユーザー指定：大きい画像は一旦なし）"
+ ],
+ "kept": "SNS用のタイトル・説明（og:title・og:description・og:url・og:site_name・og:type・og:locale・twitter:title・twitter:description）、description、canonical",
+ "note": "提供画像は64×64のため、180pxのホーム画面用アイコンは拡大で少しぼやける。v428のSNS用画像の元データは作業フォルダに保管（ZIPには含めない）"
+}
