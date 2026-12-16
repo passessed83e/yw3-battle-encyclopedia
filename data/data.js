@@ -3879,12 +3879,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -4166,12 +4171,17 @@ window.YOKAI_DATA = [
           "lv10": 162.5,
           "chargeSoulTiles": "27〜28",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの「charge down to 65%」を適用",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 162.5,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -7108,16 +7118,21 @@ window.YOKAI_DATA = [
           "cellsOrder": "上段左→上段右→中段左→…→下段右の9マス。1=範囲、0=範囲外、?=不明"
         },
         "soul": {
-          "base": 250,
-          "lv10": 250,
-          "chargeSoulTiles": "42",
+          "base": 200,
+          "lv10": 200,
+          "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -10326,12 +10341,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -11953,16 +11973,21 @@ window.YOKAI_DATA = [
           "cellsOrder": "上段左→上段右→中段左→…→下段右の9マス。1=範囲、0=範囲外、?=不明"
         },
         "soul": {
-          "base": 250,
-          "lv10": 250,
-          "chargeSoulTiles": "42",
+          "base": 200,
+          "lv10": 200,
+          "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -14983,16 +15008,21 @@ window.YOKAI_DATA = [
           "cellsOrder": "上段左→上段右→中段左→…→下段右の9マス。1=範囲、0=範囲外、?=不明"
         },
         "soul": {
-          "base": 250,
-          "lv10": 250,
-          "chargeSoulTiles": "42",
+          "base": 200,
+          "lv10": 200,
+          "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -15539,12 +15569,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -20858,12 +20893,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       }
@@ -21635,12 +21675,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       }
@@ -27813,12 +27858,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -29127,12 +29177,17 @@ window.YOKAI_DATA = [
           "lv10": 150,
           "chargeSoulTiles": "25",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 150,
+            "lv10": 150,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       }
@@ -30660,16 +30715,21 @@ window.YOKAI_DATA = [
           "cellsOrder": "上段左→上段右→中段左→…→下段右の9マス。1=範囲、0=範囲外、?=不明"
         },
         "soul": {
-          "base": 200,
-          "lv10": 200,
-          "chargeSoulTiles": "34",
+          "base": 150,
+          "lv10": 150,
+          "chargeSoulTiles": "25",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -30917,12 +30977,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -33575,12 +33640,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -33860,12 +33930,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       }
@@ -34142,12 +34217,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -36057,12 +36137,17 @@ window.YOKAI_DATA = [
           "lv10": 162.5,
           "chargeSoulTiles": "27〜28",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの「charge down to 65%」を適用",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 162.5,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -39247,12 +39332,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -42287,12 +42377,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -47022,12 +47117,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       }
@@ -50026,16 +50126,21 @@ window.YOKAI_DATA = [
           "cellsOrder": "上段左→上段右→中段左→…→下段右の9マス。1=範囲、0=範囲外、?=不明"
         },
         "soul": {
-          "base": 250,
-          "lv10": 250,
-          "chargeSoulTiles": "42",
+          "base": 200,
+          "lv10": 200,
+          "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -50350,12 +50455,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       }
@@ -51853,12 +51963,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -55735,12 +55850,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -60428,12 +60548,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -61018,16 +61143,21 @@ window.YOKAI_DATA = [
           "cellsOrder": "上段左→上段右→中段左→…→下段右の9マス。1=範囲、0=範囲外、?=不明"
         },
         "soul": {
-          "base": 250,
-          "lv10": 250,
-          "chargeSoulTiles": "42",
+          "base": 200,
+          "lv10": 200,
+          "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -61317,12 +61447,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -69707,15 +69842,21 @@ window.YOKAI_DATA = [
           "cellsOrder": "上段左→上段右→中段左→…→下段右の9マス。1=範囲、0=範囲外、?=不明"
         },
         "soul": {
-          "base": 200,
+          "base": 250,
           "growthType": 6,
-          "lv10": 200,
-          "chargeSoulTiles": "34",
-          "status": "確認済み（出典の値から計算）",
-          "source": "https://mtwildwood.net/soultimates.php?g=yw3",
+          "lv10": 250,
+          "chargeSoulTiles": "42",
+          "status": "参考値（Mt. Wildwood でNo.252の妖怪が2件あり、値が200と250に分かれる。250の側を採用・要確認）",
+          "source": "https://mtwildwood.net/yw3/yokai/（No.252の個別ページ・妖怪ウォッチ3の欄）",
           "rule": "技Lv10の必要量＝基本値×成長タイプ別の割合（タイプ7：75%、8：70%、9：65%、1〜6：100%。Mt. Wildwood の成長タイプ表）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200
+          },
+          "reference": true,
+          "refNote": "参考値：Mt. Wildwood でNo.252の妖怪が2件あり（200と250）。250の側を採用・要確認"
         }
       }
     ],
@@ -76797,12 +76938,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       },
       {
@@ -81696,12 +81842,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       },
       {
@@ -82040,12 +82191,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -83851,12 +84007,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -84154,12 +84315,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -85354,12 +85520,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -101541,16 +101712,21 @@ window.YOKAI_DATA = [
           "cellsOrder": "上段左→上段右→中段左→…→下段右の9マス。1=範囲、0=範囲外、?=不明"
         },
         "soul": {
-          "base": 250,
-          "lv10": 250,
-          "chargeSoulTiles": "42",
+          "base": 200,
+          "lv10": 200,
+          "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       },
@@ -105219,16 +105395,21 @@ window.YOKAI_DATA = [
           "cellsOrder": "上段左→上段右→中段左→…→下段右の9マス。1=範囲、0=範囲外、?=不明"
         },
         "soul": {
-          "base": 250,
-          "lv10": 250,
-          "chargeSoulTiles": "42",
+          "base": 200,
+          "lv10": 200,
+          "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       },
@@ -110335,12 +110516,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       },
@@ -117297,12 +117483,17 @@ window.YOKAI_DATA = [
           "lv10": 150,
           "chargeSoulTiles": "25",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 150,
+            "lv10": 150,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       }
@@ -123132,12 +123323,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -123983,12 +124179,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -124268,16 +124469,21 @@ window.YOKAI_DATA = [
           "cellsOrder": "上段左→上段右→中段左→…→下段右の9マス。1=範囲、0=範囲外、?=不明"
         },
         "soul": {
-          "base": 250,
-          "lv10": 250,
-          "chargeSoulTiles": "42",
+          "base": 200,
+          "lv10": 130,
+          "chargeSoulTiles": "22",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
-          "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
+          "lv10Rule": "個別ページの「charge down to 65%」を適用",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -124556,15 +124762,20 @@ window.YOKAI_DATA = [
         },
         "soul": {
           "base": 250,
-          "lv10": 250,
-          "chargeSoulTiles": "42",
+          "lv10": 162.5,
+          "chargeSoulTiles": "27〜28",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
-          "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
+          "lv10Rule": "個別ページの「charge down to 65%」を適用",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -125127,16 +125338,21 @@ window.YOKAI_DATA = [
           "cellsOrder": "上段左→上段右→中段左→…→下段右の9マス。1=範囲、0=範囲外、?=不明"
         },
         "soul": {
-          "base": 250,
-          "lv10": 250,
-          "chargeSoulTiles": "42",
+          "base": 200,
+          "lv10": 200,
+          "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -125700,17 +125916,21 @@ window.YOKAI_DATA = [
           "cellsOrder": "上段左→上段右→中段左→…→下段右の9マス。1=範囲、0=範囲外、?=不明"
         },
         "soul": {
-          "base": 250,
-          "lv10": 250,
-          "chargeSoulTiles": "42",
+          "base": 200,
+          "lv10": 130,
+          "chargeSoulTiles": "22",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
-          "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
+          "lv10Rule": "個別ページの「charge down to 65%」を適用",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
-          "growthUnknown": true
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -126269,16 +126489,21 @@ window.YOKAI_DATA = [
           "cellsOrder": "上段左→上段右→中段左→…→下段右の9マス。1=範囲、0=範囲外、?=不明"
         },
         "soul": {
-          "base": 100,
-          "lv10": 100,
-          "chargeSoulTiles": "17",
+          "base": 250,
+          "lv10": 250,
+          "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 100,
+            "lv10": 100,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -126559,15 +126784,20 @@ window.YOKAI_DATA = [
         },
         "soul": {
           "base": 250,
-          "lv10": 250,
-          "chargeSoulTiles": "42",
+          "lv10": 162.5,
+          "chargeSoulTiles": "27〜28",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
-          "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
+          "lv10Rule": "個別ページの「charge down to 65%」を適用",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -133768,16 +133998,21 @@ window.YOKAI_DATA = [
           "cellsOrder": "上段左→上段右→中段左→…→下段右の9マス。1=範囲、0=範囲外、?=不明"
         },
         "soul": {
-          "base": 250,
-          "lv10": 250,
-          "chargeSoulTiles": "42",
+          "base": 200,
+          "lv10": 200,
+          "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -143628,12 +143863,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -144239,12 +144479,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       }
@@ -144827,16 +145072,21 @@ window.YOKAI_DATA = [
           "cellsOrder": "上段左→上段右→中段左→…→下段右の9マス。1=範囲、0=範囲外、?=不明"
         },
         "soul": {
-          "base": 250,
-          "lv10": 250,
-          "chargeSoulTiles": "42",
+          "base": 200,
+          "lv10": 200,
+          "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       }
@@ -163874,12 +164124,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -164754,15 +165009,20 @@ window.YOKAI_DATA = [
         },
         "soul": {
           "base": 250,
-          "lv10": 250,
-          "chargeSoulTiles": "42",
+          "lv10": 162.5,
+          "chargeSoulTiles": "27〜28",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
-          "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
+          "lv10Rule": "個別ページの「charge down to 65%」を適用",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -166219,12 +166479,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -167099,12 +167364,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -171912,12 +172182,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -172183,12 +172458,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -172467,12 +172747,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -172756,12 +173041,17 @@ window.YOKAI_DATA = [
           "lv10": 162.5,
           "chargeSoulTiles": "27〜28",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの「charge down to 65%」を適用",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 162.5,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -173024,12 +173314,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -174376,12 +174671,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -174661,12 +174961,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       }
@@ -175231,12 +175536,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -175499,12 +175809,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -175785,12 +176100,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -176075,12 +176395,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       }
@@ -176358,12 +176683,18 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
-          "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
+          "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
+          "growthUnknown": true
         }
       }
     ],
@@ -176650,12 +176981,18 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
-          "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
+          "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
+          "growthUnknown": true
         }
       }
     ],
@@ -176929,12 +177266,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       }
@@ -177208,12 +177550,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -180078,12 +180425,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -180367,12 +180719,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -180644,12 +181001,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -181214,12 +181576,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -185736,12 +186103,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       }
@@ -186295,12 +186667,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -186579,12 +186956,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -186858,12 +187240,17 @@ window.YOKAI_DATA = [
           "lv10": 150,
           "chargeSoulTiles": "25",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 150,
+            "lv10": 150,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       }
@@ -188856,12 +189243,17 @@ window.YOKAI_DATA = [
           "lv10": 150,
           "chargeSoulTiles": "25",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 150,
+            "lv10": 150,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -189136,12 +189528,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       }
@@ -189404,12 +189801,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       }
@@ -189684,12 +190086,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -189983,12 +190390,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -190272,12 +190684,17 @@ window.YOKAI_DATA = [
           "lv10": 150,
           "chargeSoulTiles": "25",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし・技レベルによる軽減は不明",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページに成長の記載なし（技レベルによる軽減は不明のため基本値を表示）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認",
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 150,
+            "lv10": 150,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          },
           "growthUnknown": true
         }
       }
@@ -190580,12 +190997,17 @@ window.YOKAI_DATA = [
           "lv10": 150,
           "chargeSoulTiles": "25",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 150,
+            "lv10": 150,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -190877,12 +191299,17 @@ window.YOKAI_DATA = [
           "lv10": 150,
           "chargeSoulTiles": "25",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 150,
+            "lv10": 150,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -192634,12 +193061,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -192930,12 +193362,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -193211,12 +193648,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -193511,12 +193953,17 @@ window.YOKAI_DATA = [
           "lv10": 162.5,
           "chargeSoulTiles": "27〜28",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの「charge down to 65%」を適用",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 162.5,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -194102,12 +194549,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -194386,12 +194838,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -196143,12 +196600,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -196455,12 +196917,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -200312,12 +200779,17 @@ window.YOKAI_DATA = [
           "lv10": 150,
           "chargeSoulTiles": "25",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 150,
+            "lv10": 150,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -200624,12 +201096,17 @@ window.YOKAI_DATA = [
           "lv10": 200,
           "chargeSoulTiles": "34",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 200,
+            "lv10": 200,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -200920,12 +201397,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
@@ -201211,12 +201693,17 @@ window.YOKAI_DATA = [
           "lv10": 250,
           "chargeSoulTiles": "42",
           "reference": true,
-          "status": "参考値（Mt. Wildwood の妖怪個別ページの値。妖怪ウォッチ3の必殺技一覧には掲載がなく未照合）",
+          "refNote": "参考値：Mt. Wildwood の妖怪個別ページ（妖怪ウォッチ3の欄）の値。3の必殺技一覧には掲載なし",
+          "status": "参考値（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄。必殺技一覧には掲載なし）",
           "lv10Rule": "個別ページの成長は威力のみ（必要量は変わらない）",
-          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ）",
+          "source": "https://mtwildwood.net/yw3/yokai/（各妖怪の個別ページ・妖怪ウォッチ3の欄）",
           "chargeSoulRule": "満タンまでの移動マス数＝必要量÷6の切り上げ（1マス約6は妖3研究部の実測による暫定値）",
-          "checked": "2026-11-28",
-          "previousStatus": "未確認"
+          "checked": "2026-12-15",
+          "previous": {
+            "base": 250,
+            "lv10": 250,
+            "note": "v463で個別ページの先頭の欄（妖怪ウォッチ1などの値）を誤って取得"
+          }
         }
       }
     ],
