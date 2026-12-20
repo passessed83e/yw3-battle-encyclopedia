@@ -286,7 +286,7 @@
 <main class="wrap">
 
 <section class="damage-tool" id="damageCalculator">
- <div class="damage-head"><div><h2>ダメージ計算機</h2><p>図鑑・共通技マスターのデータを使って、攻撃側と防御側の条件からダメージを試算します。</p></div><div class="damage-head-actions"><button type="button" id="dmgHistoryOpen" class="damage-swap-btn" aria-haspopup="dialog" title="これまでの計算結果を一覧で見て、選んだ計算の設定に戻します">履歴</button><button type="button" id="dmgResetAll" class="damage-swap-btn" title="計算機の設定（妖怪・技・詳細設定・場の効果）をすべて初期状態に戻します。戻す前の計算は履歴から呼び出せます">リセット</button><button type="button" id="dmgSwapSides" class="damage-swap-btn" title="攻撃側と防御側の妖怪と、アゲランク・とりつき種類・装備・プリチー陣を入れ替えます">⇄ 攻守を入れ替える</button><span class="damage-chip">試算版</span></div></div>
+ <div class="damage-head"><div><h2>ダメージ計算機</h2><p>図鑑・共通技マスターのデータを使って、攻撃側と防御側の条件からダメージを試算します。</p></div><div class="damage-head-actions"><button type="button" class="damage-swap-btn" id="dmgMynyanOpen" data-mynyan-open="1" aria-haspopup="dialog" title="マイニャン（マッサラニャン）の特訓・妖術・必殺技・スキルを変更します">マイニャン設定</button><button type="button" id="dmgHistoryOpen" class="damage-swap-btn" aria-haspopup="dialog" title="これまでの計算結果を一覧で見て、選んだ計算の設定に戻します">履歴</button><button type="button" id="dmgResetAll" class="damage-swap-btn" title="計算機の設定（妖怪・技・詳細設定・場の効果）をすべて初期状態に戻します。戻す前の計算は履歴から呼び出せます">リセット</button><button type="button" id="dmgSwapSides" class="damage-swap-btn" title="攻撃側と防御側の妖怪と、アゲランク・とりつき種類・装備・プリチー陣を入れ替えます">⇄ 攻守を入れ替える</button><span class="damage-chip">試算版</span></div></div>
  <div class="damage-grid">
   <div class="damage-panel">
    <h3>攻撃側</h3>
@@ -453,7 +453,7 @@
 <div class="skill-image-modal-head"><div class="skill-image-modal-head-copy"><h2 id="skillImageModalTitle">スキルを持つ妖怪</h2><p id="skillImageModalSub">スキル名をクリックすると、同じスキルや同じ効果を持つ妖怪を一覧表示します。</p></div><button id="skillImageModalClose" type="button" data-skill-close aria-label="閉じる">閉じる ✕</button></div>
 <div id="skillImageModalBody" class="skill-image-modal-body"></div>
 </section></div>
-<script src="data/tech_master.js"></script><script src="data/description_master.js"></script><script src="data/skill_master.js"></script><script src="data/data.js"></script><script src="data/mynyan.js"></script><script src="data/share_config.js"></script><script src="data/party_master.js"></script><script>
+<script src="data/tech_master.js"></script><script src="data/description_master.js"></script><script src="data/skill_master.js"></script><script src="data/data.js"></script><script src="data/mynyan.js"></script><script src="data/name_kana.js"></script><script src="data/share_config.js"></script><script src="data/party_master.js"></script><script>
 const $=id=>document.getElementById(id); const data=window.YOKAI_DATA||[]; const techMaster=window.YOKAI_TECH_MASTER||{}; const descriptionMaster=window.YOKAI_DESCRIPTION_MASTER||{}; const skillMaster=window.YOKAI_SKILL_MASTER||{}; // 旧レイアウトを維持し、スキルの共通マスターだけ参照する。
 data.forEach(y=>{y.moves=(y.moves||[]).map(m=>{if(!m||typeof m!=='object')return m;const d=descriptionMaster[`${m.type}|${m.name}`];const patched={...m};if((!patched.effect||patched.effect==='詳細なし')&&d?.effect&&d.effect!=='詳細なし'&&(d.status?.startsWith('verified-')||d.status?.startsWith('user-edited-')))patched.effect=d.effect;if(['attack','magic'].includes(m.type)){const t=techMaster[m.techId];patched.power=t?.power||patched.power||'詳細なし';}return patched;});y.skills=(y.skills||[]).map(sk=>{const raw=typeof sk==='string'?{name:sk,effect:'詳細なし'}:{...sk};const entry=skillMaster[raw.skillMasterId];const variant=entry?.variants?.find(v=>v.id===raw.skillEffectId);return {...raw,name:entry?.name||raw.name||'スキル',effect:variant?.effect||raw.effect||'詳細なし',skillMasterId:entry?.id||raw.skillMasterId||'',skillEffectId:variant?.id||raw.skillEffectId||'',effectGroupId:variant?.effectGroupId||raw.effectGroupId||''};});});
 const skillUsagesByName=new Map(),skillUsagesByEffect=new Map(),skillUsageByRelationKey=new Map();
@@ -524,11 +524,15 @@ const moveWaitOptions=[...new Set(data.map(x=>x.moveWait).filter(v=>Number.isFin
 buildFilterCheckboxGroup('moveWaitFilter',moveWaitOptions);
 
 /* v470: 軽量化。絞り込み条件の読み取りをループの外に出し、検索用の文字列を妖怪ごとに1回だけ作ってキャッシュ。条件が空の項目は計算しない（結果は従来と同じ） */
+/* v471: 検索の表記ゆれ対策。全角・半角をそろえ、カタカナをひらがなに変換して比べる。名前の読み（data/name_kana.js）と別名も検索対象に含める */
+function ywKanaNorm(t){return String(t==null?'':t).normalize('NFKC').toLocaleLowerCase('ja').replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60))}
+function ywNameKey(name){const r=(window.YW3_NAME_KANA||{})[name];return ywKanaNorm(String(name||'')+(r?' '+r:''))}
+window.ywKanaNorm=ywKanaNorm;window.ywNameKey=ywNameKey;
 const __searchTextCache=new Map();
-function searchTextOf(x){let t=__searchTextCache.get(x);if(t===undefined){const moves=x.moves||[];t=[x.name,x.tribe,x.game,x.rank,rankOf(x),...(x.skills||[]).flatMap(v=>typeof v==='string'?[v]:[v.name,v.effect]),...moves.flatMap(v=>typeof v==='string'?[v]:[v.name,v.effect,v.power,v.attribute,v.effectStat,v.effectDegree])].filter(Boolean).join(' ').toLocaleLowerCase('ja');__searchTextCache.set(x,t)}return t}
+function searchTextOf(x){let t=__searchTextCache.get(x);if(t===undefined){const moves=x.moves||[];t=[x.name,x.tribe,x.game,x.rank,rankOf(x),...(x.skills||[]).flatMap(v=>typeof v==='string'?[v]:[v.name,v.effect]),...moves.flatMap(v=>typeof v==='string'?[v]:[v.name,v.effect,v.power,v.attribute,v.effectStat,v.effectDegree])].filter(Boolean).join(' ');t=ywKanaNorm(t)+' '+ywNameKey(x.name);__searchTextCache.set(x,t)}return t}
 const __jaColl=new Intl.Collator('ja');
 function current(){
- const q=$('q').value.trim().toLocaleLowerCase('ja');
+ const q=ywKanaNorm($('q').value.trim());
  const tribes=selectedFilterValues('tribe'),games=selectedFilterValues('game'),ranks=selectedFilterValues('rankFilter'),moveWaits=selectedFilterValues('moveWaitFilter'),ps=selectedFilterValues('posStat'),pd=selectedFilterValues('posDegree'),ats=selectedFilterValues('attributeFilter'),ucs=selectedFilterValues('ultimateCategory'),urs=selectedFilterValues('ultimateRange'),s=$('sort').value;
  const afs=selectedFilterValues('affinityStrong'),afw=selectedFilterValues('affinityWeak'),ues=selectedFilterValues('ultimateEffect');const eqTwo=!!document.getElementById('featureEquipmentTwo')?.checked;
  const posStatKey=m=>{const v=effectStatFor(m);return v==='HP'||v==='回復'?'HP・回復':v==='お金ばらまき'?'その他':v};const posDegreeKey=m=>{const v=effectDegreeFor(m);return v==='減少'?'HP減少':v==='だんだん回復'?'回復':v==='お金ばらまき'?'その他':v};
@@ -1015,12 +1019,12 @@ $('bulkRank').addEventListener('change',updateBulkAgerankPreview);$('applyBulkRa
   const remaining=Math.max(0,hp-avg);el('dmgRemain').textContent=remaining;el('dmgHpGaugeText').textContent=`${remaining} / ${hp} (${hp>0?(remaining/hp*100).toFixed(1):0}%)`;const gauge=el('dmgHpGaugeFill');gauge.style.width=(hp>0?Math.max(0,Math.min(100,remaining/hp*100)):0)+'%';gauge.classList.toggle('low',hp>0&&remaining/hp<0.3);
   const setBar=(key,value)=>{const pct=hp>0?Math.max(0,value)/hp*100:0;el('dmgBar'+key).style.width=Math.min(100,pct)+'%';el('dmgPct'+key).textContent=pct.toFixed(1)+'%';};
   setBar('Min',min);setBar('Avg',avg);setBar('Max',max);
-  /* v419: 命中率（Mt. Wildwood：98%＋（攻撃側すばやさ−防御側すばやさ）÷5、75%〜98%、小数切り捨て。妖怪ウォッチ1〜3共通の式）。攻撃・妖術のみ判定、必殺技は範囲外への移動で回避 */
+  /* v419: 命中率（Mt. Wildwood：98%＋（攻撃側すばやさ−防御側すばやさ）÷5、75%〜98%、小数切り捨て。妖怪ウォッチ1〜3共通の式）。v471から必殺技も同じ式で表示 */
   {const spdBase=(y,sel)=>num(combatStatAtAgerank(y,'speed',sel).value);const sa0=spdBase(a,'dmgAgerank'),sd0=spdBase(d,'dmgDefAgerank');
    const spdA=sa0+(trSA?Math.max(1,Math.floor(sa0*trSA.pct)):0)+(eqA?.speed||0),spdD=sd0+(trSD?Math.max(1,Math.floor(sd0*trSD.pct)):0)+(eqD?.speed||0);
    el('dmgHitSpeeds').textContent=`${spdA}／${spdD}`;
-   if(isUltimate){el('dmgHitRate').textContent='判定なし（必殺技は範囲外へ移動して避ける）';}
-   else{const hit=Math.floor(Math.max(75,Math.min(98,98+(spdA-spdD)/5)));el('dmgHitRate').textContent=`${hit}%（避ける確率 ${100-hit}%）／命中込みの平均 ${Math.round(avg*hit/100)}`;}}
+   /* v471: 必殺技も同じ式で命中率を表示（Mt. Wildwood の必殺技の説明：98%、相手のすばやさが5上回るごとに1%下がり、75%未満にはならない） */
+   {const hit=Math.floor(Math.max(75,Math.min(98,98+(spdA-spdD)/5)));el('dmgHitRate').textContent=`${hit}%（避ける確率 ${100-hit}%）／命中込みの平均 ${Math.round(avg*hit/100)}`;}}
   /* v384: 削る割合（最小～最大）と確定数・乱数 */
   {const f=v=>(hp>0?v/hp*100:0).toFixed(1)+'%';el('dmgPctRange').textContent=hp>0?`${f(min)}～${f(max)}`:'—';
    let ko='—';if(hp>0){if(max<=0)ko='倒せない（ダメージ0）';else{const nMin=Math.ceil(hp/max),nMax=min>0?Math.ceil(hp/min):Infinity;ko=nMin===nMax?`確定${nMin}発`:`乱数${nMin}発`;}}
@@ -1032,7 +1036,7 @@ $('bulkRank').addEventListener('change',updateBulkAgerankPreview);$('applyBulkRa
  }
  atk.addEventListener('change',()=>{refreshMoves();update()});
  [def,move,el('dmgUltimatePower'),el('dmgUltimateStat'),...['dmgHighSenseCount','dmgHighSenseAtkType','dmgHighSenseDefType','dmgBuff','dmgClubAtk','dmgEquipAtk','dmgAgerank','dmgCriticalCount','dmgSuperCritical','dmgAttributePlay','dmgGuardBreak','dmgSuperGuardBreak','dmgGuard','dmgPotGuard','dmgAttackHalf','dmgAttributeSoul','dmgClubDef','dmgEquipDef','dmgDefAgerank','dmgDefBuff','dmgWeak','dmgResist','dmgFormation','dmgMoveAttr','dmgAutoAttr','dmgFieldFutsu','dmgFieldOre','dmgFieldSwitch','dmgFieldUnchiku','dmgEquipItemAtk','dmgEquipItemDef','dmgYamadaMode','dmgYamadaPct','dmgTribeAtk','dmgTribeDef','dmgTribeSpdAtk','dmgTribeSpdDef'].map(el)].forEach(x=>x.addEventListener('change',update));
- const addSearch=(inputId,select)=>{const input=el(inputId),allOptions=Array.from(select.options).map(o=>({value:o.value,text:o.text}));input.addEventListener('input',()=>{const q=input.value.trim().toLocaleLowerCase();const current=select.value;select.innerHTML=allOptions.filter(o=>!q||o.text.toLocaleLowerCase().includes(q)).map(o=>`<option value="${esc(o.value)}">${esc(o.text)}</option>`).join('');if(allOptions.some(o=>o.value===current&&(!q||o.text.toLocaleLowerCase().includes(q))))select.value=current;select.dispatchEvent(new Event('change'));});};
+ /* v471: ひらがな・カタカナ・名前の読みのどれでも検索できるようにする */const addSearch=(inputId,select)=>{const input=el(inputId),allOptions=Array.from(select.options).map(o=>{const y=data.find(v=>v.id===o.value);return {value:o.value,text:o.text,key:window.ywKanaNorm(o.text)+' '+(y?window.ywNameKey(y.name):'')}});input.addEventListener('input',()=>{const q=window.ywKanaNorm(input.value.trim());const current=select.value;select.innerHTML=allOptions.filter(o=>!q||o.key.includes(q)).map(o=>`<option value="${esc(o.value)}">${esc(o.text)}</option>`).join('');if(allOptions.some(o=>o.value===current&&(!q||o.key.includes(q))))select.value=current;select.dispatchEvent(new Event('change'));});};
  addSearch('dmgAttackerSearch',atk);addSearch('dmgDefenderSearch',def);
  refreshMoves();update();
  window.YW3_DMG_CORE={update,refreshMoves};/* v427: 比較・逆算から計算を呼び出すため */
@@ -1365,7 +1369,7 @@ card.addEventListener('click',open);card.addEventListener('keydown',e=>{if(e.key
  };
  const r1=v=>Math.round(v*10)/10;
  const pctRange=r=>r&&r.hp>0?`${(r.min/r.hp*100).toFixed(1)}%～${(r.max/r.hp*100).toFixed(1)}%`:'—';
- const hitShort=r=>{if(!r)return '—';if(r.ultimate)return '判定なし';const m=(r.hitText||'').match(/^(\d+)%/);return m?m[1]+'%':'—';};
+ const hitShort=r=>{if(!r)return '—';const m=(r.hitText||'').match(/^(\d+)%/);return m?m[1]+'%':'—';};
 
  /* ---------- 技を並べて比較 ---------- */
  const mc={rows:[],carry:true};
@@ -1911,8 +1915,8 @@ ${setMsg?`<p class="pf-set-msg">${esc(setMsg)}</p>`:''}<p class="party-muted pf-
  yov.innerHTML='<div class="damage-side-settings-dialog pf-yokai-dialog"><div class="damage-side-settings-head"><h3 id="pfYokaiTitle">妖怪を選ぶ</h3><button type="button" class="damage-side-settings-close" id="pfYokaiClose">閉じる</button></div><input type="search" id="pfYokaiSearch" placeholder="名前（ひらがな可）・図鑑番号で検索" aria-label="妖怪を検索" autocomplete="off"><p class="pf-picker-note" id="pfYokaiNote"></p><div class="pf-yokai-list" id="pfYokaiList"></div></div>';
  document.body.appendChild(yov);
  let ypick=null;const YMAX=120;
- const yList=()=>{const q=toKana(document.getElementById('pfYokaiSearch').value.trim());const inParty={};(window.__party||[]).forEach(id=>{inParty[id]=(inParty[id]||0)+1;});const curId=ypick&&ypick.u&&inst[ypick.u]?inst[ypick.u].id:null;
-  const hits=data.filter(x=>x&&x.name&&(!q||toKana(x.name).includes(q)||(x.officialNo&&(String(x.officialNo)===q.replace(/^0+/,'')||no3(x).includes(q)))));
+ const yList=()=>{const q=(window.ywKanaNorm||toKana)(document.getElementById('pfYokaiSearch').value.trim());const inParty={};(window.__party||[]).forEach(id=>{inParty[id]=(inParty[id]||0)+1;});const curId=ypick&&ypick.u&&inst[ypick.u]?inst[ypick.u].id:null;
+  const hits=data.filter(x=>x&&x.name&&(!q||(window.ywNameKey?window.ywNameKey(x.name):toKana(x.name)).includes(q)||(x.officialNo&&(String(x.officialNo)===q.replace(/^0+/,'')||no3(x).includes(q)))));
   const shown=hits.slice(0,YMAX);
   document.getElementById('pfYokaiNote').textContent=hits.length?`${hits.length}体${hits.length>YMAX?`（先頭${YMAX}体を表示。名前や番号で絞り込めます）`:''}。同じ妖怪も選べます。`:'見つかりません。';
   document.getElementById('pfYokaiList').innerHTML=shown.map(x=>{const cur=curId===x.id,n=inParty[x.id]||0;return `<button type="button" class="pf-yopt${cur?' on':''}" data-pf-yokai="${esc(x.id)}">${yIcon(x,'pf-yopt-icon').replace('<img ','<img loading="lazy" decoding="async" ')}<span class="pf-yopt-name">${esc(x.name)}</span><small>${x.officialNo?'No.'+no3(x):''}${cur?' ・今の妖怪':n?` ・パーティに${n}体`:''}</small></button>`;}).join('');};

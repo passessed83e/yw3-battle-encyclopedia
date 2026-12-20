@@ -170601,13 +170601,22 @@ window.YOKAI_DATA = [
     },
     "moveWait": 3,
     "moveWaitSource": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97&sort=waittime",
-    "moveWaitStatus": "既登録値を保持・今回の一覧ページでは独立再確認できず",
+    "moveWaitStatus": "確認済み（攻略大百科個別ページで待機時間を確認）",
     "moveWaitAudit": {
-      "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97&sort=waittime",
-      "status": "前版から保持。今回取得できた一覧ページでは独立再確認なし",
-      "nameMatched": true,
-      "officialNoMatched": true,
-      "checked": "2026-10-23"
+      "status": "攻略大百科の個別ページで待機時間を確認（v475）",
+      "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters/674",
+      "sourceValue": 3,
+      "checked": "2026-12-20",
+      "previous": {
+        "status": "既登録値を保持・今回の一覧ページでは独立再確認できず",
+        "audit": {
+          "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97&sort=waittime",
+          "status": "前版から保持。今回取得できた一覧ページでは独立再確認なし",
+          "nameMatched": true,
+          "officialNoMatched": true,
+          "checked": "2026-10-23"
+        }
+      }
     },
     "attributeAffinity": {
       "strong": "火",
@@ -170880,13 +170889,22 @@ window.YOKAI_DATA = [
     },
     "moveWait": 5,
     "moveWaitSource": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97&sort=waittime",
-    "moveWaitStatus": "既登録値を保持・今回の一覧ページでは独立再確認できず",
+    "moveWaitStatus": "確認済み（攻略大百科個別ページで待機時間を確認）",
     "moveWaitAudit": {
-      "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97&sort=waittime",
-      "status": "前版から保持。今回取得できた一覧ページでは独立再確認なし",
-      "nameMatched": true,
-      "officialNoMatched": true,
-      "checked": "2026-10-23"
+      "status": "攻略大百科の個別ページで待機時間を確認（v475）",
+      "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters/677",
+      "sourceValue": 5,
+      "checked": "2026-12-20",
+      "previous": {
+        "status": "既登録値を保持・今回の一覧ページでは独立再確認できず",
+        "audit": {
+          "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97&sort=waittime",
+          "status": "前版から保持。今回取得できた一覧ページでは独立再確認なし",
+          "nameMatched": true,
+          "officialNoMatched": true,
+          "checked": "2026-10-23"
+        }
+      }
     },
     "attributeAffinity": {
       "strong": "氷",
@@ -171159,13 +171177,22 @@ window.YOKAI_DATA = [
     },
     "moveWait": 4,
     "moveWaitSource": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97&sort=waittime",
-    "moveWaitStatus": "既登録値を保持・今回の一覧ページでは独立再確認できず",
+    "moveWaitStatus": "確認済み（攻略大百科個別ページで待機時間を確認）",
     "moveWaitAudit": {
-      "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97&sort=waittime",
-      "status": "前版から保持。今回取得できた一覧ページでは独立再確認なし",
-      "nameMatched": true,
-      "officialNoMatched": true,
-      "checked": "2026-10-23"
+      "status": "攻略大百科の個別ページで待機時間を確認（v475）",
+      "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters/675",
+      "sourceValue": 4,
+      "checked": "2026-12-20",
+      "previous": {
+        "status": "既登録値を保持・今回の一覧ページでは独立再確認できず",
+        "audit": {
+          "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97&sort=waittime",
+          "status": "前版から保持。今回取得できた一覧ページでは独立再確認なし",
+          "nameMatched": true,
+          "officialNoMatched": true,
+          "checked": "2026-10-23"
+        }
+      }
     },
     "attributeAffinity": {
       "strong": "火",
@@ -171438,13 +171465,22 @@ window.YOKAI_DATA = [
     },
     "moveWait": 5,
     "moveWaitSource": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97&sort=waittime",
-    "moveWaitStatus": "既登録値を保持・今回の一覧ページでは独立再確認できず",
+    "moveWaitStatus": "確認済み（攻略大百科個別ページで待機時間を確認）",
     "moveWaitAudit": {
-      "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97&sort=waittime",
-      "status": "前版から保持。今回取得できた一覧ページでは独立再確認なし",
-      "nameMatched": true,
-      "officialNoMatched": true,
-      "checked": "2026-10-23"
+      "status": "攻略大百科の個別ページで待機時間を確認（v475）",
+      "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters/676",
+      "sourceValue": 5,
+      "checked": "2026-12-20",
+      "previous": {
+        "status": "既登録値を保持・今回の一覧ページでは独立再確認できず",
+        "audit": {
+          "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97&sort=waittime",
+          "status": "前版から保持。今回取得できた一覧ページでは独立再確認なし",
+          "nameMatched": true,
+          "officialNoMatched": true,
+          "checked": "2026-10-23"
+        }
+      }
     },
     "attributeAffinity": {
       "strong": "雷",
@@ -171698,13 +171734,22 @@ window.YOKAI_DATA = [
     },
     "moveWait": 3,
     "moveWaitSource": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97&sort=waittime",
-    "moveWaitStatus": "既登録値を保持・今回の一覧ページでは独立再確認できず",
+    "moveWaitStatus": "確認済み（攻略大百科個別ページで待機時間を確認）",
     "moveWaitAudit": {
-      "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97&sort=waittime",
-      "status": "前版から保持。今回取得できた一覧ページでは独立再確認なし",
-      "nameMatched": true,
-      "officialNoMatched": true,
-      "checked": "2026-10-23"
+      "status": "攻略大百科の個別ページで待機時間を確認（v475）",
+      "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters/673",
+      "sourceValue": 3,
+      "checked": "2026-12-20",
+      "previous": {
+        "status": "既登録値を保持・今回の一覧ページでは独立再確認できず",
+        "audit": {
+          "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97&sort=waittime",
+          "status": "前版から保持。今回取得できた一覧ページでは独立再確認なし",
+          "nameMatched": true,
+          "officialNoMatched": true,
+          "checked": "2026-10-23"
+        }
+      }
     },
     "attributeAffinity": {
       "strong": "風",
@@ -171986,13 +172031,22 @@ window.YOKAI_DATA = [
     },
     "moveWait": 4,
     "moveWaitSource": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97&sort=waittime",
-    "moveWaitStatus": "既登録値を保持・今回の一覧ページでは独立再確認できず",
+    "moveWaitStatus": "確認済み（攻略大百科個別ページで待機時間を確認）",
     "moveWaitAudit": {
-      "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97&sort=waittime",
-      "status": "前版から保持。今回取得できた一覧ページでは独立再確認なし",
-      "nameMatched": true,
-      "officialNoMatched": true,
-      "checked": "2026-10-23"
+      "status": "攻略大百科の個別ページで待機時間を確認（v475）",
+      "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters/678",
+      "sourceValue": 4,
+      "checked": "2026-12-20",
+      "previous": {
+        "status": "既登録値を保持・今回の一覧ページでは独立再確認できず",
+        "audit": {
+          "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97&sort=waittime",
+          "status": "前版から保持。今回取得できた一覧ページでは独立再確認なし",
+          "nameMatched": true,
+          "officialNoMatched": true,
+          "checked": "2026-10-23"
+        }
+      }
     },
     "attributeAffinity": {
       "strong": "雷",
@@ -179086,13 +179140,22 @@ window.YOKAI_DATA = [
     },
     "moveWait": 3,
     "moveWaitSource": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=t%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88&sort=waittime",
-    "moveWaitStatus": "既登録値を保持・今回の一覧ページでは独立再確認できず",
+    "moveWaitStatus": "確認済み（攻略大百科個別ページで待機時間を確認）",
     "moveWaitAudit": {
-      "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=t%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88&sort=waittime",
-      "status": "前版から保持。今回取得できた一覧ページでは独立再確認なし",
-      "nameMatched": true,
-      "officialNoMatched": true,
-      "checked": "2026-10-23"
+      "status": "攻略大百科の個別ページで待機時間を確認（v475）",
+      "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters/19250",
+      "sourceValue": 3,
+      "checked": "2026-12-20",
+      "previous": {
+        "status": "既登録値を保持・今回の一覧ページでは独立再確認できず",
+        "audit": {
+          "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=t%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88&sort=waittime",
+          "status": "前版から保持。今回取得できた一覧ページでは独立再確認なし",
+          "nameMatched": true,
+          "officialNoMatched": true,
+          "checked": "2026-10-23"
+        }
+      }
     },
     "attributeAffinity": {
       "strong": "風",
@@ -179832,15 +179895,28 @@ window.YOKAI_DATA = [
         "type": "ultimate",
         "name": "山土のポーズ",
         "effect": "大地を表現したヨガのポーズによるエネルギーで範囲内にダメージを与える。",
-        "power": null,
+        "power": "222",
         "descriptionAudit": {
           "source": "https://youkai.gamepedia.jp/yw3/monsters/18674",
           "status": "妖怪ウォッチ3個別資料で技名・効果確認",
           "checked": "2026-10-21"
         },
         "powerAudit": {
-          "status": "技Lv.10威力未確認。推測値を登録しない",
-          "checked": "2026-10-21"
+          "status": "技Lv.10威力を登録（v475）",
+          "method": "Lv.10威力＝基本威力×成長率（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄：基本威力 148・成長 150%）。ヒット数は攻略大百科の個別ページ（いりょく 148 x 1）",
+          "sources": [
+            "https://mtwildwood.net/yw3/yokai/yoganalisten",
+            "https://youkai.gamepedia.jp/yw3/monsters/18674"
+          ],
+          "check": "同じ式でジバニャン（15×300%＝45×5）・コマさん（100×300%＝300）・ちょうちんお化け（110×200%＝220）が既存の値と一致",
+          "checked": "2026-12-20",
+          "previous": {
+            "power": null,
+            "powerAudit": {
+              "status": "技Lv.10威力未確認。推測値を登録しない",
+              "checked": "2026-10-21"
+            }
+          }
         },
         "attribute": "土",
         "range": {
@@ -183075,13 +183151,22 @@ window.YOKAI_DATA = [
     },
     "moveWait": 3,
     "moveWaitSource": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=t%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88&sort=waittime",
-    "moveWaitStatus": "既登録値を保持・今回の一覧ページでは独立再確認できず",
+    "moveWaitStatus": "確認済み（攻略大百科個別ページで待機時間を確認）",
     "moveWaitAudit": {
-      "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=t%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88&sort=waittime",
-      "status": "前版から保持。今回取得できた一覧ページでは独立再確認なし",
-      "nameMatched": true,
-      "officialNoMatched": true,
-      "checked": "2026-10-23"
+      "status": "攻略大百科の個別ページで待機時間を確認（v475）",
+      "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters/1226",
+      "sourceValue": 3,
+      "checked": "2026-12-20",
+      "previous": {
+        "status": "既登録値を保持・今回の一覧ページでは独立再確認できず",
+        "audit": {
+          "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters?monster_feature=t%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88&sort=waittime",
+          "status": "前版から保持。今回取得できた一覧ページでは独立再確認なし",
+          "nameMatched": true,
+          "officialNoMatched": true,
+          "checked": "2026-10-23"
+        }
+      }
     },
     "attributeAffinity": {
       "strong": "風",
@@ -183238,20 +183323,33 @@ window.YOKAI_DATA = [
         "type": "ultimate",
         "name": "百烈トレニャー肉球",
         "level": 10,
-        "power": "詳細なし",
+        "power": "45×5",
         "effect": "数々の修羅場をくぐりぬけた拳で敵をなぐりまくり範囲内をこうげきする",
         "attribute": "物理攻撃",
         "powerAudit": {
-          "source": "https://game-e.com/youkai-watch3/youkai-data/tjibanyan.php",
-          "sourceUrls": [
-            "https://game-e.com/youkai-watch3/youkai-data/tjibanyan.php"
+          "status": "技Lv.10威力を登録（v475）",
+          "method": "Lv.10威力＝基本威力×成長率（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄：基本威力 15・成長 300%）。ヒット数は攻略大百科の個別ページ（いりょく 15 x 5）",
+          "sources": [
+            "https://mtwildwood.net/yw3/yokai/jibanyan-t",
+            "https://youkai.gamepedia.jp/yw3/monsters/18744"
           ],
-          "masterStatus": "direct-page-verified-no-numeric-lv10-power",
-          "method": "個別妖怪ページの必殺技欄から技名・Lv.1/Lv.10威力・属性・効果を転記。Lv.10欄が「-」または空欄の場合は数値を推定せず、表示用には効果型ラベルまたは「詳細なし」を設定。",
-          "checked": "2026-10-23",
-          "sourcePowerLv1": "15×5",
-          "sourcePowerLv10": "-",
-          "powerDecision": "Lv.10威力欄は「-」。Lv.1威力15×5をLv.10値として流用していない。"
+          "check": "同じ式でジバニャン（15×300%＝45×5）・コマさん（100×300%＝300）・ちょうちんお化け（110×200%＝220）が既存の値と一致",
+          "checked": "2026-12-20",
+          "previous": {
+            "power": "詳細なし",
+            "powerAudit": {
+              "source": "https://game-e.com/youkai-watch3/youkai-data/tjibanyan.php",
+              "sourceUrls": [
+                "https://game-e.com/youkai-watch3/youkai-data/tjibanyan.php"
+              ],
+              "masterStatus": "direct-page-verified-no-numeric-lv10-power",
+              "method": "個別妖怪ページの必殺技欄から技名・Lv.1/Lv.10威力・属性・効果を転記。Lv.10欄が「-」または空欄の場合は数値を推定せず、表示用には効果型ラベルまたは「詳細なし」を設定。",
+              "checked": "2026-10-23",
+              "sourcePowerLv1": "15×5",
+              "sourcePowerLv10": "-",
+              "powerDecision": "Lv.10威力欄は「-」。Lv.1威力15×5をLv.10値として流用していない。"
+            }
+          }
         },
         "descriptionAudit": {
           "source": "https://game-e.com/youkai-watch3/youkai-data/tjibanyan.php",
@@ -183521,20 +183619,33 @@ window.YOKAI_DATA = [
         "type": "ultimate",
         "name": "ひとだまトレたズラ～",
         "level": 10,
-        "power": "詳細なし",
+        "power": "300",
         "effect": "危険なダンジョンでひろってきた強力な霊魂で範囲内にダメージを与える",
         "attribute": "物理攻撃",
         "powerAudit": {
-          "source": "https://game-e.com/youkai-watch3/youkai-data/tkomasan.php",
-          "sourceUrls": [
-            "https://game-e.com/youkai-watch3/youkai-data/tkomasan.php"
+          "status": "技Lv.10威力を登録（v475）",
+          "method": "Lv.10威力＝基本威力×成長率（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄：基本威力 100・成長 300%）。ヒット数は攻略大百科の個別ページ（いりょく 100 x 1）",
+          "sources": [
+            "https://mtwildwood.net/yw3/yokai/komasan-t",
+            "https://youkai.gamepedia.jp/yw3/monsters/18745"
           ],
-          "masterStatus": "individual-page-verified",
-          "method": "GAME-e個別妖怪ページの必殺技欄で技名・Lv.1威力・Lv.10威力・属性・効果を確認して転記。",
-          "checked": "2026-10-23",
-          "sourcePowerLv1": "100",
-          "sourcePowerLv10": "-",
-          "powerDecision": "GAME-e個別ページのLv.1=100、Lv.10=-を転記。Lv.10欄はダッシュ。Lv.1数値をLv.10へ流用しない。"
+          "check": "同じ式でジバニャン（15×300%＝45×5）・コマさん（100×300%＝300）・ちょうちんお化け（110×200%＝220）が既存の値と一致",
+          "checked": "2026-12-20",
+          "previous": {
+            "power": "詳細なし",
+            "powerAudit": {
+              "source": "https://game-e.com/youkai-watch3/youkai-data/tkomasan.php",
+              "sourceUrls": [
+                "https://game-e.com/youkai-watch3/youkai-data/tkomasan.php"
+              ],
+              "masterStatus": "individual-page-verified",
+              "method": "GAME-e個別妖怪ページの必殺技欄で技名・Lv.1威力・Lv.10威力・属性・効果を確認して転記。",
+              "checked": "2026-10-23",
+              "sourcePowerLv1": "100",
+              "sourcePowerLv10": "-",
+              "powerDecision": "GAME-e個別ページのLv.1=100、Lv.10=-を転記。Lv.10欄はダッシュ。Lv.1数値をLv.10へ流用しない。"
+            }
+          }
         },
         "descriptionAudit": {
           "source": "https://game-e.com/youkai-watch3/youkai-data/tkomasan.php",
@@ -186358,20 +186469,33 @@ window.YOKAI_DATA = [
         "type": "ultimate",
         "name": "ダークファントム乱舞",
         "level": 10,
-        "power": "詳細なし",
+        "power": "300",
         "effect": "邪悪なひとだまを飛び交わせ範囲内にダメージを与える",
         "attribute": "物理攻撃",
         "powerAudit": {
-          "source": "https://game-e.com/youkai-watch3/youkai-data/dakudakukoma.php",
-          "sourceUrls": [
-            "https://game-e.com/youkai-watch3/youkai-data/dakudakukoma.php"
+          "status": "技Lv.10威力を登録（v475）",
+          "method": "Lv.10威力＝基本威力×成長率（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄：基本威力 100・成長 300%）。ヒット数は攻略大百科の個別ページ（いりょく 100 x 1）",
+          "sources": [
+            "https://mtwildwood.net/yw3/yokai/kaped-koma",
+            "https://youkai.gamepedia.jp/yw3/monsters/19251"
           ],
-          "masterStatus": "individual-page-verified",
-          "method": "GAME-e個別妖怪ページの必殺技欄で技名・Lv.1威力・Lv.10威力・属性・効果を確認して転記。",
-          "checked": "2026-10-23",
-          "sourcePowerLv1": "100",
-          "sourcePowerLv10": "-",
-          "powerDecision": "GAME-e個別ページのLv.1=100、Lv.10=-を転記。Lv.10欄はダッシュ。Lv.1数値をLv.10へ流用しない。"
+          "check": "同じ式でジバニャン（15×300%＝45×5）・コマさん（100×300%＝300）・ちょうちんお化け（110×200%＝220）が既存の値と一致",
+          "checked": "2026-12-20",
+          "previous": {
+            "power": "詳細なし",
+            "powerAudit": {
+              "source": "https://game-e.com/youkai-watch3/youkai-data/dakudakukoma.php",
+              "sourceUrls": [
+                "https://game-e.com/youkai-watch3/youkai-data/dakudakukoma.php"
+              ],
+              "masterStatus": "individual-page-verified",
+              "method": "GAME-e個別妖怪ページの必殺技欄で技名・Lv.1威力・Lv.10威力・属性・効果を確認して転記。",
+              "checked": "2026-10-23",
+              "sourcePowerLv1": "100",
+              "sourcePowerLv10": "-",
+              "powerDecision": "GAME-e個別ページのLv.1=100、Lv.10=-を転記。Lv.10欄はダッシュ。Lv.1数値をLv.10へ流用しない。"
+            }
+          }
         },
         "descriptionAudit": {
           "source": "https://game-e.com/youkai-watch3/youkai-data/dakudakukoma.php",
@@ -190054,20 +190178,33 @@ window.YOKAI_DATA = [
         "type": "ultimate",
         "name": "不死王の豪剣",
         "level": 10,
-        "power": "詳細なし",
+        "power": "24×10",
         "effect": "特殊な合金でできた巨大な剣で斬りまくり範囲内を攻撃する",
         "attribute": "物理攻撃",
         "powerAudit": {
-          "source": "https://game-e.com/youkai-watch3/youkai-data/gokingudeddo.php",
-          "sourceUrls": [
-            "https://game-e.com/youkai-watch3/youkai-data/gokingudeddo.php"
+          "status": "技Lv.10威力を登録（v475）",
+          "method": "Lv.10威力＝基本威力×成長率（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄：基本威力 16・成長 150%）。ヒット数は攻略大百科の個別ページ（いりょく 16 x 10）",
+          "sources": [
+            "https://mtwildwood.net/yw3/yokai/king-deadward",
+            "https://youkai.gamepedia.jp/yw3/monsters/18669"
           ],
-          "masterStatus": "direct-page-verified-no-numeric-lv10-power",
-          "method": "個別妖怪ページの必殺技欄から技名・Lv.1/Lv.10威力・属性・効果を転記。Lv.10欄が「-」または空欄の場合は数値を推定せず、表示用には効果型ラベルまたは「詳細なし」を設定。",
-          "checked": "2026-10-23",
-          "sourcePowerLv1": "16×10",
-          "sourcePowerLv10": "-",
-          "powerDecision": "Lv.10威力欄は「-」。Lv.1威力16×10をLv.10値として流用していない。"
+          "check": "同じ式でジバニャン（15×300%＝45×5）・コマさん（100×300%＝300）・ちょうちんお化け（110×200%＝220）が既存の値と一致",
+          "checked": "2026-12-20",
+          "previous": {
+            "power": "詳細なし",
+            "powerAudit": {
+              "source": "https://game-e.com/youkai-watch3/youkai-data/gokingudeddo.php",
+              "sourceUrls": [
+                "https://game-e.com/youkai-watch3/youkai-data/gokingudeddo.php"
+              ],
+              "masterStatus": "direct-page-verified-no-numeric-lv10-power",
+              "method": "個別妖怪ページの必殺技欄から技名・Lv.1/Lv.10威力・属性・効果を転記。Lv.10欄が「-」または空欄の場合は数値を推定せず、表示用には効果型ラベルまたは「詳細なし」を設定。",
+              "checked": "2026-10-23",
+              "sourcePowerLv1": "16×10",
+              "sourcePowerLv10": "-",
+              "powerDecision": "Lv.10威力欄は「-」。Lv.1威力16×10をLv.10値として流用していない。"
+            }
+          }
         },
         "descriptionAudit": {
           "source": "https://game-e.com/youkai-watch3/youkai-data/gokingudeddo.php",
@@ -190176,7 +190313,7 @@ window.YOKAI_DATA = [
       "rule": "Togenyan Web published agerank formula; species statBase A/B are increased per step and Lv.60 real stats recalculated."
     },
     "moveWait": 6,
-    "moveWaitStatus": "未確認",
+    "moveWaitStatus": "確認済み（攻略大百科個別ページで待機時間を確認）",
     "moveWaitSource": {
       "url": "https://youkai.gamepedia.jp/yw3/monsters/18669",
       "name": "ゴーキングデッド 個別ページ",
@@ -190190,13 +190327,22 @@ window.YOKAI_DATA = [
       }
     },
     "moveWaitAudit": {
+      "status": "攻略大百科の個別ページで待機時間を確認（v475）",
       "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters/18669",
-      "status": "攻略大百科個別ページ＋別ドメイン資料で値一致を確認済み",
-      "nameMatched": true,
-      "officialNoMatched": true,
-      "checked": "2026-10-27",
-      "independentSecondSourceUrl": "https://gameobera.blog.jp/archives/66461481.html",
-      "independentSecondSourceValue": 6
+      "sourceValue": 6,
+      "checked": "2026-12-20",
+      "previous": {
+        "status": "未確認",
+        "audit": {
+          "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters/18669",
+          "status": "攻略大百科個別ページ＋別ドメイン資料で値一致を確認済み",
+          "nameMatched": true,
+          "officialNoMatched": true,
+          "checked": "2026-10-27",
+          "independentSecondSourceUrl": "https://gameobera.blog.jp/archives/66461481.html",
+          "independentSecondSourceValue": 6
+        }
+      }
     },
     "attributeAffinity": {
       "strong": "土",
@@ -194928,7 +195074,7 @@ window.YOKAI_DATA = [
       "rule": "Togenyan Web published agerank formula; species statBase A/B are increased per step and Lv.60 real stats recalculated."
     },
     "moveWait": 5,
-    "moveWaitStatus": "未確認",
+    "moveWaitStatus": "確認済み（攻略大百科個別ページで待機時間を確認）",
     "moveWaitSource": {
       "url": "https://youkai.gamepedia.jp/yw3/monsters/22078",
       "name": "シヴァラク 個別ページ",
@@ -194942,13 +195088,22 @@ window.YOKAI_DATA = [
       }
     },
     "moveWaitAudit": {
+      "status": "攻略大百科の個別ページで待機時間を確認（v475）",
       "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters/22078",
-      "status": "攻略大百科個別ページ＋別ドメイン資料で値一致を確認済み",
-      "nameMatched": true,
-      "officialNoMatched": true,
-      "checked": "2026-10-27",
-      "independentSecondSourceUrl": "https://youkaiwatch-nyansoku.com/archives/68543075.html",
-      "independentSecondSourceValue": 5
+      "sourceValue": 5,
+      "checked": "2026-12-20",
+      "previous": {
+        "status": "未確認",
+        "audit": {
+          "sourceUrl": "https://youkai.gamepedia.jp/yw3/monsters/22078",
+          "status": "攻略大百科個別ページ＋別ドメイン資料で値一致を確認済み",
+          "nameMatched": true,
+          "officialNoMatched": true,
+          "checked": "2026-10-27",
+          "independentSecondSourceUrl": "https://youkaiwatch-nyansoku.com/archives/68543075.html",
+          "independentSecondSourceValue": 5
+        }
+      }
     },
     "attributeAffinity": {
       "strong": "火",
@@ -195691,20 +195846,32 @@ window.YOKAI_DATA = [
         "type": "ultimate",
         "name": "はじまりの仁王拳",
         "level": 10,
-        "power": "詳細なし",
+        "power": "279",
         "effect": "全身全霊の力をこめて正面1列に強力なパンチをおみまいする",
         "attribute": "物理攻撃",
         "powerAudit": {
-          "source": "https://game-e.com/youkai-watch3/youkai-data/agyou.php",
-          "sourceUrls": [
-            "https://game-e.com/youkai-watch3/youkai-data/agyou.php"
+          "status": "技Lv.10威力を登録（v475）・ヒット数は未確認（1ヒットとして登録）",
+          "method": "Lv.10威力＝基本威力×成長率（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄：基本威力 93・成長 300%）。ヒット数を載せた資料が見つからない",
+          "sources": [
+            "https://mtwildwood.net/yw3/yokai/roary"
           ],
-          "masterStatus": "individual-page-verified",
-          "method": "GAME-e個別妖怪ページの必殺技欄で技名・Lv.1威力・Lv.10威力・属性・効果を確認して転記。",
-          "checked": "2026-10-23",
-          "sourcePowerLv1": "-",
-          "sourcePowerLv10": "-",
-          "powerDecision": "GAME-e個別ページのLv.1=-、Lv.10=-を転記。Lv.10欄はダッシュ。Lv.1数値をLv.10へ流用しない。"
+          "check": "同じ式でジバニャン（15×300%＝45×5）・コマさん（100×300%＝300）・ちょうちんお化け（110×200%＝220）が既存の値と一致",
+          "checked": "2026-12-20",
+          "previous": {
+            "power": "詳細なし",
+            "powerAudit": {
+              "source": "https://game-e.com/youkai-watch3/youkai-data/agyou.php",
+              "sourceUrls": [
+                "https://game-e.com/youkai-watch3/youkai-data/agyou.php"
+              ],
+              "masterStatus": "individual-page-verified",
+              "method": "GAME-e個別妖怪ページの必殺技欄で技名・Lv.1威力・Lv.10威力・属性・効果を確認して転記。",
+              "checked": "2026-10-23",
+              "sourcePowerLv1": "-",
+              "sourcePowerLv10": "-",
+              "powerDecision": "GAME-e個別ページのLv.1=-、Lv.10=-を転記。Lv.10欄はダッシュ。Lv.1数値をLv.10へ流用しない。"
+            }
+          }
         },
         "descriptionAudit": {
           "source": "https://game-e.com/youkai-watch3/youkai-data/agyou.php",
@@ -195983,20 +196150,33 @@ window.YOKAI_DATA = [
         "type": "ultimate",
         "name": "おんもらキィィー！！",
         "level": 10,
-        "power": "詳細なし",
+        "power": "60",
         "effect": "霊気で作ったあやしい炎を正面に吐き出し範囲内を燃やしつくす",
         "attribute": "物理攻撃",
         "powerAudit": {
-          "source": "https://game-e.com/youkai-watch3/youkai-data/onmoraki.php",
-          "sourceUrls": [
-            "https://game-e.com/youkai-watch3/youkai-data/onmoraki.php"
+          "status": "技Lv.10威力を登録（v475）",
+          "method": "Lv.10威力＝基本威力×成長率（Mt. Wildwood 個別ページの妖怪ウォッチ3の欄：基本威力 60・成長 100%）。ヒット数は攻略大百科の個別ページ（いりょく 60 x 1）",
+          "sources": [
+            "https://mtwildwood.net/yw3/yokai/letsbifrenz",
+            "https://youkai.gamepedia.jp/yw3/monsters/22514"
           ],
-          "masterStatus": "individual-page-verified",
-          "method": "GAME-e個別妖怪ページの必殺技欄で技名・Lv.1威力・Lv.10威力・属性・効果を確認して転記。",
-          "checked": "2026-10-23",
-          "sourcePowerLv1": "-",
-          "sourcePowerLv10": "-",
-          "powerDecision": "GAME-e個別ページのLv.1=-、Lv.10=-を転記。Lv.10欄はダッシュ。Lv.1数値をLv.10へ流用しない。"
+          "check": "同じ式でジバニャン（15×300%＝45×5）・コマさん（100×300%＝300）・ちょうちんお化け（110×200%＝220）が既存の値と一致",
+          "checked": "2026-12-20",
+          "previous": {
+            "power": "詳細なし",
+            "powerAudit": {
+              "source": "https://game-e.com/youkai-watch3/youkai-data/onmoraki.php",
+              "sourceUrls": [
+                "https://game-e.com/youkai-watch3/youkai-data/onmoraki.php"
+              ],
+              "masterStatus": "individual-page-verified",
+              "method": "GAME-e個別妖怪ページの必殺技欄で技名・Lv.1威力・Lv.10威力・属性・効果を確認して転記。",
+              "checked": "2026-10-23",
+              "sourcePowerLv1": "-",
+              "sourcePowerLv10": "-",
+              "powerDecision": "GAME-e個別ページのLv.1=-、Lv.10=-を転記。Lv.10欄はダッシュ。Lv.1数値をLv.10へ流用しない。"
+            }
+          }
         },
         "descriptionAudit": {
           "source": "https://game-e.com/youkai-watch3/youkai-data/onmoraki.php",
