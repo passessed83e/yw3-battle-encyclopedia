@@ -992,7 +992,7 @@
     document.addEventListener("keydown", function(e){ if (overlay && !overlay.hidden && e.key === "Escape") shut(); });
   }
   function open(btn){ ensureModal(); opener = btn || null; body.innerHTML = modalBodyHtml(); overlay.hidden = false; var c = document.getElementById("mynyanSettingsClose"); if (c) c.focus(); }
-  function shut(){ if (!overlay) return; overlay.hidden = true; var b = document.querySelector('article.card[data-yokai-card="' + target.id + '"] [data-mynyan-open]'); if (b) b.focus(); }
+  function shut(){ if (!overlay) return; overlay.hidden = true; /* v477: 閉じたら開いたボタン（ダメージ計算機ならその上部のボタン）に戻る。カードへスクロールしないよう preventScroll */ var b = (opener && document.body.contains(opener)) ? opener : document.querySelector('article.card[data-yokai-card="' + target.id + '"] [data-mynyan-open]'); if (b) { try { b.focus({ preventScroll: true }); } catch (e) { b.focus(); } } }
   document.addEventListener("click", function(e){
     var b = e.target && e.target.closest ? e.target.closest("[data-mynyan-open]") : null;
     if (!b) return;

@@ -279,6 +279,7 @@
 <style id="mynyan-v396">.mynyan-open{display:flex;flex-direction:column;align-items:flex-start;gap:4px;width:100%;margin:4px 0 8px;padding:8px 2px;background:transparent;border:0;border-bottom:1px solid var(--line,#40506a);border-radius:0;color:inherit;text-align:left;cursor:pointer}.mynyan-open:hover .mynyan-open-title{text-decoration:underline}.mynyan-open-title{font-size:13px;font-weight:700;color:var(--text,#f4f6fb)}.mynyan-open-summary{font-size:11px;line-height:1.6;color:var(--muted,#aebbd0);overflow-wrap:anywhere}.mynyan-sec h4{margin:0 0 6px;font-size:14px}.mynyan-slots{display:flex;flex-wrap:wrap;gap:6px 10px}.mynyan-slot{display:flex;align-items:center;gap:6px;font-size:.9em;white-space:nowrap}.mynyan-slot select{max-width:16em}.mynyan-summary{margin:6px 0 0;font-size:.9em}</style>
 <style id="damage-allstats-v403">.damage-stats>div:not(.dmg-allstats){display:none!important}.damage-stats .dmg-allstats{grid-column:1/-1;display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;background:#111b2c;border-radius:9px;padding:6px 8px!important}.dmg-st{display:flex;flex-direction:column;align-items:center;min-width:0;padding:2px 0;border-radius:7px;border:1px solid transparent}.dmg-st small{font-size:10px;color:#aebbd0;white-space:nowrap}.dmg-st b{font-size:17px;line-height:1.2}.dmg-st-used{border-color:currentColor;background:#ffffff0d}.dmg-st-hp{color:#ffe18b}.dmg-st-strength{color:#ffb08d}.dmg-st-spirit{color:#c0adff}.dmg-st-defense{color:#9ecbff}.dmg-st-speed{color:#8ce1d0}.dmg-st small{color:inherit;opacity:.8}</style>
 <style id="damage-hit-small-v420">.damage-ko-row>.damage-hit-line{grid-column:1/-1;margin:0;padding:0 2px;font-size:12px;color:#aebbd0;line-height:1.5;overflow-wrap:anywhere;background:none;border:0}.damage-hit-line span{color:#e6ecf7}.damage-quick-hit{margin:4px 0 0;font-size:12px;color:#aebbd0;line-height:1.5;overflow-wrap:anywhere}.damage-quick-hit span{color:#e6ecf7}</style>
+<style id="club-style-v477">.dmg-club-box{grid-column:1/-1}.dmg-club4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.dmg-club4 .dmg-club-one{display:flex;align-items:center;gap:4px;font-weight:700;font-size:12px;margin:0}.dmg-club4 select{flex:1 1 auto;min-width:0}.dmg-club-net{margin:4px 0 0;font-size:11.5px;color:var(--muted,#aebbd0)}.dmg-club-net.over{color:#ff9b8a}</style>
 <style id="perf-style-v470">/* v470: 画面外のカードは描画を省略して軽くする（見た目は変わらない） */#grid>.card{content-visibility:auto;contain-intrinsic-size:auto 440px}@media (max-width:700px){#grid>.card{contain-intrinsic-size:auto 1360px}}</style>
 <style id="soul-need-style-v461">.soul-inline{display:inline-flex;align-items:center;gap:3px;margin-left:6px;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}.soul-inline b{font-weight:800}.soul-inline img{width:18px;height:18px;object-fit:contain;margin-left:4px}.soul-need-note{margin:6px 0 0}.soul-ref{font-size:11px;margin-left:1px;vertical-align:super}.sort-box .sort2-label{display:block;margin-top:8px}.soul-inline .yoki-icon{width:14px;height:18px;margin:0 1px 0 0}</style>
 </head><body>
@@ -294,7 +295,7 @@
    <div class="damage-stats"><div class="dmg-allstats" id="dmgAtkAllStats" aria-label="攻撃側のステータス"></div><div><label>参照能力</label><strong id="dmgAtkStatName">ちから</strong></div><div><label>現在値</label><strong id="dmgAtkStat">—</strong></div></div>
    <div class="damage-subgrid">
     <div><label for="dmgBuff">ステータスバフ</label><select id="dmgBuff"><option value="0">0%</option><option>10</option><option>20</option><option>30</option><option>40</option><option>50</option><option>60</option><option>70</option><option>80</option><option>90</option><option>100</option></select></div>
-    <div><label for="dmgClubAtk">スポーツクラブ補正</label><select id="dmgClubAtk"><option>0</option><option>5</option><option>10</option><option>15</option><option>20</option><option>25</option></select></div>
+    <div id="dmgClubAtkBox" class="dmg-club-box"><label>肉体改造（スポーツクラブ・コースの回数）</label><div class="dmg-club4"><label class="dmg-club-one" title="ちからコースの回数">A<select id="dmgClubAtkA" aria-label="肉体改造（攻撃側）ちからコースの回数"><option value="0">0回</option><option value="5">1回</option><option value="10">2回</option><option value="15">3回</option><option value="20">4回</option><option value="25">5回</option></select></label><label class="dmg-club-one" title="ようりょくコースの回数">M<select id="dmgClubAtkM" aria-label="肉体改造（攻撃側）ようりょくコースの回数"><option value="0">0回</option><option value="5">1回</option><option value="10">2回</option><option value="15">3回</option><option value="20">4回</option><option value="25">5回</option></select></label><label class="dmg-club-one" title="まもりコースの回数">D<select id="dmgClubAtkD" aria-label="肉体改造（攻撃側）まもりコースの回数"><option value="0">0回</option><option value="5">1回</option><option value="10">2回</option><option value="15">3回</option><option value="20">4回</option><option value="25">5回</option></select></label><label class="dmg-club-one" title="すばやさコースの回数">S<select id="dmgClubAtkS" aria-label="肉体改造（攻撃側）すばやさコースの回数"><option value="0">0回</option><option value="5">1回</option><option value="10">2回</option><option value="15">3回</option><option value="20">4回</option><option value="25">5回</option></select></label></div><p class="dmg-club-net" id="dmgClubAtkNet">補正なし</p></div>
     <div><label for="dmgTribeAtk">陣（攻撃側）</label><select id="dmgTribeAtk"><option value="">なし</option><option value="brave3">イサマシ陣（ちから+15%）</option><option value="brave6">真イサマシ陣（ちから+25%）</option><option value="myst3">フシギ陣（ようりょく+15%）</option><option value="myst6">真フシギ陣（ようりょく+25%）</option></select></div>
     <div><label for="dmgTribeSpdAtk">プリチー陣（攻撃側）</label><select id="dmgTribeSpdAtk"><option value="">なし</option><option value="charm3">プリチー陣（すばやさ+10%）</option><option value="charm6">真プリチー陣（すばやさ+15%）</option></select></div>
     <div><label for="dmgEquipAtk">装備等の補正（±）</label><input id="dmgEquipAtk" type="number" value="0"></div>
@@ -325,7 +326,7 @@
    <div class="damage-stats"><div class="dmg-allstats" id="dmgDefAllStats" aria-label="防御側のステータス"></div><div><label>HP</label><strong id="dmgHp">—</strong></div><div><label>まもり</label><strong id="dmgDef">—</strong></div></div>
    <div class="damage-subgrid">
     <div><label for="dmgDefBuff">防御ステータスバフ</label><select id="dmgDefBuff"><option value="0">0%</option><option>10</option><option>20</option><option>30</option><option>40</option><option>50</option><option>60</option><option>70</option><option>80</option><option>90</option><option>100</option></select></div>
-    <div><label for="dmgClubDef">スポーツクラブ補正</label><select id="dmgClubDef"><option>0</option><option>5</option><option>10</option><option>15</option><option>20</option><option>25</option></select></div>
+    <div id="dmgClubDefBox" class="dmg-club-box"><label>肉体改造（スポーツクラブ・コースの回数）</label><div class="dmg-club4"><label class="dmg-club-one" title="ちからコースの回数">A<select id="dmgClubDefA" aria-label="肉体改造（防御側）ちからコースの回数"><option value="0">0回</option><option value="5">1回</option><option value="10">2回</option><option value="15">3回</option><option value="20">4回</option><option value="25">5回</option></select></label><label class="dmg-club-one" title="ようりょくコースの回数">M<select id="dmgClubDefM" aria-label="肉体改造（防御側）ようりょくコースの回数"><option value="0">0回</option><option value="5">1回</option><option value="10">2回</option><option value="15">3回</option><option value="20">4回</option><option value="25">5回</option></select></label><label class="dmg-club-one" title="まもりコースの回数">D<select id="dmgClubDefD" aria-label="肉体改造（防御側）まもりコースの回数"><option value="0">0回</option><option value="5">1回</option><option value="10">2回</option><option value="15">3回</option><option value="20">4回</option><option value="25">5回</option></select></label><label class="dmg-club-one" title="すばやさコースの回数">S<select id="dmgClubDefS" aria-label="肉体改造（防御側）すばやさコースの回数"><option value="0">0回</option><option value="5">1回</option><option value="10">2回</option><option value="15">3回</option><option value="20">4回</option><option value="25">5回</option></select></label></div><p class="dmg-club-net" id="dmgClubDefNet">補正なし</p></div>
     <div><label for="dmgTribeDef">陣（防御側）</label><select id="dmgTribeDef"><option value="">なし</option><option value="tough3">ゴーケツ陣（まもり+40%）</option><option value="tough6">真ゴーケツ陣（まもり+60%）</option></select></div>
     <div><label for="dmgTribeSpdDef">プリチー陣（防御側）</label><select id="dmgTribeSpdDef"><option value="">なし</option><option value="charm3">プリチー陣（すばやさ+10%）</option><option value="charm6">真プリチー陣（すばやさ+15%）</option></select></div>
     <div><label for="dmgEquipDef">装備等のまもり補正（±）</label><input id="dmgEquipDef" type="number" value="0"></div>
@@ -363,6 +364,11 @@
   <p class="damage-result-hint">クリックすると簡易表示を開きます</p>
  </div>
  <div class="dx-tools" id="dmgExtraTools">
+  <details class="dx-sec" id="dxAttitude" open><summary>性格による行動確率 <small>攻撃側がこうげき・妖術・とりつき・ガードを選ぶ確率</small></summary><div class="dx-body">
+   <div class="dx-at-head"><label for="dxAtNature">攻撃側の性格</label><span id="dxAtIcon" class="dx-at-icon"></span><select id="dxAtNature"></select><label id="dxAtFullHpWrap" class="dx-at-opt" hidden><input type="checkbox" id="dxAtFullHp"> 前列の味方のHPが満タン（回復の妖術を使わない）</label></div>
+   <p class="dx-note">毎ターン、妖怪ごとの基本の割合に、性格の条件の倍率をかけて行動を決めます。条件は上から順に判定され、<b>最初に当てはまった1つだけ</b>が適用されます（重ならない）。当てはまる条件にチェックを入れると、今の確率に反映します。サボる（なまける）判定はこの前に行われるため含めていません。出典：Mt. Wildwood Wiki（※参考値）。</p>
+   <div id="dxAtOut"></div>
+  </div></details>
   <details class="dx-sec" id="dxMoveCompare"><summary>技を並べて比較 <small>HP引継ぎで連続使用もわかる</small></summary><div class="dx-body">
    <p class="dx-note">「選択中の技」と追加した技を、今の攻撃側・防御側・詳細設定のまま並べて比べます。HP引継ぎをオンにすると、上から順に当てたときの相手の残りHPと、そこまでで倒せる確率を出します（命中・クリティカルの有無は今の設定のまま。確率は暫定）。</p>
    <label class="dx-carry"><input type="checkbox" id="dxMcCarry" checked> HP引継ぎ（上から順に当てる）</label>
@@ -453,7 +459,7 @@
 <div class="skill-image-modal-head"><div class="skill-image-modal-head-copy"><h2 id="skillImageModalTitle">スキルを持つ妖怪</h2><p id="skillImageModalSub">スキル名をクリックすると、同じスキルや同じ効果を持つ妖怪を一覧表示します。</p></div><button id="skillImageModalClose" type="button" data-skill-close aria-label="閉じる">閉じる ✕</button></div>
 <div id="skillImageModalBody" class="skill-image-modal-body"></div>
 </section></div>
-<script src="data/tech_master.js"></script><script src="data/description_master.js"></script><script src="data/skill_master.js"></script><script src="data/data.js"></script><script src="data/mynyan.js"></script><script src="data/name_kana.js"></script><script src="data/share_config.js"></script><script src="data/party_master.js"></script><script>
+<script src="data/tech_master.js"></script><script src="data/description_master.js"></script><script src="data/skill_master.js"></script><script src="data/data.js"></script><script src="data/mynyan.js"></script><script src="data/name_kana.js"></script><script src="data/share_config.js"></script><script src="data/party_master.js"></script><script src="data/attitude_master.js"></script><script>
 const $=id=>document.getElementById(id); const data=window.YOKAI_DATA||[]; const techMaster=window.YOKAI_TECH_MASTER||{}; const descriptionMaster=window.YOKAI_DESCRIPTION_MASTER||{}; const skillMaster=window.YOKAI_SKILL_MASTER||{}; // 旧レイアウトを維持し、スキルの共通マスターだけ参照する。
 data.forEach(y=>{y.moves=(y.moves||[]).map(m=>{if(!m||typeof m!=='object')return m;const d=descriptionMaster[`${m.type}|${m.name}`];const patched={...m};if((!patched.effect||patched.effect==='詳細なし')&&d?.effect&&d.effect!=='詳細なし'&&(d.status?.startsWith('verified-')||d.status?.startsWith('user-edited-')))patched.effect=d.effect;if(['attack','magic'].includes(m.type)){const t=techMaster[m.techId];patched.power=t?.power||patched.power||'詳細なし';}return patched;});y.skills=(y.skills||[]).map(sk=>{const raw=typeof sk==='string'?{name:sk,effect:'詳細なし'}:{...sk};const entry=skillMaster[raw.skillMasterId];const variant=entry?.variants?.find(v=>v.id===raw.skillEffectId);return {...raw,name:entry?.name||raw.name||'スキル',effect:variant?.effect||raw.effect||'詳細なし',skillMasterId:entry?.id||raw.skillMasterId||'',skillEffectId:variant?.id||raw.skillEffectId||'',effectGroupId:variant?.effectGroupId||raw.effectGroupId||''};});});
 const skillUsagesByName=new Map(),skillUsagesByEffect=new Map(),skillUsageByRelationKey=new Map();
@@ -920,8 +926,10 @@ $('bulkRank').addEventListener('change',updateBulkAgerankPreview);$('applyBulkRa
   const highSenseDefRate=el('dmgHighSenseDefType').value==='all'?0.2:0.4;
   const highSenseAtkMultiplier=1+highSenseAtkRate*highSenseCount;
   const highSenseDefMultiplier=1+highSenseDefRate*highSenseCount;
-  const buff=(num(el('dmgBuff').value)/100)*highSenseAtkMultiplier,club=num(el('dmgClubAtk').value),equip=num(el('dmgEquipAtk').value);
-  const defBuff=(num(el('dmgDefBuff').value)/100)*highSenseDefMultiplier,defClub=num(el('dmgClubDef').value),defEquip=num(el('dmgEquipDef').value);
+  /* v477: 肉体改造（スポーツクラブ）をちから・ようりょく・まもり・すばやさ別に設定。計算に使う能力（スイッチ中は元の能力）の値を加算し、すばやさは命中率に反映 *//* v478: 選ぶのは各コースの回数（1回＝+5）。下がる能力も反映：ちから・すばやさコースは まもり-2、ようりょく・まもりコースは すばやさ-2（パーティの肉体改造と同じ値） */const clubNet=side=>{const c=k=>num(el('dmgClub'+side+k)?.value)/5,a=c('A'),m=c('M'),d=c('D'),s=c('S');return {strength:5*a,spirit:5*m,defense:5*d-2*a-2*s,speed:5*s-2*m-2*d,total:a+m+d+s};};const clubOf=(side,k)=>clubNet(side)[k]||0;
+  {const sg=v=>(v>=0?'+':'')+v;for(const sd of ['Atk','Def']){const n=clubNet(sd),o=el('dmgClub'+sd+'Net');if(o){o.textContent=n.total?`A${sg(n.strength)} M${sg(n.spirit)} D${sg(n.defense)} S${sg(n.speed)}（${n.total}/5回）${n.total>5?' ※上限5回を超えています':''}`:'補正なし';o.classList.toggle('over',n.total>5);}}}
+  const buff=(num(el('dmgBuff').value)/100)*highSenseAtkMultiplier,club=clubOf('Atk',switchOn?'defense':statKey),equip=num(el('dmgEquipAtk').value);
+  const defBuff=(num(el('dmgDefBuff').value)/100)*highSenseDefMultiplier,defClub=isSpiritBased?0:clubOf('Def',switchOn?'strength':'defense'),defEquip=num(el('dmgEquipDef').value);
   /* v404: 装備（神話のうでわ・神話のゆびわ）。2資料一致の能力増減を、計算に使う能力へ加算（装備等の補正と同じ扱い） */
   const EQUIP_ITEMS={'myth-bangle':{name:'神話のうでわ',strength:65,speed:-40},'myth-ring':{name:'神話のゆびわ',spirit:65,defense:-40}};
   const eqA=EQUIP_ITEMS[el('dmgEquipItemAtk')?.value]||null,eqD=EQUIP_ITEMS[el('dmgEquipItemDef')?.value]||null;
@@ -1011,17 +1019,17 @@ $('bulkRank').addEventListener('change',updateBulkAgerankPreview);$('applyBulkRa
   /* v403: 攻撃側・防御側のステータスを5つ全部表示（色は図鑑カードの棒グラフと同じ）。計算に使う能力は補正込みの値を枠付きで表示 */
   {const KEYS=[['hp','HP'],['strength','ちから'],['spirit','ようりょく'],['defense','まもり'],['speed','すばやさ']];
    const r1=v=>Math.round(num(v)*10)/10;
-   const cells=(y,sel,used,eqi)=>KEYS.map(([k,lab])=>{const swd=!!el('dmgFieldSwitch')?.checked;const src=swd&&k==='strength'?'defense':swd&&k==='defense'?'strength':k;let v=combatStatAtAgerank(y,src,sel).value;if(eqi&&eqi[k]&&v!==null&&v!==undefined)v=num(v)+eqi[k];const u=used[k];if(u!==undefined)v=u;return `<span class="dmg-st dmg-st-${k}${u!==undefined?' dmg-st-used':''}" title="${lab}${u!==undefined?'（計算に使用・補正込み）':''}${src!==k?'（スイッチで入れ替え中）':''}"><small>${lab}</small><b>${v===null||v===undefined||v===''?'—':r1(v)}</b></span>`}).join('');
+   const cells=(y,sel,used,eqi,side)=>KEYS.map(([k,lab])=>{const swd=!!el('dmgFieldSwitch')?.checked;const src=swd&&k==='strength'?'defense':swd&&k==='defense'?'strength':k;let v=combatStatAtAgerank(y,src,sel).value;if(eqi&&eqi[k]&&v!==null&&v!==undefined)v=num(v)+eqi[k];if(k!=='hp'&&v!==null&&v!==undefined&&v!=='')v=num(v)+clubOf(side,src);const u=used[k];if(u!==undefined)v=u;return `<span class="dmg-st dmg-st-${k}${u!==undefined?' dmg-st-used':''}" title="${lab}${u!==undefined?'（計算に使用・補正込み）':''}${src!==k?'（スイッチで入れ替え中）':''}"><small>${lab}</small><b>${v===null||v===undefined||v===''?'—':r1(v)}</b></span>`}).join('');
    const atkUsed={};atkUsed[switchOn?'strength':statKey]=attackStat;
    const defUsed={hp:hp};if(!isSpiritBased)defUsed.defense=defenseStat;
-   el('dmgAtkAllStats').innerHTML=cells(a,'dmgAgerank',atkUsed,eqA);el('dmgDefAllStats').innerHTML=cells(d,'dmgDefAgerank',defUsed,eqD);}
+   el('dmgAtkAllStats').innerHTML=cells(a,'dmgAgerank',atkUsed,eqA,'Atk');el('dmgDefAllStats').innerHTML=cells(d,'dmgDefAgerank',defUsed,eqD,'Def');}
   el('dmgMin').textContent=min;el('dmgAvg').textContent=avg;el('dmgMax').textContent=max;
   const remaining=Math.max(0,hp-avg);el('dmgRemain').textContent=remaining;el('dmgHpGaugeText').textContent=`${remaining} / ${hp} (${hp>0?(remaining/hp*100).toFixed(1):0}%)`;const gauge=el('dmgHpGaugeFill');gauge.style.width=(hp>0?Math.max(0,Math.min(100,remaining/hp*100)):0)+'%';gauge.classList.toggle('low',hp>0&&remaining/hp<0.3);
   const setBar=(key,value)=>{const pct=hp>0?Math.max(0,value)/hp*100:0;el('dmgBar'+key).style.width=Math.min(100,pct)+'%';el('dmgPct'+key).textContent=pct.toFixed(1)+'%';};
   setBar('Min',min);setBar('Avg',avg);setBar('Max',max);
   /* v419: 命中率（Mt. Wildwood：98%＋（攻撃側すばやさ−防御側すばやさ）÷5、75%〜98%、小数切り捨て。妖怪ウォッチ1〜3共通の式）。v471から必殺技も同じ式で表示 */
   {const spdBase=(y,sel)=>num(combatStatAtAgerank(y,'speed',sel).value);const sa0=spdBase(a,'dmgAgerank'),sd0=spdBase(d,'dmgDefAgerank');
-   const spdA=sa0+(trSA?Math.max(1,Math.floor(sa0*trSA.pct)):0)+(eqA?.speed||0),spdD=sd0+(trSD?Math.max(1,Math.floor(sd0*trSD.pct)):0)+(eqD?.speed||0);
+   const spdA=sa0+(trSA?Math.max(1,Math.floor(sa0*trSA.pct)):0)+(eqA?.speed||0)+clubOf('Atk','speed'),spdD=sd0+(trSD?Math.max(1,Math.floor(sd0*trSD.pct)):0)+(eqD?.speed||0)+clubOf('Def','speed');
    el('dmgHitSpeeds').textContent=`${spdA}／${spdD}`;
    /* v471: 必殺技も同じ式で命中率を表示（Mt. Wildwood の必殺技の説明：98%、相手のすばやさが5上回るごとに1%下がり、75%未満にはならない） */
    {const hit=Math.floor(Math.max(75,Math.min(98,98+(spdA-spdD)/5)));el('dmgHitRate').textContent=`${hit}%（避ける確率 ${100-hit}%）／命中込みの平均 ${Math.round(avg*hit/100)}`;}}
@@ -1035,7 +1043,7 @@ $('bulkRank').addEventListener('change',updateBulkAgerankPreview);$('applyBulkRa
   window.__dmgLast={min,max,avg,hp,raw,hits,moveName:m.name,moveType:m.type,defId:d.id,defName:d.name,atkId:a.id,ultimate:isUltimate,hitText:el('dmgHitRate').textContent};try{if(window.YW3_DMG_AFTER)window.YW3_DMG_AFTER();}catch(err){}
  }
  atk.addEventListener('change',()=>{refreshMoves();update()});
- [def,move,el('dmgUltimatePower'),el('dmgUltimateStat'),...['dmgHighSenseCount','dmgHighSenseAtkType','dmgHighSenseDefType','dmgBuff','dmgClubAtk','dmgEquipAtk','dmgAgerank','dmgCriticalCount','dmgSuperCritical','dmgAttributePlay','dmgGuardBreak','dmgSuperGuardBreak','dmgGuard','dmgPotGuard','dmgAttackHalf','dmgAttributeSoul','dmgClubDef','dmgEquipDef','dmgDefAgerank','dmgDefBuff','dmgWeak','dmgResist','dmgFormation','dmgMoveAttr','dmgAutoAttr','dmgFieldFutsu','dmgFieldOre','dmgFieldSwitch','dmgFieldUnchiku','dmgEquipItemAtk','dmgEquipItemDef','dmgYamadaMode','dmgYamadaPct','dmgTribeAtk','dmgTribeDef','dmgTribeSpdAtk','dmgTribeSpdDef'].map(el)].forEach(x=>x.addEventListener('change',update));
+ [def,move,el('dmgUltimatePower'),el('dmgUltimateStat'),...['dmgHighSenseCount','dmgHighSenseAtkType','dmgHighSenseDefType','dmgBuff','dmgClubAtkA','dmgClubAtkM','dmgClubAtkD','dmgClubAtkS','dmgEquipAtk','dmgAgerank','dmgCriticalCount','dmgSuperCritical','dmgAttributePlay','dmgGuardBreak','dmgSuperGuardBreak','dmgGuard','dmgPotGuard','dmgAttackHalf','dmgAttributeSoul','dmgClubDefA','dmgClubDefM','dmgClubDefD','dmgClubDefS','dmgEquipDef','dmgDefAgerank','dmgDefBuff','dmgWeak','dmgResist','dmgFormation','dmgMoveAttr','dmgAutoAttr','dmgFieldFutsu','dmgFieldOre','dmgFieldSwitch','dmgFieldUnchiku','dmgEquipItemAtk','dmgEquipItemDef','dmgYamadaMode','dmgYamadaPct','dmgTribeAtk','dmgTribeDef','dmgTribeSpdAtk','dmgTribeSpdDef'].map(el)].forEach(x=>x.addEventListener('change',update));
  /* v471: ひらがな・カタカナ・名前の読みのどれでも検索できるようにする */const addSearch=(inputId,select)=>{const input=el(inputId),allOptions=Array.from(select.options).map(o=>{const y=data.find(v=>v.id===o.value);return {value:o.value,text:o.text,key:window.ywKanaNorm(o.text)+' '+(y?window.ywNameKey(y.name):'')}});input.addEventListener('input',()=>{const q=window.ywKanaNorm(input.value.trim());const current=select.value;select.innerHTML=allOptions.filter(o=>!q||o.key.includes(q)).map(o=>`<option value="${esc(o.value)}">${esc(o.text)}</option>`).join('');if(allOptions.some(o=>o.value===current&&(!q||o.key.includes(q))))select.value=current;select.dispatchEvent(new Event('change'));});};
  addSearch('dmgAttackerSearch',atk);addSearch('dmgDefenderSearch',def);
  refreshMoves();update();
@@ -1102,10 +1110,10 @@ const sync=()=>{
  const move=$('dmgMove')?.selectedOptions[0];$('dmgQuickMove').textContent='技：'+(move?.textContent||'—');
  [['dmgAttackerImage','dmgQuickAttackerImage'],['dmgDefenderImage','dmgQuickDefenderImage']].forEach(([from,to])=>{const a=$(from),b=$(to);b.src=a?.src||'';b.alt=a?.alt||'';b.style.visibility=a?.getAttribute('src')?'visible':'hidden';});
  const gauge=$('dmgHpGaugeFill'),gtext=text('dmgHpGaugeText');$('dmgQuickHpFill').style.width=gauge?.style.width||'0%';$('dmgQuickHpPercent').textContent=gtext||'—';
- const atk=[['ハイセンス（場の効果）',val('dmgHighSenseCount')+'個'],['とりつき種類',$('dmgHighSenseAtkType')?.selectedOptions[0]?.textContent||'—'],['ステータスバフ',val('dmgBuff')+'%'],['スポーツクラブ補正','+'+val('dmgClubAtk')],['陣',$('dmgTribeAtk')?.selectedOptions[0]?.textContent||'なし'],['プリチー陣',$('dmgTribeSpdAtk')?.selectedOptions[0]?.textContent||'なし'],['装備等の補正',val('dmgEquipAtk')],['装備',$('dmgEquipItemAtk')?.selectedOptions[0]?.textContent||'なし'],['アゲランク', $('dmgAgerank')?.selectedOptions[0]?.textContent||'—'],['攻撃位置',$('dmgFormation')?.selectedOptions[0]?.textContent||'—'],['クリティカル回数',val('dmgCriticalCount')],['超クリティカル',val('dmgSuperCritical')],['属性あそび',val('dmgAttributePlay')]];
+ const atk=[['ハイセンス（場の効果）',val('dmgHighSenseCount')+'個'],['とりつき種類',$('dmgHighSenseAtkType')?.selectedOptions[0]?.textContent||'—'],['ステータスバフ',val('dmgBuff')+'%'],['肉体改造',$('dmgClubAtkNet')?.textContent||'—'],['陣',$('dmgTribeAtk')?.selectedOptions[0]?.textContent||'なし'],['プリチー陣',$('dmgTribeSpdAtk')?.selectedOptions[0]?.textContent||'なし'],['装備等の補正',val('dmgEquipAtk')],['装備',$('dmgEquipItemAtk')?.selectedOptions[0]?.textContent||'なし'],['アゲランク', $('dmgAgerank')?.selectedOptions[0]?.textContent||'—'],['攻撃位置',$('dmgFormation')?.selectedOptions[0]?.textContent||'—'],['クリティカル回数',val('dmgCriticalCount')],['超クリティカル',val('dmgSuperCritical')],['属性あそび',val('dmgAttributePlay')]];
  /* v353: 必殺技選択時は威力と能力依存も表示 */
  if($('dmgMove')?.selectedOptions[0]?.dataset.type==='ultimate'){const ultOpt=$('dmgMove').selectedOptions[0];atk.push(['必殺技の威力',ultOpt.dataset.custom?(val('dmgUltimatePower')||'未入力'):(ultOpt.dataset.power||'—')+'（図鑑の値）'],['必殺技の能力依存',$('dmgUltimateStat')?.selectedOptions[0]?.textContent||'—']);}
- const def=[['ハイセンス（場の効果）',val('dmgHighSenseCount')+'個'],['とりつき種類',$('dmgHighSenseDefType')?.selectedOptions[0]?.textContent||'—'],['ステータスバフ',val('dmgDefBuff')+'%'],['スポーツクラブ補正','+'+val('dmgClubDef')],['陣',$('dmgTribeDef')?.selectedOptions[0]?.textContent||'なし'],['プリチー陣',$('dmgTribeSpdDef')?.selectedOptions[0]?.textContent||'なし'],['装備等の補正',val('dmgEquipDef')],['装備',$('dmgEquipItemDef')?.selectedOptions[0]?.textContent||'なし'],['アゲランク',$('dmgDefAgerank')?.selectedOptions[0]?.textContent||'—'],['属性軽減魂',val('dmgAttributeSoul')]];
+ const def=[['ハイセンス（場の効果）',val('dmgHighSenseCount')+'個'],['とりつき種類',$('dmgHighSenseDefType')?.selectedOptions[0]?.textContent||'—'],['ステータスバフ',val('dmgDefBuff')+'%'],['肉体改造',$('dmgClubDefNet')?.textContent||'—'],['陣',$('dmgTribeDef')?.selectedOptions[0]?.textContent||'なし'],['プリチー陣',$('dmgTribeSpdDef')?.selectedOptions[0]?.textContent||'なし'],['装備等の補正',val('dmgEquipDef')],['装備',$('dmgEquipItemDef')?.selectedOptions[0]?.textContent||'なし'],['アゲランク',$('dmgDefAgerank')?.selectedOptions[0]?.textContent||'—'],['属性軽減魂',val('dmgAttributeSoul')]];
  const renderRows=rows=>rows.map(([k,v])=>'<span>'+esc(k)+'：'+esc(v)+'</span>').join('');
  $('dmgQuickAtkSettings').innerHTML=renderRows(atk);$('dmgQuickDefSettings').innerHTML=renderRows(def);
  const checks=[...checkedLabels(['dmgGuardBreak','dmgSuperGuardBreak','dmgWeak','dmgResist','dmgGuard','dmgPotGuard','dmgAttackHalf','dmgFieldFutsu','dmgFieldOre','dmgFieldSwitch','dmgFieldUnchiku'])];
@@ -1127,8 +1135,8 @@ card.addEventListener('click',open);card.addEventListener('keydown',e=>{if(e.key
 (()=>{
  const $=id=>document.getElementById(id);
  const specs=[
-  {side:'攻撃側',panel:document.querySelector('#damageCalculator .damage-panel:first-child'),ids:['dmgMove','dmgMoveAttr','dmgUltimateStat','dmgUltimatePower','dmgFormation','dmgAgerank','dmgBuff','dmgHighSenseAtkType','dmgClubAtk','dmgTribeAtk','dmgTribeSpdAtk','dmgEquipItemAtk','dmgYamadaMode','dmgYamadaPct','dmgEquipAtk','dmgCriticalCount','dmgSuperCritical','dmgAttributePlay','dmgGuardBreak','dmgSuperGuardBreak'],blocks:['.damage-subgrid','.damage-inline-controls','#dmgUltimatePowerWrap','.damage-attribute-skill-row','.damage-defense-options'],buttonId:'dmgAtkSettingsOpen',refreshOn:['dmgAttacker']},
-  {side:'防御側',panel:document.querySelector('#damageCalculator .damage-panel:nth-child(2)'),ids:['dmgDefAgerank','dmgDefBuff','dmgHighSenseDefType','dmgClubDef','dmgTribeDef','dmgTribeSpdDef','dmgEquipItemDef','dmgEquipDef','dmgGuard','dmgPotGuard','dmgAttackHalf','dmgAttributeSoul','dmgAutoAttr','dmgWeak','dmgResist'],blocks:['.damage-subgrid','.damage-def-skill-row','.damage-checks','.damage-defense-options'],buttonId:'dmgDefSettingsOpen'}
+  {side:'攻撃側',panel:document.querySelector('#damageCalculator .damage-panel:first-child'),ids:['dmgMove','dmgMoveAttr','dmgUltimateStat','dmgUltimatePower','dmgFormation','dmgAgerank','dmgBuff','dmgHighSenseAtkType','dmgClubAtkA','dmgClubAtkM','dmgClubAtkD','dmgClubAtkS','dmgTribeAtk','dmgTribeSpdAtk','dmgEquipItemAtk','dmgYamadaMode','dmgYamadaPct','dmgEquipAtk','dmgCriticalCount','dmgSuperCritical','dmgAttributePlay','dmgGuardBreak','dmgSuperGuardBreak'],blocks:['.damage-subgrid','.damage-inline-controls','#dmgUltimatePowerWrap','.damage-attribute-skill-row','.damage-defense-options'],buttonId:'dmgAtkSettingsOpen',refreshOn:['dmgAttacker']},
+  {side:'防御側',panel:document.querySelector('#damageCalculator .damage-panel:nth-child(2)'),ids:['dmgDefAgerank','dmgDefBuff','dmgHighSenseDefType','dmgClubDefA','dmgClubDefM','dmgClubDefD','dmgClubDefS','dmgTribeDef','dmgTribeSpdDef','dmgEquipItemDef','dmgEquipDef','dmgGuard','dmgPotGuard','dmgAttackHalf','dmgAttributeSoul','dmgAutoAttr','dmgWeak','dmgResist'],blocks:['.damage-subgrid','.damage-def-skill-row','.damage-checks','.damage-defense-options'],buttonId:'dmgDefSettingsOpen'}
  ];
  const getValue=id=>{const e=$(id);if(!e)return '';if(e.type==='checkbox')return e.checked?'あり':'なし';if(e.tagName==='SELECT'){const t=e.selectedOptions[0]?.textContent||e.value;/* v353: ステータスバフは選択肢の表示が「0%」と「10」で混在しているため概要では%に統一 */return (id==='dmgBuff'||id==='dmgDefBuff')&&/^\d+$/.test(t)?t+'%':t;}return e.value;};
  /* v353: label[for]が無いチェックボックスは親labelの文字を使い、内部IDを表示しない */
@@ -1166,7 +1174,7 @@ card.addEventListener('click',open);card.addEventListener('keydown',e=>{if(e.key
  const box=id=>{const e=$(id);return e?e.parentElement:null;};
  const groups=[
   ['技',[box('dmgMove'),box('dmgMoveAttr'),$('dmgUltimatePowerWrap'),box('dmgFormation')]],
-  ['能力',[box('dmgAgerank'),box('dmgBuff'),box('dmgHighSenseAtkType'),box('dmgClubAtk'),box('dmgTribeAtk'),box('dmgTribeSpdAtk')]],
+  ['能力',[box('dmgAgerank'),box('dmgBuff'),box('dmgHighSenseAtkType'),$('dmgClubAtkBox'),box('dmgTribeAtk'),box('dmgTribeSpdAtk')]],
   ['装備',[box('dmgEquipItemAtk'),box('dmgYamadaMode'),$('dmgYamadaPctWrap'),box('dmgEquipAtk')]],
   ['技の補正・特性',[box('dmgCriticalCount'),box('dmgSuperCritical'),box('dmgAttributePlay'),document.querySelector('#dmgAtkSettingsOpenModal .damage-defense-options')]]
  ];
@@ -1515,7 +1523,7 @@ card.addEventListener('click',open);card.addEventListener('keydown',e=>{if(e.key
  if(!content)return;
  const box=id=>{const e=$(id);return e?e.parentElement:null;};
  const groups=[
-  ['能力',[box('dmgDefAgerank'),box('dmgDefBuff'),box('dmgHighSenseDefType'),box('dmgClubDef'),box('dmgTribeDef'),box('dmgTribeSpdDef')]],
+  ['能力',[box('dmgDefAgerank'),box('dmgDefBuff'),box('dmgHighSenseDefType'),$('dmgClubDefBox'),box('dmgTribeDef'),box('dmgTribeSpdDef')]],
   ['装備',[box('dmgEquipItemDef'),box('dmgEquipDef')]],
   ['防御効果',[modal.querySelector('.damage-defense-options')]],
   ['弱点・得意',[modal.querySelector('.damage-checks')]]
@@ -1829,11 +1837,12 @@ ${setMsg?`<p class="pf-set-msg">${esc(setMsg)}</p>`:''}<p class="party-muted pf-
  const rerender=()=>{if(typeof window.renderParty==='function')window.renderParty();};
  const refreshStatus=()=>{const el=document.getElementById('pfSetStatus');if(el)el.innerHTML=setStatus();};
  /* v438: 性格・そうび・肉体改造・ランク・そうび名の変更では、パーティ欄全体を作り直さず、その枠のマスとカードだけを書き換える（軽量化） */
+ const TOUCH_SEL=()=>{try{return matchMedia('(pointer:coarse)').matches||/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);}catch(e){return false;}};
  const focusKey=el=>{if(!el||!el.dataset)return null;const d=el.dataset;if(d.pfClub)return `[data-pf-club="${d.pfClub}"]`;if(d.pfAgerank!==undefined)return '[data-pf-agerank]';if(d.pfEquipName!==undefined)return `[data-pf-equip-name][data-pf-slot="${d.pfSlot}"]`;if(d.pfPick)return `[data-pf-pick="${d.pfPick}"]`+(d.pfSlot?`[data-pf-slot="${d.pfSlot}"]`:'');if(d.pfSwap)return '[data-pf-swap]';return null;};
  const refreshSlot=u=>{let done=false;
   ['main','sub'].forEach(k=>{const i=layout[k].indexOf(u);if(i<0)return;const el=document.querySelector(`[data-pf-cell="${k}:${i}"]`);if(el){el.outerHTML=cell(k,i);done=true;}});
   const card=document.querySelector(`[data-pf-card="${CSS.escape(u)}"]`);
-  if(card){const a=document.activeElement,fk=a&&card.contains(a)?focusKey(a):null;card.outerHTML=buildCard(u);done=true;if(fk){const n=document.querySelector(`[data-pf-card="${CSS.escape(u)}"] ${fk}`);if(n)n.focus({preventScroll:true});}}
+  if(card){const a=document.activeElement,fk=a&&card.contains(a)?focusKey(a):null;card.outerHTML=buildCard(u);done=true;if(fk){const n=document.querySelector(`[data-pf-card="${CSS.escape(u)}"] ${fk}`);/* v479: タッチ端末（iPhone など）で選択リスト（肉体改造の回数・ランク）にフォーカスを戻すと、閉じた直後にもう一度リストが開くため、選択リストはタッチ端末ではフォーカスを戻さない */if(n&&!(n.tagName==='SELECT'&&TOUCH_SEL()))n.focus({preventScroll:true});}}
   if(!done){rerender();return;}refreshStatus();};
  /* マスの操作（タップで選択→移動） */
  document.addEventListener('click',e=>{
@@ -2008,10 +2017,11 @@ ${setMsg?`<p class="pf-set-msg">${esc(setMsg)}</p>`:''}<p class="party-muted pf-
   const drawCell=async(k,i,x0,y0)=>{const u=c.layout[k][i],s=u&&{x:byId(c.inst[u].id),b:c.inst[u].b};
    rr(g,x0,y0,CS,CS,10);g.fillStyle=s?'#332a48':'#1d1729';g.fill();g.strokeStyle=s?'#6f5c94':'#3b3054';g.lineWidth=1.5;g.stroke();if(!s)return;
    drawFit(g,await get(iconSrc(s.x),s.x.image),x0+16,y0+6,72,72);
-   const n=nat(s.b.nature);if(n){const ni=await get(n.icon);if(ni){g.fillStyle='rgba(20,16,28,.75)';g.beginPath();g.arc(x0+16,y0+16,14,0,Math.PI*2);g.fill();drawFit(g,ni,x0+3,y0+3,26,26);}}
-   const eqs=equipSlots(s.x).map(q=>eqp(s.b[eqKey(q)])).filter(Boolean);for(let j=0;j<eqs.length;j++){const ei=await get(eqs[j].icon);drawFit(g,ei,x0+CS-27-j*24,y0+4,24,24);}
+   /* v476: 大辞典のボードに合わせる（性格・そうびは影付きのアイコンのみ。そうびは右上に縦に並べる。移動待機は紫の枠・白い文字） */const shOn=()=>{g.shadowColor='rgba(0,0,0,.95)';g.shadowBlur=4;g.shadowOffsetX=0;g.shadowOffsetY=0;},shOff=()=>{g.shadowColor='transparent';g.shadowBlur=0;};
+   const n=nat(s.b.nature);if(n){const ni=await get(n.icon);if(ni){shOn();drawFit(g,ni,x0+4,y0+4,24,24);shOff();}}
+   const eqs=equipSlots(s.x).map(q=>eqp(s.b[eqKey(q)])).filter(Boolean);for(let j=0;j<eqs.length;j++){const ei=await get(eqs[j].icon);shOn();drawFit(g,ei,x0+CS-28,y0+4+j*26,24,24);shOff();}
    const r=rankOf(s.x,s.b);if(RANK_ICON[r])drawFit(g,await get(RANK_ICON[r]),x0+3,y0+52,26,26);
-   const w=waitText(s.x);g.font=`bold 14px ${FONT}`;const tw=Math.max(18,g.measureText(w).width+8);g.fillStyle='rgba(20,16,28,.85)';rr(g,x0+CS-tw-4,y0+60,tw,18,9);g.fill();g.fillStyle='#ffe18b';g.textAlign='center';g.fillText(w,x0+CS-4-tw/2,y0+74);
+   const w=waitText(s.x);g.font=`bold 14px ${FONT}`;const tw=Math.max(18,g.measureText(w).width+8);rr(g,x0+CS-tw-4,y0+60,tw,18,9);g.fillStyle='#0b111c';g.fill();g.strokeStyle='#6f5c94';g.lineWidth=1.2;g.stroke();g.fillStyle='#f2eaf8';g.textAlign='center';g.fillText(w,x0+CS-4-tw/2,y0+74);
    g.fillStyle='#f7f2fb';g.font=`bold 13px ${FONT}`;g.fillText(fit(g,s.x.name,CS-8),x0+CS/2,y0+97);g.textAlign='left';};
   for(let i=0;i<9;i++)await drawCell('main',i,36+(i%3)*(CS+GAP),144+Math.floor(i/3)*(CS+GAP));
   for(let i=0;i<3;i++)await drawCell('sub',i,36+i*(CS+GAP),502);
@@ -2587,4 +2597,106 @@ header p{color:#f1dcc7}
 .primary:disabled{box-shadow:none}
 </style>
 <style id="site-credit-style-v458">.site-credit{max-width:1200px;margin:24px auto 0;padding:14px 16px 28px;border-top:1px solid var(--line);font-size:11px;line-height:1.6;color:var(--muted)}.site-credit p{margin:0 0 4px}.site-credit a{color:var(--muted)}</style>
+<style id="attitude-style-v477">
+.dx-at-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.dx-at-head label{font-size:12.5px}
+.dx-at-head select{width:auto!important;min-width:9em;max-width:14em;flex:0 1 auto}
+.dx-at-icon img{width:26px;height:26px;display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6))}
+.dx-at-opt{display:flex!important;align-items:center;gap:4px;font-size:12px!important;width:auto!important;margin:0!important}
+.dx-at-opt input{width:auto!important;min-height:0!important;margin:0!important;flex:none}
+.dx-at-now{background:#0b1320;border:1px solid #3d4b62;border-radius:10px;padding:10px 12px}
+.dx-at-now-h{font-weight:700;font-size:13px;margin-bottom:6px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.dx-at-now-h small{font-weight:400;color:var(--muted,#aebbd0);font-size:11.5px}
+.dx-at-bars{display:grid;gap:5px}
+.dx-at-bar{display:grid;grid-template-columns:5em minmax(0,1fr) 4.2em;align-items:center;gap:8px;font-size:12.5px}
+.dx-at-bar strong{text-align:right}
+.dx-at-track{height:10px;background:#1c2738;border-radius:6px;overflow:hidden}
+.dx-at-track>div{height:100%;background:linear-gradient(90deg,#7fb0ff,#b48bff);border-radius:6px}
+.dx-at-table td.dx-at-cond{white-space:normal;min-width:11em;max-width:28em;line-height:1.45}
+.dx-at-table td.dx-at-cond small{display:block;color:var(--muted,#aebbd0);font-size:11px}
+.dx-at-loafrow input[type=number]{width:5em!important;flex:none}.dx-at-loafrow select{width:auto!important;flex:none}
+.dx-at-loaf .dx-at-track>div{background:linear-gradient(90deg,#8a93a6,#c2c8d4)}
+.dx-at-loafnote{margin-top:6px!important}
+.dx-at-lvbox>summary{cursor:pointer;font-size:12.5px;color:var(--muted,#aebbd0)}
+.dx-at-lv{display:grid;grid-template-columns:repeat(auto-fill,minmax(9.5em,1fr));gap:6px;margin-top:6px}
+.dx-at-lv1{display:flex!important;align-items:center;gap:4px;font-size:12px!important;margin:0!important}
+.dx-at-lv1 span{min-width:4.2em}
+.dx-at-lv1 input{width:4.5em!important;flex:none;min-height:0}
+.dx-at-table tr.dx-at-on td{background:rgba(127,176,255,.14)}
+.dx-at-table td b{color:#ffd27a}
+.dx-at-table tr.dx-at-off td{opacity:.5}
+.dx-at-table tr.dx-at-off td.dx-at-cond{opacity:.75}
+.dx-at-table td small b.dx-at-no{color:#ff9b8a}
+</style>
+<script id="attitude-script-v477">
+/* v477: 性格（Attitude）による行動確率。出典 Mt. Wildwood Wiki（attitudes.php?g=yw3 と各妖怪ページの YW3 Battle Behaviour）
+   v480: ねらう敵を指定しているときはその敵だけで判定する条件に注記。
+   v482: ユーザーの指定によりサボりは考慮しない（v480・v481で入れたサボりの計算と入力欄は外した）。
+   v483: 自分のとりつきが良いとりつきか悪いとりつきかをデータ（とりつきの良/悪）から自動で判定し、合わない条件（条件の「自分のとりつきが悪い/良いとりつき」）は当てはまらないものとして扱う。
+         良/悪が未登録の妖怪は説明文（アップ・回復→良、ダウン・減る など→悪）から判定し、判定できなければ不明として手動のまま。自分の妖術が回復かどうかも同様に自動判定。 */
+(function(){
+ const AM=window.YW3_ATTITUDE,root=document.getElementById('dxAttitude');
+ if(!AM||!root)return;
+ const $=id=>document.getElementById(id);
+ const PM=window.YW3_PARTY_MASTER||{natures:[]};
+ const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const KEY='yw3_dmg_attitude_v477';
+ let natId='';try{natId=localStorage.getItem(KEY)||'';}catch(e){}
+ const sel=$('dxAtNature');
+ sel.innerHTML=AM.natures.map(n=>`<option value="${n.id}">${esc(n.name)}</option>`).join('');
+ if(AM.natures.some(n=>n.id===natId))sel.value=natId;
+ const checks=new Set();
+ const PIN=new Set([1,2,3,4,5,6,10,11,12,19,20,21,22,29,30]);
+ const yk=()=>{const L=window.__dmgLast,D=window.YOKAI_DATA||[];const id=L&&L.atkId||$('dmgAttacker')?.value;return D.find(y=>String(y.id)===String(id))||null;};
+ const NEG_C=new Set([4,5,6]),POS_C=new Set([7,8,9]),HEAL_C=new Set([0]);
+ const insp=y=>{const m=(y&&y.moves||[]).find(m=>m.type==='possession');if(!m)return {a:null,name:'',how:'とりつきのデータなし'};
+  if(m.alignment==='良'||m.alignment==='悪')return {a:m.alignment,name:m.name,how:'データ'};
+  const t=String(m.effect||'')+' '+String(m.power||'');
+  if(/ダウン|減る|減少|低下|行動しなくなる|からめ/.test(t))return {a:'悪',name:m.name,how:'説明文から判定'};
+  if(/アップ|回復/.test(t))return {a:'良',name:m.name,how:'説明文から判定'};
+  return {a:null,name:m.name,how:'良/悪が未確認'};};
+ const heals=y=>!!(y&&(y.moves||[]).some(m=>m.type==='magic'&&m.attribute==='回復'));
+ const pct=(w)=>{const t=w.reduce((a,b)=>a+b,0);return t>0?w.map(x=>x/t*100):null;};
+ const f=x=>x==null?'—':(Math.round(x*10)/10).toFixed(1).replace(/\.0$/,'')+'%';
+ function render(){
+  const y=yk(),n=AM.natures.find(x=>x.id===sel.value)||AM.natures[0];
+  const ic=(PM.natures.find(x=>x.name===n.name)||{}).icon;
+  $('dxAtIcon').innerHTML=ic?`<img src="${esc(ic)}" alt="">`:'';
+  if(!y){$('dxAtOut').innerHTML='<p class="dx-note">攻撃側の妖怪を選ぶと表示します。</p>';return;}
+  const W=y.officialNo!=null?AM.weights[String(y.officialNo)]:null;
+  let base=null,amb=false;
+  if(Array.isArray(W)&&typeof W[0]==='number')base=W;else if(Array.isArray(W)&&Array.isArray(W[0])){amb=true;base=W[0];}
+  if(!base){$('dxAtOut').innerHTML=`<p class="dx-note">${esc(y.name)}の行動の基本割合は未確認です（Mt. Wildwood で取得できませんでした）。</p>`;return;}
+  const fullHp=$('dxAtFullHp').checked, healer=heals(y);
+  $('dxAtFullHpWrap').hidden=!healer;
+  const adj=w=>{w=w.slice();if(healer&&fullHp)w[1]=0;return w;};
+  const IN=insp(y);
+  const never=c=>(NEG_C.has(c)&&IN.a==='良')?'自分のとりつきが良いとりつきなので当てはまらない':(POS_C.has(c)&&IN.a==='悪')?'自分のとりつきが悪いとりつきなので当てはまらない':(HEAL_C.has(c)&&!healer)?'自分の妖術が回復ではないので当てはまらない':'';
+  const rows=n.rules.map((r,i)=>({i,cond:r[0],m:r.slice(1),no:never(r[0])}));
+  let applied=null;for(const r of rows){if(!r.no&&checks.has(n.id+':'+r.i)){applied=r;break;}}
+  const cur=adj(applied?base.map((v,k)=>v*applied.m[k]):base),cp=pct(cur);
+  const H=['こうげき','妖術','とりつき','ガード'];
+  let h=`<div class="dx-at-now"><div class="dx-at-now-h">${esc(y.name)}（${esc(n.name)}）の今の行動確率<small>${applied?'適用中：条件'+(applied.i+1):'条件なし'}${healer&&fullHp?'／回復妖術を使わない':''}</small></div><div class="dx-at-bars">`;
+  H.forEach((t,k)=>{const v=cp?cp[k]:null;h+=`<div class="dx-at-bar"><span>${t}</span><div class="dx-at-track"><div style="width:${v==null?0:Math.min(100,v).toFixed(1)}%"></div></div><strong>${f(v)}</strong></div>`;});
+  h+=`</div>${cp?'':'<p class="dx-note">すべての行動が0倍になるため、この条件での行動は未確認です。</p>'}</div>`;
+  h+=`<p class="dx-note">自分のとりつき：${IN.a?`<b>${IN.a==='良'?'良いとりつき':'悪いとりつき'}</b>`:'<b>不明</b>'}${IN.name?'（'+esc(IN.name)+'）':''}${IN.how!=='データ'?'　※'+esc(IN.how):''}／自分の妖術：${healer?'回復':'回復以外'}（自動で判定）</p>`;
+  h+=`<p class="dx-note">基本の割合（性格の条件なし）：こうげき ${base[0]}%／妖術 ${base[1]}%／とりつき ${base[2]}%／ガード ${base[3]}%${amb?'<br>※同じ図鑑番号の妖怪が複数あり、割合が違うため要確認です。':''}</p>`;
+  h+=`<div class="dx-scroll"><table class="dx-table dx-at-table"><thead><tr><th>当てはまる</th><th>条件（上から判定）</th><th>こうげき</th><th>妖術</th><th>とりつき</th><th>ガード</th><th>倍率 攻/術/と/ガ</th></tr></thead><tbody>`;
+  const line=(label,ck,mtxt,w,on,note,off)=>{const p=pct(adj(w));return `<tr class="${on?'dx-at-on':''}${off?' dx-at-off':''}"><td>${ck}</td><td class="dx-at-cond">${label}${note?`<small>${note}</small>`:''}</td>${[0,1,2,3].map(k=>`<td>${p?f(p[k]):'—'}</td>`).join('')}<td>${mtxt}</td></tr>`;};
+  h+=line('条件なし（どれも当てはまらない）','',`—`,base,!applied,'');
+  const seen=new Set();
+  rows.forEach(r=>{const c=AM.conds[String(r.cond)]||{text:'（不明）'};const k=n.id+':'+r.i;const dup=seen.has(r.cond);seen.add(r.cond);
+   const note=[r.no?'<b class="dx-at-no">'+r.no+'</b>':'',(NEG_C.has(r.cond)||POS_C.has(r.cond))&&!IN.a&&!r.no?'※自分のとりつきの良/悪が不明のため手動で判断':'',PIN.has(r.cond)?'ねらう敵を指定しているときは、その敵だけで判定':'',c.note||'',dup?'※同じ条件が上にあるため、実際には適用されない（サイトの表のまま掲載）':''].filter(Boolean).join('／');
+   h+=line(`${r.i+1}. ${esc(c.text)}`,`<input type="checkbox" data-at-k="${k}"${checks.has(k)&&!r.no?' checked':''}${r.no?' disabled':''} aria-label="条件${r.i+1}が当てはまる">`,r.m.map(v=>v===1?'1':(v===0?'<b>0</b>':`<b>${v}</b>`)).join(' / '),base.map((v,kk)=>v*r.m[kk]),applied&&applied.i===r.i,note,!!r.no);});
+  h+='</tbody></table></div>';
+  $('dxAtOut').innerHTML=h;
+ }
+ root.addEventListener('change',e=>{const t=e.target;if(t.dataset&&t.dataset.atK){if(t.checked)checks.add(t.dataset.atK);else checks.delete(t.dataset.atK);render();}else if(t===sel){try{localStorage.setItem(KEY,sel.value);}catch(err){}render();}else if(t.id==='dxAtFullHp')render();});
+ let tm=0;const later=()=>{clearTimeout(tm);tm=setTimeout(()=>{try{render();}catch(e){}},30);};
+ const prev=window.YW3_DMG_AFTER;
+ window.YW3_DMG_AFTER=function(){try{if(prev)return prev.apply(this,arguments);}finally{later();}};
+ $('dmgAttacker')?.addEventListener('change',later);
+ render();
+})();
+</script>
 </body></html>
