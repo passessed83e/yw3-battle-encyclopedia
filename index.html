@@ -364,7 +364,7 @@
   <p class="damage-result-hint">クリックすると簡易表示を開きます</p>
  </div>
  <div class="dx-tools" id="dmgExtraTools">
-  <details class="dx-sec" id="dxAttitude" open><summary>性格による行動確率 <small>攻撃側がこうげき・妖術・とりつき・ガードを選ぶ確率</small></summary><div class="dx-body">
+  <details class="dx-sec" id="dxAttitude"><summary>性格による行動確率 <small>攻撃側がこうげき・妖術・とりつき・ガードを選ぶ確率</small></summary><div class="dx-body">
    <div class="dx-at-head"><label for="dxAtNature">攻撃側の性格</label><span id="dxAtIcon" class="dx-at-icon"></span><select id="dxAtNature"></select><label id="dxAtFullHpWrap" class="dx-at-opt" hidden><input type="checkbox" id="dxAtFullHp"> 前列の味方のHPが満タン（回復の妖術を使わない）</label></div>
    <p class="dx-note">毎ターン、妖怪ごとの基本の割合に、性格の条件の倍率をかけて行動を決めます。条件は上から順に判定され、<b>最初に当てはまった1つだけ</b>が適用されます（重ならない）。当てはまる条件にチェックを入れると、今の確率に反映します。サボる（なまける）判定はこの前に行われるため含めていません。出典：Mt. Wildwood Wiki（※参考値）。</p>
    <div id="dxAtOut"></div>
@@ -446,7 +446,7 @@
 </div>
 <p id="bulkStatus" class="bulk-status" role="status" aria-live="polite">一括適用すると、各対象妖怪の個別アゲランク設定も選択したランクにそろいます。</p>
 </section>
-<!-- v437: 絞り込みボタンと検索欄をパーティ編成の下に移動 --><div class="filter-launch-row"><button type="button" class="primary filter-launch" id="openFilters">☷ 絞り込みを開く</button><div class="search-box top-search"><label for="q">妖怪名・技・スキルを検索</label><input id="q" placeholder="例：アチャー、火花の術、ちから大アップ"></div></div>
+<!-- v437: 絞り込みボタンと検索欄をパーティ編成の下に移動 --><div class="filter-launch-row"><button type="button" class="primary filter-launch" id="openFilters">☷ 絞り込みを開く</button><button type="button" class="filter-launch" id="openSkillList" aria-haspopup="dialog">スキル一覧</button><div class="search-box top-search"><label for="q">妖怪名・技・スキルを検索</label><input id="q" placeholder="例：アチャー、火花の術、ちから大アップ"></div></div>
 <div class="toolbar"><div class="count" id="count" aria-live="polite"></div><div class="buttons"><button id="clear">条件をリセット</button><button id="clearCompare" type="button">比較を全て解除</button><button class="primary" id="showCompare">比較を見る（0/4）</button></div></div><section class="grid" id="grid" aria-label="妖怪一覧"></section>
 </main>
 <!-- v458: 最小限の権利表記と出典（v459: 出典は個体値チェッカーとMt. Wildwood Wikiのみ） -->
@@ -454,14 +454,21 @@
 <p>当サイトは非公式のファンサイトで、株式会社レベルファイブ・関係各社とは関係ありません。「妖怪ウォッチ」の名称・画像などの権利は各権利者に帰属します。© LEVEL-5 Inc.</p>
 <p>データの出典：<a href="https://togenyanweb.appspot.com/Yokai/yw3/ivChecker.html" target="_blank" rel="noopener">個体値チェッカー</a>・<a href="https://mtwildwood.net/yw3/" target="_blank" rel="noopener">Mt. Wildwood Wiki</a> ほか。一部は独自の検証による暫定値です。</p>
 </footer>
+<!-- v487: スキル一覧（分類ごと） -->
+<div class="skill-list-modal" id="skillListModal" aria-hidden="true">
+<section class="skill-list-dialog" role="dialog" aria-modal="true" aria-labelledby="skillListTitle" tabindex="-1">
+<div class="skill-list-head"><div><h2 id="skillListTitle">スキル一覧</h2><p>スキルを押すと、そのスキル（同じ効果のスキルも含む）を持つ妖怪を表示します。点線の「再掲」は、効果が複数あるためほかの分類にも入っているスキルです。</p></div><button type="button" id="skillListClose" aria-label="閉じる">閉じる ✕</button></div>
+<div class="skill-list-tools"><input type="search" id="skillListSearch" placeholder="スキル名・効果で探す" aria-label="スキル名・効果で探す"><label class="skill-list-opt"><input type="checkbox" id="skillListEffect"> 効果も表示</label><span id="skillListCount" class="skill-list-count"></span></div>
+<div class="skill-list-body" id="skillListBody"></div>
+</section></div>
 <div class="skill-image-modal" id="skillImageModal" aria-hidden="true">
 <section class="skill-image-dialog" role="dialog" aria-modal="true" aria-labelledby="skillImageModalTitle" aria-describedby="skillImageModalSub" tabindex="-1">
 <div class="skill-image-modal-head"><div class="skill-image-modal-head-copy"><h2 id="skillImageModalTitle">スキルを持つ妖怪</h2><p id="skillImageModalSub">スキル名をクリックすると、同じスキルや同じ効果を持つ妖怪を一覧表示します。</p></div><button id="skillImageModalClose" type="button" data-skill-close aria-label="閉じる">閉じる ✕</button></div>
 <div id="skillImageModalBody" class="skill-image-modal-body"></div>
 </section></div>
-<script src="data/tech_master.js"></script><script src="data/description_master.js"></script><script src="data/skill_master.js"></script><script src="data/data.js"></script><script src="data/mynyan.js"></script><script src="data/name_kana.js"></script><script src="data/share_config.js"></script><script src="data/party_master.js"></script><script src="data/attitude_master.js"></script><script>
+<script src="data/tech_master.js"></script><script src="data/description_master.js"></script><script src="data/skill_master.js"></script><script src="data/skill_detail.js"></script><script src="data/skill_groups.js"></script><script src="data/data.js"></script><script src="data/mynyan.js"></script><script src="data/name_kana.js"></script><script src="data/share_config.js"></script><script src="data/party_master.js"></script><script src="data/attitude_master.js"></script><script>
 const $=id=>document.getElementById(id); const data=window.YOKAI_DATA||[]; const techMaster=window.YOKAI_TECH_MASTER||{}; const descriptionMaster=window.YOKAI_DESCRIPTION_MASTER||{}; const skillMaster=window.YOKAI_SKILL_MASTER||{}; // 旧レイアウトを維持し、スキルの共通マスターだけ参照する。
-data.forEach(y=>{y.moves=(y.moves||[]).map(m=>{if(!m||typeof m!=='object')return m;const d=descriptionMaster[`${m.type}|${m.name}`];const patched={...m};if((!patched.effect||patched.effect==='詳細なし')&&d?.effect&&d.effect!=='詳細なし'&&(d.status?.startsWith('verified-')||d.status?.startsWith('user-edited-')))patched.effect=d.effect;if(['attack','magic'].includes(m.type)){const t=techMaster[m.techId];patched.power=t?.power||patched.power||'詳細なし';}return patched;});y.skills=(y.skills||[]).map(sk=>{const raw=typeof sk==='string'?{name:sk,effect:'詳細なし'}:{...sk};const entry=skillMaster[raw.skillMasterId];const variant=entry?.variants?.find(v=>v.id===raw.skillEffectId);return {...raw,name:entry?.name||raw.name||'スキル',effect:variant?.effect||raw.effect||'詳細なし',skillMasterId:entry?.id||raw.skillMasterId||'',skillEffectId:variant?.id||raw.skillEffectId||'',effectGroupId:variant?.effectGroupId||raw.effectGroupId||''};});});
+data.forEach(y=>{y.moves=(y.moves||[]).map(m=>{if(!m||typeof m!=='object')return m;const d=descriptionMaster[`${m.type}|${m.name}`];const patched={...m};if((!patched.effect||patched.effect==='詳細なし')&&d?.effect&&d.effect!=='詳細なし'&&(d.status?.startsWith('verified-')||d.status?.startsWith('user-edited-')))patched.effect=d.effect;if(['attack','magic'].includes(m.type)){const t=techMaster[m.techId];patched.power=t?.power||patched.power||'詳細なし';}return patched;});y.skills=(y.skills||[]).map(sk=>{const raw=typeof sk==='string'?{name:sk,effect:'詳細なし'}:{...sk};const entry=skillMaster[raw.skillMasterId];const variant=entry?.variants?.find(v=>v.id===raw.skillEffectId);return {...raw,name:entry?.name||raw.name||'スキル',effect:(window.ywSkillNote?window.ywSkillNote(entry?.id||raw.skillMasterId,variant?.effect||raw.effect||'詳細なし'):(variant?.effect||raw.effect||'詳細なし')),skillMasterId:entry?.id||raw.skillMasterId||'',skillEffectId:variant?.id||raw.skillEffectId||'',effectGroupId:variant?.effectGroupId||raw.effectGroupId||''};});});
 const skillUsagesByName=new Map(),skillUsagesByEffect=new Map(),skillUsageByRelationKey=new Map();
 data.forEach(y=>(y.skills||[]).forEach(sk=>{const rec={yokai:y,skill:sk};const key=`${y.id}|${sk.skillEffectId||sk.skillMasterId||sk.name}`;skillUsageByRelationKey.set(key,rec);for(const [map,mapKey] of [[skillUsagesByName,sk.skillMasterId],[skillUsagesByEffect,sk.effectGroupId]]){if(!mapKey)continue;if(!map.has(mapKey))map.set(mapKey,[]);map.get(mapKey).push(rec);}}));
 const selected=new Set();
@@ -577,7 +584,7 @@ function skillImageTile(rec,currentId){const y=rec.yokai,im=y.image||'',fallback
 function combineRelatedSkillRows(nameRows,effectRows){const byId=new Map();const add=(rows,label)=>{for(const row of rows||[]){if(!row||!row.yokai)continue;const id=row.yokai.id;if(!byId.has(id))byId.set(id,{...row,relationLabels:[]});const merged=byId.get(id);if(!merged.relationLabels.includes(label))merged.relationLabels.push(label);}};add(nameRows,'同じスキル名');add(effectRows,'同じ効果');return [...byId.values()].sort((a,b)=>(a.yokai.officialNo??99999)-(b.yokai.officialNo??99999)||String(a.yokai.name||'').localeCompare(String(b.yokai.name||''),'ja'));}
 function renderSkillImageSection(title,rows,currentId){const list=rows||[];return `<section class="skill-image-section"><div class="skill-image-section-head"><h3>${title}</h3><span class="skill-image-count">${list.length}体（重複なし）</span></div>${list.length?`<div class="skill-yokai-grid">${list.map(r=>skillImageTile(r,currentId)).join('')}</div>`:'<p class="skill-image-empty">該当する妖怪はいません。</p>'}</section>`;}
 let lastSkillTrigger=null,previousBodyOverflow='';
-function openSkillImageModal(key){const source=skillUsageByRelationKey.get(key);if(!source)return;lastSkillTrigger=document.activeElement;const nameRows=skillUsagesByName.get(source.skill.skillMasterId)||[source];const effectRows=source.skill.effectGroupId?(skillUsagesByEffect.get(source.skill.effectGroupId)||[source]):[source];const combinedRows=combineRelatedSkillRows(nameRows,effectRows);$('skillImageModalTitle').textContent=`「${source.skill.name||'スキル'}」と同名・同効果の妖怪`;$('skillImageModalSub').textContent=`効果：${source.skill.effect||'詳細なし'}　／　同じスキル名または同じ効果に該当する妖怪をまとめて表示`;$('skillImageModalBody').innerHTML=renderSkillImageSection('関連する妖怪',combinedRows,source.yokai.id);const modal=$('skillImageModal');modal.classList.add('open');modal.setAttribute('aria-hidden','false');previousBodyOverflow=document.body.style.overflow;document.body.style.overflow='hidden';$('skillImageModalClose').focus();}
+function openSkillImageModal(key,noCurrent){const source=skillUsageByRelationKey.get(key);if(!source)return;lastSkillTrigger=document.activeElement;const nameRows=skillUsagesByName.get(source.skill.skillMasterId)||[source];const effectRows=source.skill.effectGroupId?(skillUsagesByEffect.get(source.skill.effectGroupId)||[source]):[source];const combinedRows=combineRelatedSkillRows(nameRows,effectRows);$('skillImageModalTitle').textContent=`「${source.skill.name||'スキル'}」と同名・同効果の妖怪`;$('skillImageModalSub').textContent=`効果：${source.skill.effect||'詳細なし'}　／　同じスキル名または同じ効果に該当する妖怪をまとめて表示`;$('skillImageModalBody').innerHTML=renderSkillImageSection('関連する妖怪',combinedRows,noCurrent?null:source.yokai.id);const modal=$('skillImageModal');modal.classList.add('open');modal.setAttribute('aria-hidden','false');previousBodyOverflow=document.body.style.overflow;document.body.style.overflow='hidden';$('skillImageModalClose').focus();}
 function closeSkillImageModal(restoreFocus=true){const modal=$('skillImageModal');if(!modal)return;modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow=previousBodyOverflow;if(restoreFocus&&lastSkillTrigger&&lastSkillTrigger.isConnected)lastSkillTrigger.focus();}
 function clearSearchFiltersForJump(){if($('q'))$('q').value='';resetCheckboxFilterGroups();if($('sort'))$('sort').value='number';if($('sort2'))$('sort2').value='';if($('featureEquipmentTwo'))$('featureEquipmentTwo').checked=false;}
 function jumpToYokai(id){const target=data.find(y=>y.id===id);if(!target)return;closeSkillImageModal(false);clearSearchFiltersForJump();render();showCompare();const card=[...$('grid').querySelectorAll('[data-yokai-card]')].find(el=>el.dataset.yokaiCard===id);if(card){/* v470: 画面外のカードは描画を省略しているため、位置が確定するまで数回合わせ直す */card.scrollIntoView({block:'start'});let frames=0;const fix=()=>{if(Math.abs(card.getBoundingClientRect().top)>1)card.scrollIntoView({block:'start'});if(++frames<20)requestAnimationFrame(fix)};requestAnimationFrame(fix);card.classList.add('skill-yokai-highlight');window.setTimeout(()=>card.classList.remove('skill-yokai-highlight'),1800);}}
@@ -2697,6 +2704,71 @@ header p{color:#f1dcc7}
  window.YW3_DMG_AFTER=function(){try{if(prev)return prev.apply(this,arguments);}finally{later();}};
  $('dmgAttacker')?.addEventListener('change',later);
  render();
+})();
+</script>
+<style id="skill-list-style-v487">
+.skill-list-modal{display:none;position:fixed;inset:0;z-index:990;background:rgba(0,0,0,.72);align-items:center;justify-content:center;overscroll-behavior:contain}
+.skill-list-modal.open{display:flex}
+.skill-list-dialog{background:var(--panel,#172032);border:1px solid var(--line,#35425b);border-radius:16px;width:min(1100px,96vw);max-height:94vh;display:flex;flex-direction:column;overflow:hidden}
+.skill-list-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:16px 18px 10px;border-bottom:1px solid var(--line,#35425b);background:linear-gradient(130deg,#202f4d,#172032)}
+.skill-list-head h2{margin:0 0 4px;font-size:22px}
+.skill-list-head p{margin:0;font-size:13px;color:var(--muted,#aebbd0)}
+#skillListClose{width:auto!important;flex:none;white-space:nowrap}
+.skill-list-tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 18px;border-bottom:1px solid var(--line,#35425b)}
+.skill-list-tools input[type=search]{flex:1 1 240px;min-width:0}
+.skill-list-opt{display:flex!important;align-items:center;gap:5px;font-size:13px;margin:0!important;width:auto!important}
+.skill-list-opt input{width:auto!important;min-height:0}
+.skill-list-count{font-size:12px;color:var(--muted,#aebbd0)}
+.skill-list-body{padding:12px 18px 20px;overflow:auto;overscroll-behavior:contain;min-height:0}
+.skill-list-major{margin:0 0 16px}
+.skill-list-major>h3{font-size:17px;margin:0 0 8px;padding-bottom:4px;border-bottom:1px solid var(--line,#35425b)}
+.skill-list-subs{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px}
+.skill-list-sub{background:rgba(255,255,255,.03);border:1px solid var(--line,#35425b);border-radius:10px;padding:8px 10px}
+.skill-list-sub>h4{font-size:13px;margin:0 0 6px;color:var(--muted,#aebbd0);font-weight:600}
+.skill-list-chips{display:flex;flex-wrap:wrap;gap:6px}
+.skill-list-chip{display:inline-flex;flex-direction:column;align-items:flex-start;text-align:left;gap:1px;background:#24314d;border:1px solid #3f5078;border-radius:10px;padding:4px 10px;font-size:13px;cursor:pointer;width:auto;min-height:0;line-height:1.35}
+.skill-list-chip:hover{border-color:var(--accent,#8ce1d0)}
+.skill-list-chip b{font-weight:600}
+.skill-list-chip small{color:var(--muted,#aebbd0);font-size:11px}
+.skill-list-chip.is-re{border-style:dashed;background:#1f2a42}
+.skill-list-chip .sl-re{font-style:normal;font-size:10.5px;color:#ffd27a;margin-left:4px;border:1px solid #6b5a2c;border-radius:6px;padding:0 4px}
+.skill-list-chip .sl-eff{display:none;font-size:11.5px;color:var(--muted,#aebbd0);font-weight:400;max-width:26em}
+.skill-list-body.show-eff .skill-list-chip{flex:1 1 100%}
+.skill-list-body.show-eff .sl-eff{display:block}
+.skill-list-empty{color:var(--muted,#aebbd0);font-size:13px}
+@media (max-width:600px){.skill-list-dialog{width:100vw;max-height:100vh;height:100%;border-radius:0}.skill-list-subs{grid-template-columns:minmax(0,1fr)}.skill-list-head h2{font-size:19px}}
+</style>
+<script id="skill-list-script-v487">
+/* v487: スキル一覧ウィンドウ。分類は data/skill_groups.js（tools/skill_group_tool.html で編集・書き出し） */
+(function(){
+ const $=id=>document.getElementById(id);
+ const modal=$('skillListModal'),body=$('skillListBody');if(!modal||!body)return;
+ const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const SG=window.YW3_SKILL_GROUPS||{groups:[]};const MS=window.YOKAI_SKILL_MASTER||{};
+ const rowsOf=id=>{try{return (typeof skillUsagesByName!=='undefined'&&skillUsagesByName.get(id))||[];}catch(e){return [];}};
+ const info=id=>{const rows=rowsOf(id);if(!rows.length)return null;const r=rows[0];const ids=new Set(rows.map(x=>x.yokai&&x.yokai.id));return {name:r.skill.name||(MS[id]&&MS[id].name)||id,effect:r.skill.effect||'',count:ids.size,key:(typeof skillRelationKey==='function'?skillRelationKey(r.yokai,r.skill):'')};};
+ const norm=s=>{s=String(s||'').toLowerCase();return window.ywKanaNorm?window.ywKanaNorm(s):s;};
+ let built=false,saved='';
+ function build(){
+  const used=new Set();let h='';
+  const chip=(id,re)=>{const x=info(id);if(!x||!x.key)return '';if(!re)used.add(id);return `<button type="button" class="skill-list-chip${re?' is-re':''}" data-skill-list-open="${esc(x.key)}" data-sl-id="${esc(id)}" data-sl-text="${esc(norm(x.name+' '+x.effect))}" title="${esc((re?'再掲（ほかの分類にも入っているスキル）：':'')+x.effect)}"><b>${esc(x.name)} <small>${x.count}体</small>${re?'<em class="sl-re">再掲</em>':''}</b><span class="sl-eff">${esc(x.effect)}</span></button>`;};
+  (SG.groups||[]).forEach(g=>{const subs=(g.subs||[]).map(s=>{/* v490: also は効果が複数あるスキルの重ねて表示（再掲） */const c=(s.skills||[]).map(id=>chip(id,false)).join('')+(s.also||[]).map(id=>chip(id,true)).join('');return c?`<div class="skill-list-sub"><h4>${esc(s.name)}</h4><div class="skill-list-chips">${c}</div></div>`:'';}).join('');if(subs)h+=`<section class="skill-list-major"><h3>${esc(g.name)}</h3><div class="skill-list-subs">${subs}</div></section>`;});
+  const rest=Object.keys(MS).sort().filter(id=>!used.has(id)).map(id=>chip(id,false)).join('');
+  if(rest)h+=`<section class="skill-list-major"><h3>未分類</h3><div class="skill-list-subs"><div class="skill-list-sub"><div class="skill-list-chips">${rest}</div></div></div></section>`;
+  body.innerHTML=h||'<p class="skill-list-empty">スキルがありません。</p>';built=true;filter();
+ }
+ function filter(){const q=norm($('skillListSearch').value.trim());const ids=new Set();body.querySelectorAll('.skill-list-chip').forEach(c=>{const ok=!q||c.dataset.slText.includes(q);c.hidden=!ok;if(ok)ids.add(c.dataset.slId);});const n=ids.size;body.querySelectorAll('.skill-list-sub').forEach(s=>{s.hidden=![...s.querySelectorAll('.skill-list-chip')].some(c=>!c.hidden);});body.querySelectorAll('.skill-list-major').forEach(m=>{m.hidden=![...m.querySelectorAll('.skill-list-sub')].some(s=>!s.hidden);});$('skillListCount').textContent=`${n}件`;}
+ let opener=null;
+ function open(){opener=document.activeElement;if(!built)build();saved=document.body.style.overflow;document.body.style.overflow='hidden';modal.classList.add('open');modal.setAttribute('aria-hidden','false');setTimeout(()=>{try{$('skillListSearch').focus({preventScroll:true});}catch(e){}},0);}
+ function close(restore){if(!modal.classList.contains('open'))return;modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow=saved;if(restore!==false&&opener&&opener.isConnected){try{opener.focus({preventScroll:true});}catch(e){}}}
+ $('openSkillList').addEventListener('click',open);
+ $('skillListClose').addEventListener('click',()=>close());
+ modal.addEventListener('click',e=>{if(e.target===modal){close();return;}const c=e.target.closest('[data-skill-list-open]');if(c&&typeof openSkillImageModal==='function')openSkillImageModal(c.dataset.skillListOpen,true);});
+ $('skillListSearch').addEventListener('input',filter);
+ $('skillListEffect').addEventListener('change',e=>body.classList.toggle('show-eff',e.target.checked));
+ /* 妖怪を押して図鑑へ移動するときは、スキル一覧も閉じる */
+ document.addEventListener('click',e=>{if(!modal.classList.contains('open'))return;if(e.target.closest('[data-skill-yokai-open]')){try{previousBodyOverflow=saved;}catch(err){}modal.classList.remove('open');modal.setAttribute('aria-hidden','true');}},true);
+ document.addEventListener('keydown',e=>{if(e.key!=='Escape'||!modal.classList.contains('open'))return;const im=$('skillImageModal');if(im&&im.classList.contains('open'))return;close();},true);
 })();
 </script>
 </body></html>
