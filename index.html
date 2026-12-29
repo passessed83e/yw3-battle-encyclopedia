@@ -446,7 +446,7 @@
 </div>
 <p id="bulkStatus" class="bulk-status" role="status" aria-live="polite">一括適用すると、各対象妖怪の個別アゲランク設定も選択したランクにそろいます。</p>
 </section>
-<!-- v437: 絞り込みボタンと検索欄をパーティ編成の下に移動 --><div class="filter-launch-row"><button type="button" class="primary filter-launch" id="openFilters">☷ 絞り込みを開く</button><button type="button" class="filter-launch" id="openSkillList" aria-haspopup="dialog">スキル一覧</button><div class="search-box top-search"><label for="q">妖怪名・技・スキルを検索</label><input id="q" placeholder="例：アチャー、火花の術、ちから大アップ"></div></div>
+<!-- v437: 絞り込みボタンと検索欄をパーティ編成の下に移動 --><div class="filter-launch-row"><button type="button" class="primary filter-launch" id="openFilters">☷ 絞り込みを開く</button><button type="button" class="filter-launch" id="openSkillList" aria-haspopup="dialog">スキル一覧</button><button type="button" class="filter-launch" id="openHiddenCards" aria-haspopup="dialog">消したカード（0）</button><div class="search-box top-search"><label for="q">妖怪名・技・スキルを検索</label><input id="q" placeholder="例：アチャー、火花の術、ちから大アップ"></div></div>
 <div class="toolbar"><div class="count" id="count" aria-live="polite"></div><div class="buttons"><button id="clear">条件をリセット</button><button id="clearCompare" type="button">比較を全て解除</button><button class="primary" id="showCompare">比較を見る（0/4）</button></div></div><section class="grid" id="grid" aria-label="妖怪一覧"></section>
 </main>
 <!-- v458: 最小限の権利表記と出典（v459: 出典は個体値チェッカーとMt. Wildwood Wikiのみ） -->
@@ -454,6 +454,19 @@
 <p>当サイトは非公式のファンサイトで、株式会社レベルファイブ・関係各社とは関係ありません。「妖怪ウォッチ」の名称・画像などの権利は各権利者に帰属します。© LEVEL-5 Inc.</p>
 <p>データの出典：<a href="https://togenyanweb.appspot.com/Yokai/yw3/ivChecker.html" target="_blank" rel="noopener">個体値チェッカー</a>・<a href="https://mtwildwood.net/yw3/" target="_blank" rel="noopener">Mt. Wildwood Wiki</a> ほか。一部は独自の検証による暫定値です。</p>
 </footer>
+<!-- v492: 消したカード -->
+<div class="hidden-cards-modal" id="hiddenCardsModal" aria-hidden="true">
+<section class="hidden-cards-dialog" role="dialog" aria-modal="true" aria-labelledby="hiddenCardsTitle" tabindex="-1">
+<div class="hc-head"><div><h2 id="hiddenCardsTitle">消したカード</h2><p>カード右上の「×」で消した妖怪です。いつでも復元できます。今の消したカードの一覧は、マイセットとして保存・読み込みできます。</p></div><button type="button" id="hiddenCardsClose" aria-label="閉じる">閉じる ✕</button></div>
+<div class="hc-body">
+<div class="hc-bar"><strong id="hcCount">0件</strong><button type="button" id="hcRestoreAll">すべて復元</button></div>
+<div class="hc-list" id="hcList"></div>
+<h3 class="hc-h3">マイセット</h3>
+<div class="hc-save"><input type="text" id="hcSetName" maxlength="30" placeholder="マイセットの名前（例：対戦で使わない妖怪）" aria-label="マイセットの名前"><button type="button" class="primary" id="hcSave">今の消したカードを保存</button></div>
+<p class="hc-note">「読み込む」を押すと、消したカードがそのマイセットの内容に置きかわります（今の消したカードは、保存していなければ消えます）。</p>
+<div class="hc-sets" id="hcSets"></div>
+</div></section></div>
+<div class="hc-snack" id="hcSnack" role="status" aria-live="polite" hidden><span id="hcSnackText"></span><button type="button" id="hcSnackUndo">元に戻す</button></div>
 <!-- v487: スキル一覧（分類ごと） -->
 <div class="skill-list-modal" id="skillListModal" aria-hidden="true">
 <section class="skill-list-dialog" role="dialog" aria-modal="true" aria-labelledby="skillListTitle" tabindex="-1">
@@ -587,7 +600,7 @@ let lastSkillTrigger=null,previousBodyOverflow='';
 function openSkillImageModal(key,noCurrent){const source=skillUsageByRelationKey.get(key);if(!source)return;lastSkillTrigger=document.activeElement;const nameRows=skillUsagesByName.get(source.skill.skillMasterId)||[source];const effectRows=source.skill.effectGroupId?(skillUsagesByEffect.get(source.skill.effectGroupId)||[source]):[source];const combinedRows=combineRelatedSkillRows(nameRows,effectRows);$('skillImageModalTitle').textContent=`「${source.skill.name||'スキル'}」と同名・同効果の妖怪`;$('skillImageModalSub').textContent=`効果：${source.skill.effect||'詳細なし'}　／　同じスキル名または同じ効果に該当する妖怪をまとめて表示`;$('skillImageModalBody').innerHTML=renderSkillImageSection('関連する妖怪',combinedRows,noCurrent?null:source.yokai.id);const modal=$('skillImageModal');modal.classList.add('open');modal.setAttribute('aria-hidden','false');previousBodyOverflow=document.body.style.overflow;document.body.style.overflow='hidden';$('skillImageModalClose').focus();}
 function closeSkillImageModal(restoreFocus=true){const modal=$('skillImageModal');if(!modal)return;modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow=previousBodyOverflow;if(restoreFocus&&lastSkillTrigger&&lastSkillTrigger.isConnected)lastSkillTrigger.focus();}
 function clearSearchFiltersForJump(){if($('q'))$('q').value='';resetCheckboxFilterGroups();if($('sort'))$('sort').value='number';if($('sort2'))$('sort2').value='';if($('featureEquipmentTwo'))$('featureEquipmentTwo').checked=false;}
-function jumpToYokai(id){const target=data.find(y=>y.id===id);if(!target)return;closeSkillImageModal(false);clearSearchFiltersForJump();render();showCompare();const card=[...$('grid').querySelectorAll('[data-yokai-card]')].find(el=>el.dataset.yokaiCard===id);if(card){/* v470: 画面外のカードは描画を省略しているため、位置が確定するまで数回合わせ直す */card.scrollIntoView({block:'start'});let frames=0;const fix=()=>{if(Math.abs(card.getBoundingClientRect().top)>1)card.scrollIntoView({block:'start'});if(++frames<20)requestAnimationFrame(fix)};requestAnimationFrame(fix);card.classList.add('skill-yokai-highlight');window.setTimeout(()=>card.classList.remove('skill-yokai-highlight'),1800);}}
+function jumpToYokai(id){const target=data.find(y=>y.id===id);if(!target)return;/* v492: 消したカードへ移動するときは、そのカードを復元する */if(window.ywHiddenCards&&window.ywHiddenCards.has(id)&&window.ywUnhideCard)window.ywUnhideCard(id,true);closeSkillImageModal(false);clearSearchFiltersForJump();render();showCompare();const card=[...$('grid').querySelectorAll('[data-yokai-card]')].find(el=>el.dataset.yokaiCard===id);if(card){/* v470: 画面外のカードは描画を省略しているため、位置が確定するまで数回合わせ直す */card.scrollIntoView({block:'start'});let frames=0;const fix=()=>{if(Math.abs(card.getBoundingClientRect().top)>1)card.scrollIntoView({block:'start'});if(++frames<20)requestAnimationFrame(fix)};requestAnimationFrame(fix);card.classList.add('skill-yokai-highlight');window.setTimeout(()=>card.classList.remove('skill-yokai-highlight'),1800);}}
 
 function ultimateRangeHtml(r){if(!r||typeof r.cells!=='string'||r.cells.length!==9)return '';return `<span class="ult-range" role="img" aria-label="必殺技の範囲：範囲${esc(r.pattern)}" title="範囲${esc(r.pattern)}">${[...r.cells].map(c=>c==='1'?'<i class="on"></i>':c==='?'?'<i class="q">?</i>':'<i></i>').join('')}</span>`}
 function inlineMove(m,kind){if(!m)return '<p class="missing">詳細なし</p>';const name=typeof m==='string'?m:(m.name||'技');const effect=typeof m==='string'?'':(m.effect||'詳細なし');const power=m.power!==undefined&&m.power!==null&&String(m.power).trim()!==''?m.power:'???';const isPower=['attack','magic','ultimate'].includes(kind);const alignment=kind==='possession'?(m.alignment||'未確認'):(m.alignment||((/ダウン|低下|減少/.test(String(power)))?'悪':(/アップ|上昇/.test(String(power)))?'良':''));const statLabel=kind==='possession'?(effectStatFor(m)||'') : '';const degreeLabel=kind==='possession'?(effectDegreeFor(m)||'') : '';const possessionLabel=kind==='possession'?(statLabel && !['混乱','行動妨害','回復','HP減少','移動妨害','ダメージ','お金ばらまき','その他'].includes(statLabel)?`${statLabel}${degreeLabel}`:(degreeLabel&&degreeLabel!=='その他'?degreeLabel:statLabel||'効果未確認')):'';const powerClass=kind==='possession'?((/ダウン|低下|減少|行動妨害|混乱/.test(possessionLabel))?'alignment-bad':(/アップ|回復/.test(possessionLabel))?'alignment-good':''):(alignment==='悪'?'alignment-bad':alignment==='良'?'alignment-good':'');return `<div class="inline-move"><div class="inline-move-title">${esc(name)}${isPower?` 【<span class="move-power ${powerClass}">${esc(power)}</span>】`:''}${kind==='possession'&&possessionLabel?` 【<span class="${powerClass}">${esc(possessionLabel)}</span>】`:''}${kind==='ultimate'&&m&&typeof m==='object'?soulInlineHtml(m):''}</div>${(()=>{const eff=`<div class="inline-move-effect">${esc(effect||'詳細なし')}</div>`;const rg=kind==='ultimate'&&m&&typeof m==='object'?ultimateRangeHtml(m.range):'';return rg?`<div class="inline-move-body">${eff}${rg}</div>`:eff})()}</div>`}
@@ -601,7 +614,7 @@ function sortNumCmp(x,y){return x===y?0:x<y?-1:1}
 function sortKeyCmp(k,a,b){if(['hp','strength','spirit','defense','speed'].includes(k))return sortNumCmp(statsFor(b)?.[k]??-Infinity,statsFor(a)?.[k]??-Infinity);if(k==='moveWait')return sortNumCmp(a.moveWait??Infinity,b.moveWait??Infinity);if(k==='soulNeed')return sortNumCmp(soulNeedValue(a),soulNeedValue(b));if(k==='tribe'||k==='game')return String(a[k]||'').localeCompare(String(b[k]||''),'ja');if(k==='name')return a.name.localeCompare(b.name,'ja');return 0}
 function sortTie2(a,b){const k=document.getElementById('sort2')?.value;return (k?sortKeyCmp(k,a,b):0)||__jaColl.compare(a.name,b.name)}
 function soulNeedValue(x){const v=(x.moves||[]).find(m=>m&&m.type==='ultimate')?.soul?.lv10;return typeof v==='number'?v:Infinity}
-function render(){const arr=current();$('count').textContent=`${arr.length.toLocaleString('ja-JP')} / ${data.length.toLocaleString('ja-JP')} 件を表示`;$('showCompare').textContent=`比較を見る（${selected.size}/4）`;if($('clearCompare'))$('clearCompare').disabled=selected.size===0;const grid=$('grid');grid.innerHTML='';if(!arr.length){grid.innerHTML='<div class="empty">条件に一致する妖怪がありません。</div>';return}const frag=document.createDocumentFragment();arr.forEach(x=>{const el=document.createElement('article');el.className='card';el.dataset.yokaiCard=x.id;const known=Object.entries(x.stats||{}).filter(([k,v])=>v!==null&&v!==undefined).map(([k,v])=>`${statLabels[k]} ${v}`).join(' · ');el.innerHTML=`<div class="imagebox"><img loading="lazy" decoding="async" src="${esc(thumbSrc(x.image))}" data-orig="${esc(x.image)}" data-fallback="${esc(x.imageFallback||"")}" alt="${esc(x.name)}" onerror="if(this.dataset.orig&&!this.dataset.origTried){this.dataset.origTried='1';this.src=this.dataset.orig;return;}if(this.dataset.fallback && this.src!==this.dataset.fallback){this.src=this.dataset.fallback;this.alt=this.alt+'（画像未取得時の代替表示）';}else{this.style.opacity=.15;this.alt='画像を読み込めません';}"></div><div class="info"><div class="name">${esc(x.name)}</div><div class="tags"><span class="tag">${x.officialNo?`No.${String(x.officialNo).padStart(3,'0')}`:(x.noLabel||'番号照合中')}</span><span class="tag">${esc(x.tribe||'種族不明')}</span><span class="tag rank">${esc(rankDisplayLabel(x))}</span>${affinityTags(x)}${x.dataStatus==='roster-only'?'<span class="tag">詳細未登録</span>':''}${x.features?.includes('装備枠二つ')?'<span class="tag">装備枠二つ</span>':''}</div><div class="card-pick-row"><label class="checkrow"><input type="checkbox" data-compare="${esc(x.id)}" ${selected.has(x.id)?'checked':''} ${!selected.has(x.id)&&selected.size>=4?'disabled':''}> 比較</label><label class="checkrow"><input type="checkbox" data-party="${esc(x.id)}" ${(window.__party||[]).includes(x.id)?'checked':''} ${!(window.__party||[]).includes(x.id)&&(window.__party||[]).length>=6?'disabled':''}> パーティ</label></div></div>${inlineDetails(x)}`;frag.appendChild(el)});grid.appendChild(frag);}
+function render(){/* v492: 消したカード（ywHiddenCards）は一覧に出さない */const all=current();const hid=window.ywHiddenCards;const arr=hid&&hid.size?all.filter(x=>!hid.has(x.id)):all;const nh=all.length-arr.length;$('count').textContent=`${arr.length.toLocaleString('ja-JP')} / ${data.length.toLocaleString('ja-JP')} 件を表示${nh?`（消したカード ${nh}件）`:''}`;$('showCompare').textContent=`比較を見る（${selected.size}/4）`;if($('clearCompare'))$('clearCompare').disabled=selected.size===0;const grid=$('grid');grid.innerHTML='';if(!arr.length){grid.innerHTML=nh?'<div class="empty">条件に一致する妖怪は、すべて消したカードです（「消したカード」から復元できます）。</div>':'<div class="empty">条件に一致する妖怪がありません。</div>';return}const frag=document.createDocumentFragment();arr.forEach(x=>{const el=document.createElement('article');el.className='card';el.dataset.yokaiCard=x.id;const known=Object.entries(x.stats||{}).filter(([k,v])=>v!==null&&v!==undefined).map(([k,v])=>`${statLabels[k]} ${v}`).join(' · ');el.innerHTML=`<button type="button" class="card-hide" data-card-hide="${esc(x.id)}" title="このカードを消す（あとで復元できます）" aria-label="${esc(x.name)}のカードを消す">×</button><div class="imagebox"><img loading="lazy" decoding="async" src="${esc(thumbSrc(x.image))}" data-orig="${esc(x.image)}" data-fallback="${esc(x.imageFallback||"")}" alt="${esc(x.name)}" onerror="if(this.dataset.orig&&!this.dataset.origTried){this.dataset.origTried='1';this.src=this.dataset.orig;return;}if(this.dataset.fallback && this.src!==this.dataset.fallback){this.src=this.dataset.fallback;this.alt=this.alt+'（画像未取得時の代替表示）';}else{this.style.opacity=.15;this.alt='画像を読み込めません';}"></div><div class="info"><div class="name">${esc(x.name)}</div><div class="tags"><span class="tag">${x.officialNo?`No.${String(x.officialNo).padStart(3,'0')}`:(x.noLabel||'番号照合中')}</span><span class="tag">${esc(x.tribe||'種族不明')}</span><span class="tag rank">${esc(rankDisplayLabel(x))}</span>${affinityTags(x)}${x.dataStatus==='roster-only'?'<span class="tag">詳細未登録</span>':''}${x.features?.includes('装備枠二つ')?'<span class="tag">装備枠二つ</span>':''}</div><div class="card-pick-row"><label class="checkrow"><input type="checkbox" data-compare="${esc(x.id)}" ${selected.has(x.id)?'checked':''} ${!selected.has(x.id)&&selected.size>=4?'disabled':''}> 比較</label><label class="checkrow"><input type="checkbox" data-party="${esc(x.id)}" ${(window.__party||[]).includes(x.id)?'checked':''} ${!(window.__party||[]).includes(x.id)&&(window.__party||[]).length>=6?'disabled':''}> パーティ</label></div></div>${inlineDetails(x)}`;frag.appendChild(el)});grid.appendChild(frag);}
 let compareView='cards';/* v378: 比較の表示方法（cards=カード並べ／table=表） */
 function compareViewBar(){return `<div class="cmp-view" role="group" aria-label="比較の表示方法"><button type="button" data-compare-view="cards" class="${compareView==='cards'?'active':''}" aria-pressed="${compareView==='cards'}">カードで並べる</button><button type="button" data-compare-view="table" class="${compareView==='table'?'active':''}" aria-pressed="${compareView==='table'}">表で比べる</button></div>`}
 function compareCardsHtml(chosen){/* v378: 図鑑カードを縦長にコンパクト化して横に並べる */
@@ -2769,6 +2782,92 @@ header p{color:#f1dcc7}
  /* 妖怪を押して図鑑へ移動するときは、スキル一覧も閉じる */
  document.addEventListener('click',e=>{if(!modal.classList.contains('open'))return;if(e.target.closest('[data-skill-yokai-open]')){try{previousBodyOverflow=saved;}catch(err){}modal.classList.remove('open');modal.setAttribute('aria-hidden','true');}},true);
  document.addEventListener('keydown',e=>{if(e.key!=='Escape'||!modal.classList.contains('open'))return;const im=$('skillImageModal');if(im&&im.classList.contains('open'))return;close();},true);
+})();
+</script>
+<style id="hidden-cards-style-v492">
+.card{position:relative}
+.card-hide{position:absolute;top:6px;right:6px;left:auto;z-index:3;width:28px!important;height:28px;min-height:0!important;padding:0!important;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(10,14,24,.72);color:#f2f5fb;font-size:17px;line-height:1;display:grid;place-items:center;cursor:pointer;opacity:.75}
+/* v493: 右上に置き、パソコンではカードにカーソルを乗せたときだけ表示。スマホなど（ホバーなし）は常に薄く表示 */
+.card-hide{opacity:0;transition:opacity .15s}
+.card:hover .card-hide,.card-hide:focus-visible{opacity:.85}
+.card-hide:hover,.card-hide:focus-visible{opacity:1!important;background:#7a2b2b;border-color:#ff9b9b}
+@media (hover:none){.card-hide{opacity:.6}}
+.hidden-cards-modal{display:none;position:fixed;inset:0;z-index:990;background:rgba(0,0,0,.72);align-items:center;justify-content:center;overscroll-behavior:contain}
+.hidden-cards-modal.open{display:flex}
+.hidden-cards-dialog{background:var(--panel,#172032);border:1px solid var(--line,#35425b);border-radius:16px;width:min(900px,96vw);max-height:94vh;display:flex;flex-direction:column;overflow:hidden}
+.hc-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:16px 18px 10px;border-bottom:1px solid var(--line,#35425b);background:linear-gradient(130deg,#202f4d,#172032)}
+.hc-head h2{margin:0 0 4px;font-size:22px}.hc-head p{margin:0;font-size:13px;color:var(--muted,#aebbd0)}
+#hiddenCardsClose{width:auto!important;flex:none;white-space:nowrap}
+.hc-body{padding:12px 18px 20px;overflow:auto;overscroll-behavior:contain;min-height:0}
+.hc-bar{display:flex;align-items:center;gap:10px;margin-bottom:8px}.hc-bar button{width:auto!important}
+.hc-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.hc-item{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.04);border:1px solid var(--line,#35425b);border-radius:10px;padding:6px 8px;min-width:0}
+.hc-item img{width:40px;height:40px;object-fit:contain;flex:none}
+.hc-item span{flex:1;min-width:0;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hc-item button{width:auto!important;min-height:0!important;padding:3px 8px!important;font-size:12px;flex:none}
+.hc-empty{color:var(--muted,#aebbd0);font-size:13px}
+.hc-h3{font-size:16px;margin:18px 0 8px;padding-top:12px;border-top:1px solid var(--line,#35425b)}
+.hc-save{display:flex;flex-wrap:wrap;gap:8px}.hc-save input{flex:1 1 220px;min-width:0}.hc-save button{width:auto!important}
+.hc-note{font-size:12px;color:var(--muted,#aebbd0);margin:6px 0 8px}
+.hc-sets{display:grid;gap:6px}
+.hc-set{display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:rgba(255,255,255,.04);border:1px solid var(--line,#35425b);border-radius:10px;padding:8px 10px}
+.hc-set .hc-set-name{flex:1 1 160px;min-width:0;font-weight:600}.hc-set small{color:var(--muted,#aebbd0);font-weight:400;margin-left:6px}
+.hc-set button{width:auto!important;min-height:0!important;padding:4px 10px!important;font-size:12.5px}
+.hc-set button.danger{color:#ff9b9b}
+.hc-snack{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:995;display:flex;align-items:center;gap:12px;background:#1d2840;border:1px solid #4a5b80;border-radius:12px;padding:8px 10px 8px 14px;box-shadow:0 6px 24px rgba(0,0,0,.45);font-size:13.5px;max-width:94vw}
+.hc-snack[hidden]{display:none}.hc-snack{width:max-content}.hc-snack span{min-width:0}.hc-snack button{width:auto!important;min-height:0!important;padding:4px 10px!important;white-space:nowrap;flex:none}
+@media (max-width:600px){.hidden-cards-dialog{width:100vw;max-height:100vh;height:100%;border-radius:0}.hc-head h2{font-size:19px}}
+</style>
+<script id="hidden-cards-script-v492">
+/* v492: カードを消す（左上の×）・復元・消したカードのマイセット。この端末の localStorage に保存 */
+(function(){
+ const $=id=>document.getElementById(id);
+ const KEY='yw3_hidden_cards_v492',SKEY='yw3_hidden_card_sets_v492',MAX=30;
+ const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const D=window.YOKAI_DATA||[];const byId=new Map(D.map(y=>[y.id,y]));
+ const load=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k)||'null');return v==null?d:v;}catch(e){return d;}};
+ const store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}};
+ const hidden=new Set((load(KEY,[])||[]).filter(id=>byId.has(id)));window.ywHiddenCards=hidden;
+ let sets=(load(SKEY,[])||[]).filter(x=>x&&Array.isArray(x.ids));
+ const saveHidden=()=>store(KEY,[...hidden]);const saveSets=()=>store(SKEY,sets);
+ const order=ids=>[...ids].filter(id=>byId.has(id)).sort((a,b)=>(byId.get(a).officialNo||9999)-(byId.get(b).officialNo||9999));
+ function updateBtn(){const b=$('openHiddenCards');if(b)b.textContent=`消したカード（${hidden.size}）`;}
+ function rerender(keepScroll){const y=scrollY;if(typeof render==='function')render();if(keepScroll)scrollTo(0,y);updateBtn();if(modal.classList.contains('open'))draw();}
+ let snackT=0,lastUndo=null;
+ function snack(text,undo){$('hcSnackText').textContent=text;lastUndo=undo;$('hcSnackUndo').hidden=!undo;$('hcSnack').hidden=false;clearTimeout(snackT);snackT=setTimeout(()=>{$('hcSnack').hidden=true;lastUndo=null;},5000);}
+ $('hcSnackUndo').addEventListener('click',()=>{const u=lastUndo;$('hcSnack').hidden=true;lastUndo=null;if(u)u();});
+ function hide(id){if(!byId.has(id)||hidden.has(id))return;hidden.add(id);saveHidden();
+  const card=[...document.querySelectorAll('#grid [data-yokai-card]')].find(el=>el.dataset.yokaiCard===id);
+  /* 一覧を作り直さず、そのカードだけ取り除く（スクロール位置を保つ） */
+  if(card){const next=card.nextElementSibling||card.previousElementSibling;card.remove();const c=$('count');if(c){const m=c.textContent.match(/^([\d,]+) \/ ([\d,]+) 件を表示/);if(m){const shown=Math.max(0,+m[1].replace(/,/g,'')-1);const hn=((c.textContent.match(/消したカード (\d+)件/)||[])[1]|0)+1;c.textContent=`${shown.toLocaleString('ja-JP')} / ${m[2]} 件を表示（消したカード ${hn}件）`;}}
+   if(next){const b=next.querySelector('.card-hide');if(b)try{b.focus({preventScroll:true});}catch(e){}}}
+  else rerender(true);
+  updateBtn();snack(`${byId.get(id).name} のカードを消しました`,()=>unhide(id));}
+ function unhide(id,silent){if(!hidden.delete(id))return;saveHidden();rerender(true);if(!silent)snack(`${byId.get(id)?byId.get(id).name:''} を復元しました`,null);}
+ window.ywUnhideCard=(id,quiet)=>{if(!hidden.delete(id))return;saveHidden();updateBtn();if(modal.classList.contains('open'))draw();if(quiet)snack(`消していた ${byId.get(id)?byId.get(id).name:''} のカードを復元しました`,null);};
+ document.getElementById('grid').addEventListener('click',e=>{const b=e.target.closest('[data-card-hide]');if(!b)return;e.preventDefault();e.stopPropagation();hide(b.dataset.cardHide);});
+ const modal=$('hiddenCardsModal');let saved='',opener=null;
+ const thumb=y=>{try{return typeof thumbSrc==='function'?thumbSrc(y.image):y.image;}catch(e){return y.image;}};
+ function draw(){
+  const ids=order(hidden);$('hcCount').textContent=`${ids.length}件`;$('hcRestoreAll').disabled=!ids.length;
+  $('hcList').innerHTML=ids.length?ids.map(id=>{const y=byId.get(id);return `<div class="hc-item"><img src="${esc(thumb(y))}" alt="" loading="lazy" onerror="this.style.opacity=.15"><span title="${esc(y.name)}">${esc(y.name)}</span><button type="button" data-hc-restore="${esc(id)}">復元</button></div>`;}).join(''):'<p class="hc-empty">消したカードはありません。カード右上の「×」で消せます（パソコンはカードにカーソルを乗せると表示）。</p>';
+  $('hcSets').innerHTML=sets.length?sets.map((st,i)=>`<div class="hc-set"><span class="hc-set-name">${esc(st.name)}<small>${st.ids.length}件${st.updated?'・'+esc(st.updated):''}</small></span><button type="button" data-hc-load="${i}">読み込む</button><button type="button" data-hc-over="${i}">上書き保存</button><button type="button" data-hc-rename="${i}">名前変更</button><button type="button" class="danger" data-hc-del="${i}">削除</button></div>`).join(''):'<p class="hc-empty">保存したマイセットはありません。</p>';
+ }
+ const today=()=>{const d=new Date(),p=n=>String(n).padStart(2,'0');return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`;};
+ function open(){opener=document.activeElement;draw();saved=document.body.style.overflow;document.body.style.overflow='hidden';modal.classList.add('open');modal.setAttribute('aria-hidden','false');setTimeout(()=>{try{$('hiddenCardsClose').focus({preventScroll:true});}catch(e){}},0);}
+ function close(){if(!modal.classList.contains('open'))return;modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow=saved;if(opener&&opener.isConnected){try{opener.focus({preventScroll:true});}catch(e){}}}
+ $('openHiddenCards').addEventListener('click',open);$('hiddenCardsClose').addEventListener('click',close);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))close();});
+ $('hcRestoreAll').addEventListener('click',()=>{if(!hidden.size)return;const before=[...hidden];hidden.clear();saveHidden();rerender(true);snack(`${before.length}件をすべて復元しました`,()=>{before.forEach(id=>hidden.add(id));saveHidden();rerender(true);});});
+ $('hcSave').addEventListener('click',()=>{const name=$('hcSetName').value.trim()||`マイセット${sets.length+1}`;if(sets.length>=MAX){alert(`マイセットは${MAX}個までです。不要なセットを削除してください。`);return;}sets.push({name,ids:order(hidden),updated:today()});saveSets();$('hcSetName').value='';draw();snack(`マイセット「${name}」に保存しました（${hidden.size}件）`,null);});
+ modal.addEventListener('click',e=>{if(e.target===modal){close();return;}const b=e.target.closest('button');if(!b)return;const ds=b.dataset;
+  if(ds.hcRestore){unhide(ds.hcRestore,false);return;}
+  if(ds.hcLoad!=null){const st=sets[+ds.hcLoad];if(!st)return;const before=[...hidden];hidden.clear();st.ids.forEach(id=>{if(byId.has(id))hidden.add(id);});saveHidden();rerender(true);snack(`マイセット「${st.name}」を読み込みました（${hidden.size}件）`,()=>{hidden.clear();before.forEach(id=>hidden.add(id));saveHidden();rerender(true);});return;}
+  if(ds.hcOver!=null){const st=sets[+ds.hcOver];if(!st)return;if(!confirm(`マイセット「${st.name}」を今の消したカード（${hidden.size}件）で上書きします。`))return;st.ids=order(hidden);st.updated=today();saveSets();draw();return;}
+  if(ds.hcRename!=null){const st=sets[+ds.hcRename];if(!st)return;const n=prompt('マイセットの名前',st.name);if(n==null)return;st.name=n.trim()||st.name;saveSets();draw();return;}
+  if(ds.hcDel!=null){const st=sets[+ds.hcDel];if(!st)return;if(!confirm(`マイセット「${st.name}」を削除します。`))return;sets.splice(+ds.hcDel,1);saveSets();draw();return;}
+ });
+ updateBtn();if(hidden.size)rerender(false);
 })();
 </script>
 </body></html>
